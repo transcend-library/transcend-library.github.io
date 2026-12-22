@@ -88,6 +88,9 @@ bundle exec jekyll serve
 Then open http://localhost:4000. Most changes appear on refresh; changes to
 `_config.yml` or `_plugins/` need the server restarted.
 
+The drafts in `notes/` are built separately with Quartz; see
+[`_quartz/README.md`](_quartz/README.md) to preview them.
+
 ## Deploying
 
 `.github/workflows/jekyll.yml` builds the site with Ruby 3.4 and publishes it to GitHub
