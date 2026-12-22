@@ -87,6 +87,19 @@ If you need help explaining what you feel to a parent, [I’ll Walk With You](ht
 
 Medication may help in allowing you to function. As with all mental health interventions it is important for you to find out how you feel after having them; in some instances it may be possible for you to switch to another drug if you are suffering from adverse effects.
 
+<aside class="callout callout-purple">
+<div class="callout-icon" aria-hidden="true">🗒️</div>
+<div class="callout-body" markdown="1">
+
+You should be aware of contraindications for SSRIs, stimulants and other drugs, and it is important to **discontinue** medication if symptoms get worse. Common contraindications for psychiatric medication include: 
+
+- SSRI antidepressants and bipolar disorder (with studies suggesting that they can [induce mania](https://pmc.ncbi.nlm.nih.gov/articles/PMC6269438/))
+- SNRIs with [MAOIs](https://en.wikipedia.org/wiki/Monoamine_oxidase_inhibitor) or stimulants, as they can cause [serotonin syndrome](https://en.wikipedia.org/wiki/Serotonin_syndrome)
+- Stimulants like methylphenidate and lisdexamfetamine with anxiety or heart disorders.
+
+</div>
+</aside> 
+
 ### Psychological medicine in public healthcare
 {: #h-db96e90e-7dbc-42e5-9dc6-35e928e457a2}
 
@@ -98,7 +111,9 @@ It is possible to get psychological care from other hospitals and to be assessed
 
 It is also generally possible for you to see a psychologist at some polyclinics, or be referred to an IMH psychologist or psychiatrist.
 
-If you want to be assessed for certain mental health conditions in public healthcare - do note that these will inadvertently show up on records. Your employer should not have access to any of them. If you can afford it and want to be assessed for a certain condition (like autism or ADHD) and do not want it to be formally placed on the record, then it may be better to seek out private practice.
+If you want to be assessed for certain mental health conditions in public healthcare - do note that these will inadvertently show up on records. Having depression on your medical records can significantly affect private insurance applications in Singapore, resulting in coverage exclusions, premium loadings (higher costs), or outright application rejections.
+
+Your employer should not have access to any of them. If you can afford it and want to be assessed for a certain condition (like autism or ADHD) and do not want it to be formally placed on the record, then it may be better to seek out private practice.
 
 ### Psychological medicine in private healthcare
 {: #h-368c1663-dd06-4ef4-94a1-08abaa39fc9a}
@@ -194,6 +209,12 @@ A list of providers for counselling and psychotherapy (from the version 1 guide)
 <h3 class="db-card-title">Singapore Counselling Centre</h3>
 <div class="db-card-type"><span class="db-card-role">Professional counselling</span></div>
 <p class="db-card-links"><a href="https://scc.sg/e/">Website</a> <a href="https://scc.sg/e/counselling-fees/">Prices and costs</a></p>
+</article>
+<article class="db-card">
+<h3 class="db-card-title">Brahm Centre</h3>
+<div class="db-card-type"><span class="db-card-role">Mental wellness nonprofit</span></div>
+<dl class="db-card-fields"><dt>What else can they provide?</dt><dd>Counselling and creative art therapy<br>Youth events</dd><dt>Remarks</dt><dd>Queer-friendly staff.</dd></dl>
+<p class="db-card-links"><a href="https://brahmcentre.com/">Website</a></p>
 </article>
 <article class="db-card">
 <h3 class="db-card-title">Alliance Counselling</h3>
