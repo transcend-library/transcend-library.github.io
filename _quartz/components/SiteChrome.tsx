@@ -14,6 +14,23 @@ try {
   quartzVersion = "v" + JSON.parse(readFileSync(join(process.cwd(), "package.json"), "utf8")).version
 } catch {}
 
+// Quartz sets up its sidebar buttons when a page opens, and again when a
+// password-locked note unlocks, without removing the first set. One click then
+// counts twice and the light/dark button switches straight back. This keeps
+// only the newest click handler on each of those buttons.
+const oneClickPerButton = `
+const buttons = ".darkmode, .readermode, .explorer-toggle, .folder-icon, .folder-button"
+const latest = new WeakMap()
+const add = EventTarget.prototype.addEventListener
+Element.prototype.addEventListener = function (type, handler, options) {
+  if (type === "click" && this.matches(buttons)) {
+    this.removeEventListener("click", latest.get(this))
+    latest.set(this, handler)
+  }
+  return add.call(this, type, handler, options)
+}
+`
+
 // The main site's header: logo and wordmark on the left, menu on the right,
 // between two dashed rules (see _includes/header.html).
 export const SiteBar = (() => {
@@ -31,6 +48,7 @@ export const SiteBar = (() => {
       </nav>
     </div>
   )
+  Bar.beforeDOMLoaded = oneClickPerButton
   return Bar
 }) satisfies QuartzComponentConstructor
 

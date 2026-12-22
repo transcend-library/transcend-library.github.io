@@ -25,7 +25,7 @@ npm ci --prefix .quartz-src
 Then copy in the site's styling:
 
 ```bash
-cp _quartz/quartz.ts .quartz-src/ && cp _quartz/custom.scss .quartz-src/quartz/styles/ && cp _quartz/components/SiteChrome.tsx .quartz-src/quartz/components/
+cp _quartz/quartz.ts .quartz-src/ && cp _quartz/custom.scss .quartz-src/quartz/styles/ && cp _quartz/components/*.tsx .quartz-src/quartz/components/
 ```
 
 ## Start the preview

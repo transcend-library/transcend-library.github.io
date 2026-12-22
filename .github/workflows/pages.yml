@@ -75,7 +75,7 @@ jobs:
           cp _quartz/quartz.config.yaml .quartz-src/quartz.config.yaml
           # Site look: layout tweaks, header, sidebar credit, styles, icons.
           cp _quartz/quartz.ts .quartz-src/quartz.ts
-          cp _quartz/components/SiteChrome.tsx .quartz-src/quartz/components/SiteChrome.tsx
+          cp _quartz/components/*.tsx .quartz-src/quartz/components/
           cp _quartz/custom.scss .quartz-src/quartz/styles/custom.scss
           cp assets/img/favicon.png .quartz-src/quartz/static/icon.png
           cp assets/img/social-card.png .quartz-src/quartz/static/og-image.png
