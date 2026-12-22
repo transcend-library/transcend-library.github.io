@@ -27,3 +27,11 @@ __pycache__/
 
 # Remote covers downloaded by _tools/make_previews.py
 /_tools/preview-cache/
+
+# Obsidian (per-device UI state, changes constantly)
+**/.obsidian/workspace*.json
+**/.obsidian/cache
+**/.trash/
+
+# Local Quartz build checkout (see .github/workflows/pages.yml)
+/.quartz-src/

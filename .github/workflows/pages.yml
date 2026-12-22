@@ -1,0 +1,107 @@
+# Builds the whole site and publishes it to GitHub Pages:
+#   - the Jekyll site                        -> transcend-library.github.io/
+#   - the Obsidian vault (notes/) via Quartz -> transcend-library.github.io/notes/
+#
+# One-time setup: repo Settings -> Pages -> Build and deployment -> Source: "GitHub Actions".
+#
+# /notes/ is password-protected. The password is the NOTES_PASSWORD secret
+# (repo Settings -> Secrets and variables -> Actions). If that secret isn't
+# set, /notes/ is left out of the site entirely rather than published unlocked.
+
+name: Build and deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deployment at a time; don't cancel a deployment that's already running.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  # The Quartz version /notes/ is built with. To upgrade, change this to a
+  # newer commit from https://github.com/jackyzha0/quartz/commits/v5 and check
+  # that the build still passes.
+  QUARTZ_REF: 97a2d05f80c4c50534959b1d0d41cc4b3895625e
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      NOTES_PASSWORD: ${{ secrets.NOTES_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+
+      # ---- Jekyll: main site ----
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@4a9ddd6f338a97768b8006bf671dfbad383215f4
+        with:
+          ruby-version: "3.4"   # matches local development; some locked gems need >= 3.2
+          bundler-cache: true   # runs `bundle install` and caches gems
+      - name: Build Jekyll site
+        run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+
+      # ---- Quartz: notes/ vault (only when a password is set) ----
+      - name: Skip /notes/ (no password set)
+        if: env.NOTES_PASSWORD == ''
+        run: echo "::warning::NOTES_PASSWORD secret is not set, so /notes/ was not published."
+      - name: Get Quartz
+        if: env.NOTES_PASSWORD != ''
+        uses: actions/checkout@v4
+        with:
+          repository: jackyzha0/quartz
+          ref: ${{ env.QUARTZ_REF }}
+          path: .quartz-src
+      - uses: actions/setup-node@v4
+        if: env.NOTES_PASSWORD != ''
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: .quartz-src/package-lock.json
+      - name: Add vault and config to Quartz
+        if: env.NOTES_PASSWORD != ''
+        run: |
+          rm -rf .quartz-src/content
+          cp -R notes .quartz-src/content
+          cp _quartz/quartz.config.yaml .quartz-src/quartz.config.yaml
+          # Site look: layout tweaks, header, sidebar credit, styles, icons.
+          cp _quartz/quartz.ts .quartz-src/quartz.ts
+          cp _quartz/components/SiteChrome.tsx .quartz-src/quartz/components/SiteChrome.tsx
+          cp _quartz/custom.scss .quartz-src/quartz/styles/custom.scss
+          cp assets/img/favicon.png .quartz-src/quartz/static/icon.png
+          cp assets/img/social-card.png .quartz-src/quartz/static/og-image.png
+          # Lock every note with the password (on this copy only).
+          python3 _quartz/add-password.py .quartz-src/content
+      - name: Build Quartz site into _site/notes
+        if: env.NOTES_PASSWORD != ''
+        working-directory: .quartz-src
+        run: |
+          npm ci
+          npx quartz plugin install --from-config
+          npx quartz build -o ../_site/notes
+          rm -f ../_site/notes/CNAME
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

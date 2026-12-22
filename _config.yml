@@ -42,6 +42,12 @@ defaults:
 
 plugins:
   - jekyll-seo-tag
+  - jekyll-relative-links
+
+# Turn Markdown links between .md files (as Obsidian writes them) into page URLs.
+relative_links:
+  enabled: true
+  collections: true
 
 markdown: kramdown
 kramdown:
@@ -57,3 +63,5 @@ exclude:
   - THEME-LICENSE.txt
   - README.md
   - vendor
+  - notes        # Obsidian vault, built separately by Quartz (see .github/workflows/pages.yml)
+  - _quartz      # Quartz config used by that workflow

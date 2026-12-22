@@ -1,0 +1,20 @@
+{
+  "useMarkdownLinks": true,
+  "newLinkFormat": "relative",
+  "alwaysUpdateLinks": true,
+  "attachmentFolderPath": "./",
+  "userIgnoreFilters": [
+    "_site/",
+    "_layouts/",
+    "_includes/",
+    ".jekyll-cache/",
+    "_quartz/",
+    "_sass/",
+    "_plugins/",
+    "_sources/",
+    "_tools/",
+    "assets/fonts/",
+    "assets/js/",
+    "vendor/"
+  ]
+}

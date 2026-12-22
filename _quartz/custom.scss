@@ -1,0 +1,391 @@
+@use "./variables.scss" as *;
+
+// Styles that make /notes/ match the main site (_sass/base.scss and
+// _sass/_colors.scss): Milk / Dark Jungle Green, dashed console rules,
+// pink-underlined links, IBM Plex Mono text and Inter headings.
+// Copied over Quartz's quartz/styles/custom.scss by .github/workflows/pages.yml.
+
+$barHeight: 56px;
+$sidebarWidth: 280px;
+
+// The wordmark font, served by the main site (same origin).
+@font-face {
+  font-family: "Apfel Grotezk";
+  src:
+    url("/assets/fonts/ApfelGrotezk-Regular.woff2") format("woff2"),
+    url("/assets/fonts/ApfelGrotezk-Regular.woff") format("woff");
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --tl-border: dashed 1px rgba(30, 31, 34, 0.9);
+  --tl-soft-border: 1px solid rgba(30, 31, 34, 0.15);
+  --tl-panel: rgba(30, 31, 34, 0.04);
+  --tl-muted: rgba(30, 31, 34, 0.68);
+  --tl-accent: #ffafc7;
+  --tl-on-accent: #1e1f22;
+  --tl-wordmark-bg: none;
+  --tl-wordmark-fill: currentColor;
+  --tl-light-only: inline-block;
+  --tl-dark-only: none;
+}
+
+:root[saved-theme="dark"] {
+  --tl-border: dashed 1px rgba(251, 249, 245, 0.85);
+  --tl-soft-border: 1px solid rgba(251, 249, 245, 0.18);
+  --tl-panel: rgba(251, 249, 245, 0.06);
+  --tl-muted: rgba(251, 249, 245, 0.68);
+  // Wordmark gradient from the logo's own colours (Sky Blue -> Cherry Blossom Pink)
+  --tl-wordmark-bg: linear-gradient(90deg, #74d7ec 0%, #b8e8f1 35%, #fdd4de 65%, #ffafc7 100%);
+  --tl-wordmark-fill: transparent;
+  --tl-light-only: none;
+  --tl-dark-only: inline-block;
+}
+
+::selection {
+  background: var(--tl-accent);
+  color: var(--tl-on-accent);
+}
+
+body {
+  padding-top: $barHeight;
+}
+
+// ---- Header bar, like the main site's menu ----
+.site-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: $barHeight;
+  z-index: 100;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 18px;
+  background: var(--light);
+  border-bottom: var(--tl-border);
+  font-family: var(--bodyFont);
+
+  a {
+    color: var(--darkgray);
+    background: none;
+    text-decoration: none;
+    font-weight: 400;
+    padding: 0;
+  }
+
+  .site-bar-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: "Apfel Grotezk", "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 1.35rem;
+    letter-spacing: -0.01em;
+    line-height: 1;
+
+    img {
+      width: 32px;
+      height: 32px;
+      margin: 0;
+    }
+    .light-only {
+      display: var(--tl-light-only);
+    }
+    .dark-only {
+      display: var(--tl-dark-only);
+    }
+    span {
+      background: var(--tl-wordmark-bg);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: var(--tl-wordmark-fill);
+      padding-bottom: 0.08em;
+    }
+  }
+
+  nav {
+    display: flex;
+    gap: 16px;
+    font-size: 14px;
+
+    a:hover {
+      color: var(--tl-on-accent);
+      background-color: var(--tl-accent);
+    }
+    @media all and ($mobile) {
+      display: none;
+    }
+  }
+}
+
+// ---- Page grid: sidebar flush left ----
+.page {
+  max-width: none;
+
+  & > #quartz-body {
+    column-gap: 0;
+
+    @media all and ($desktop) {
+      grid-template-columns: $sidebarWidth minmax(0, 1fr) 260px;
+    }
+    @media all and ($tablet) {
+      grid-template-columns: $sidebarWidth minmax(0, 1fr);
+      padding: 0;
+    }
+
+    .center,
+    footer {
+      max-width: 760px;
+      min-width: 0;
+      box-sizing: border-box;
+      padding: 0 30px;
+      margin-left: auto;
+      margin-right: auto;
+      @media all and ($mobile) {
+        padding: 0;
+      }
+    }
+
+    .page-header {
+      margin-top: 2rem;
+    }
+
+    .sidebar {
+      @media all and not ($mobile) {
+        top: $barHeight;
+        height: calc(100vh - #{$barHeight});
+        padding-top: 1.5rem;
+      }
+    }
+
+    .sidebar.right {
+      padding-top: 2rem;
+      padding-right: 18px;
+      // Below desktop width, backlinks sit under the article: line them up with it.
+      @media all and not ($desktop) {
+        max-width: 760px;
+        box-sizing: border-box;
+        padding: 0 30px;
+        margin: 0 auto;
+      }
+      @media all and ($mobile) {
+        padding: 0;
+      }
+    }
+
+    // ---- Left sidebar ----
+    .sidebar.left {
+      border-right: var(--tl-border);
+      padding: 1.25rem 0 1rem;
+      gap: 0.8rem;
+      overflow-y: auto;
+
+      // .desktop-only wrappers are display: contents, so pad what's inside.
+      & > *,
+      & > .desktop-only > * {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+
+      @media all and ($mobile) {
+        position: initial;
+        height: unset;
+        border-right: none;
+        padding: 1rem 0 0;
+        overflow: visible;
+        & > * {
+          padding: 0;
+        }
+      }
+    }
+  }
+}
+
+// Link back to the main site, at the top of the sidebar.
+.site-home {
+  display: block;
+  color: var(--tl-muted);
+  background: none;
+  font-weight: 400;
+  font-size: 13px;
+  padding-bottom: 14px !important;
+  border-bottom: var(--tl-border);
+  text-decoration: none;
+  &:hover {
+    color: var(--tl-on-accent);
+    background-color: var(--tl-accent);
+  }
+}
+
+.page-title {
+  font-family: var(--titleFont, var(--headerFont));
+  font-weight: 700;
+  font-size: 1.7rem;
+  letter-spacing: -0.01em;
+  text-transform: lowercase;
+  margin: 0;
+  a {
+    color: var(--darkgray);
+    background: none;
+  }
+}
+
+// Search box and buttons: dashed console outlines.
+.search > .search-button {
+  border: var(--tl-border);
+  border-radius: 0;
+  background: transparent;
+}
+
+// Explorer: plain console list.
+.explorer {
+  .explorer-toggle.desktop-explorer h2 {
+    font-family: var(--bodyFont);
+    text-transform: lowercase;
+    font-weight: 400;
+    font-size: 13px;
+    color: var(--tl-muted);
+  }
+  ul li a,
+  ul li button .folder-title {
+    color: var(--darkgray);
+    font-weight: 400;
+    font-size: 14px;
+  }
+  ul li a.active {
+    text-decoration: underline;
+    text-decoration-color: var(--tl-accent);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+    opacity: 1;
+  }
+}
+
+// "Created with Quartz" credit, at the bottom of the sidebar.
+.site-credit {
+  margin-top: auto;
+  padding: 2rem 18px 0;
+  font-size: 0.7rem;
+  line-height: 1.5;
+  color: var(--tl-muted);
+
+  p {
+    margin: 0;
+    color: inherit;
+    line-height: inherit;
+    font-size: inherit;
+  }
+  a {
+    color: var(--tl-muted);
+    text-decoration: underline;
+    background: none;
+    padding: 0;
+  }
+}
+
+.mobile-only .site-credit {
+  margin: 3rem 0 2rem;
+  padding: 10px 0 0;
+  border-top: var(--tl-border);
+  text-align: right;
+}
+
+// ---- Article ----
+.article-title {
+  font-family: var(--headerFont);
+  font-weight: 700;
+  font-size: 2rem;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  text-transform: lowercase;
+  margin: 0.5rem 0 1.25rem;
+}
+
+article {
+  font-size: 14px;
+  line-height: 1.6;
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+
+  // Links: pink underline; pink block on hover, as on the main site.
+  a.external,
+  a.internal {
+    color: var(--darkgray);
+    font-weight: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--tl-accent);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 2px;
+    background: none;
+    border-radius: 0;
+    padding: 0;
+    &:hover {
+      color: var(--tl-on-accent);
+      background-color: var(--tl-accent);
+    }
+  }
+
+  // Console-style "-" bullets.
+  ul:not(.contains-task-list) {
+    list-style: none;
+    padding-left: 1.6em;
+    & > li {
+      position: relative;
+      &::before {
+        content: "-";
+        position: absolute;
+        left: -1.2em;
+      }
+    }
+  }
+
+  hr {
+    border: 0;
+    border-top: var(--tl-border);
+    background: none;
+    height: 0;
+  }
+
+  code {
+    background: var(--tl-panel);
+    border: var(--tl-soft-border);
+    border-radius: 3px;
+  }
+
+  blockquote:not(.callout) {
+    margin: 1rem 0;
+    padding: 0.4rem 1rem;
+    border-left: 3px solid var(--tl-accent);
+    background: var(--tl-panel);
+  }
+}
+
+// Password box on locked notes.
+.encrypted-content,
+.encrypted-page {
+  input,
+  button {
+    font-family: var(--bodyFont);
+    border-radius: 0;
+  }
+  button {
+    border: var(--tl-border);
+    background: transparent;
+    color: var(--darkgray);
+    &:hover {
+      color: var(--tl-on-accent);
+      background-color: var(--tl-accent);
+    }
+  }
+}
