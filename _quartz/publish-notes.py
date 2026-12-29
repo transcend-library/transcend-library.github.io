@@ -126,7 +126,10 @@ class Note:
                 # The settings are the point of these, so show the whole file to copy.
                 self.title = path.stem
                 self.body = f"~~~~~markdown\n{text.rstrip()}\n~~~~~\n"
-            if not self.title.lower().startswith("template"):
+            if self.title.startswith("database - "):
+                # File names can't have a colon.
+                self.title = "Database: " + self.title.removeprefix("database - ")
+            elif not self.title.lower().startswith("template"):
                 self.title = f"Template: {self.title}"
         self.settings = dict(re.findall(r"^(\w+):[ \t]*(.+?)[ \t]*$", front, re.M))
         self.is_home = self.relative == Path("index.md")
@@ -213,6 +216,43 @@ def read_notices():
     return {name: " ".join(line.strip() for line in body.splitlines()) for name, body in found}
 
 
+def doctor_cards():
+    """The cards for content/_data/doctors.yml. The main site's copy is _includes/doctors.html."""
+    path = ROOT / "content/_data/doctors.yml"
+    # Python can't read YAML by itself, so this borrows the reader that comes with Quartz.
+    script = ("import fs from 'node:fs'; import YAML from 'yaml';"
+              "console.log(JSON.stringify(YAML.parse(fs.readFileSync(process.argv[1], 'utf8'))))")
+    result = subprocess.run(["node", "--input-type=module", "-e", script, str(path)],
+                            cwd=QUARTZ, capture_output=True, text=True)
+    if result.returncode:
+        reason = re.search(r"^YAMLParseError: (.*)", result.stderr, re.M)
+        sys.exit(f"Stopped: there's a mistake in {path.relative_to(ROOT)}. {reason.group(1) if reason else result.stderr}")
+    data = json.loads(result.stdout)
+    colours = data.get("colours") or {}
+    text = lambda value: html.escape(str(value))
+    lines = lambda value: text(value).strip().replace("\n", "<br>")
+    tags = lambda names: "".join(
+        f'<span class="tag tag-{text(colours.get(name, "default"))}">{text(name)}</span>' for name in names)
+    cards = []
+    for doctor in data["doctors"]:
+        card = f'<article class="db-card">\n<h3 class="db-card-title">{text(doctor["name"])}</h3>\n'
+        if doctor.get("type"):
+            card += f'<div class="db-card-type">{tags(doctor["type"])}</div>\n'
+        if doctor.get("provides"):
+            card += ('<p class="db-card-label">What they provide</p>'
+                     f'<div class="db-card-tags">{tags(doctor["provides"])}</div>\n')
+        fields = "".join(f"<dt>{label}</dt><dd>{lines(doctor[name])}</dd>" for name, label in
+                         (("address", "Clinic Address"), ("notes", "Notes")) if doctor.get(name))
+        if fields:
+            card += f'<dl class="db-card-fields">{fields}</dl>\n'
+        if doctor.get("links"):
+            links = " ".join(f'<a href="{text(link["url"])}">{text(link.get("label") or "Website")}</a>'
+                             for link in doctor["links"])
+            card += f'<p class="db-card-links">{links}</p>\n'
+        cards.append(card + "</article>\n")
+    return f'<div class="db-cards">\n{"".join(cards)}</div>'
+
+
 def long_date(text):
     try:
         day = date.fromisoformat(text.strip("\"'")[:10])
@@ -229,6 +269,8 @@ def site_markup(body):
         name, options = match.group(1), dict(re.findall(r'(\w+)="([^"]*)"', match.group(2)))
         if name == "notice":
             return notices.get(options.get("audience"), notices["community"])
+        if name == "doctors":
+            return doctor_cards()
         if name == "relative-time" and long_date(options.get("date", "")):
             return options.get("prefix", "") + long_date(options["date"])
         return match.group(0)

@@ -1,0 +1,25 @@
+{%- comment -%}
+  Renders content/_data/doctors.yml. Styles in _sass/_notion.scss, filters in assets/js/db-filter.js.
+  _quartz/publish-notes.py has its own copy of this for /notes/ (doctor_cards), so change both.
+  No blank lines in the output: they would end the HTML early in Markdown.
+{%- endcomment -%}
+{%- assign colours = site.data.doctors.colours -%}
+<div class="db-cards">
+{%- for d in site.data.doctors.doctors %}
+<article class="db-card">
+<h3 class="db-card-title">{{ d.name | escape }}</h3>
+{%- if d.type %}
+<div class="db-card-type">{% for t in d.type %}<span class="tag tag-{{ colours[t] | default: 'default' }}">{{ t | escape }}</span>{% endfor %}</div>
+{%- endif %}
+{%- if d.provides %}
+<p class="db-card-label">What they provide</p><div class="db-card-tags">{% for t in d.provides %}<span class="tag tag-{{ colours[t] | default: 'default' }}">{{ t | escape }}</span>{% endfor %}</div>
+{%- endif %}
+{%- if d.address or d.notes %}
+<dl class="db-card-fields">{% if d.address %}<dt>Clinic Address</dt><dd>{{ d.address | escape | newline_to_br | strip_newlines }}</dd>{% endif %}{% if d.notes %}<dt>Notes</dt><dd>{{ d.notes | escape | newline_to_br | strip_newlines }}</dd>{% endif %}</dl>
+{%- endif %}
+{%- if d.links %}
+<p class="db-card-links">{% for l in d.links %}<a href="{{ l.url | escape }}">{{ l.label | default: 'Website' | escape }}</a>{% unless forloop.last %} {% endunless %}{% endfor %}</p>
+{%- endif %}
+</article>
+{%- endfor %}
+</div>

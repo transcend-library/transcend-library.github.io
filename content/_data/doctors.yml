@@ -1,0 +1,223 @@
+# The list on the private doctors page (_guides/private-doctors.md), in the order shown.
+# Leave out any part you don't have, apart from the name.
+
+doctors:
+  - name: Yao Medical Clinic
+    type:
+      - General Practitioner
+    provides:
+      - Blood test
+    address: |-
+      419 TAMPINES STREET 41 #01-96, Singapore 520419
+    notes: |-
+      Generally friendly.
+    links:
+      - label: HealthHub listing
+        url: https://eservices.healthhub.sg/healthhubng/public/services/directory/clinicDetails/61/165171/Yao-Medical-Clinic
+
+  - name: Crescent Clinic and Surgery
+    type:
+      - General Practitioner
+    provides:
+      - Blood test
+      - HRT
+      - Transfem HRT
+      - Transmasc HRT
+    address: |-
+      1A EUNOS CRESCENT #01-2473, Singapore 401001
+    notes: |-
+      One of the more budget-friendly places out there though the prices I have are outdated
+    links:
+      - label: HealthHub listing
+        url: https://eservices.healthhub.sg/healthhubng/public/services/directory/clinicDetails/61/158062/CRESCENT-CLINIC-SURGERY
+
+  - name: Pulse Clinic
+    type:
+      - General Practitioner
+      - Sexual & Gender Health Specialist
+    provides:
+      - Blood test
+      - HRT
+      - STD testing
+      - Transmasc HRT
+    address: |-
+      118A NEIL ROAD Singapore 088854
+    notes: |-
+      Very expensive but extremely extensive in terms of services they provide.
+    links:
+      - label: HealthHub listing
+        url: https://eservices.healthhub.sg/healthhubng/public/services/directory/clinicDetails/61/163638/PULSE-Medical-Centre
+      - label: Website
+        url: https://www.pulse-clinic.com.sg/hormone-replacement-therapy-trans
+
+  - name: Tan-Teoh Clinic and Surgery
+    type:
+      - General Practitioner
+    provides:
+      - Blood test
+    address: |-
+      101 TOWNER ROAD #01-212, Singapore 322101
+    notes: |-
+      Only does bloods
+    links:
+      - label: HealthHub listing
+        url: https://eservices.healthhub.sg/healthhubng/public/services/directory/clinicDetails/55/166074/TAN-TEOH-CLINIC-SURGERY
+
+  - name: YSL Aljunied Clinic and Surgery
+    type:
+      - General Practitioner
+    provides:
+      - Blood test
+      - HRT
+    address: |-
+      5 UPPER ALJUNIED LANE #01-42, Singapore 360005
+    notes: |-
+      Note: information was from a 2019 ACC resource. It did say that the clinic provided HRT, but this might have changed.
+    links:
+      - label: HealthHub listing
+        url: https://eservices.healthhub.sg/healthhubng/public/services/directory/clinicDetails/61/157817/YSL-ALJUNIED-CLINIC-SURGERY
+
+  - name: Chuah Clinic and Surgery
+    type:
+      - General Practitioner
+    provides:
+      - Blood test
+      - HRT
+    address: |-
+      113 ALJUNIED AVE 2 #01-19, Singapore 380113
+    notes: |-
+      Note: information was from a 2019 ACC resource. It did say that the clinic provided HRT, but this might have changed.
+    links:
+      - label: HealthHub listing
+        url: https://eservices.healthhub.sg/healthhubng/public/services/directory/clinicDetails/61/159739/CHUAH-CLINIC-SURGERY-PTE-LTD
+
+  - name: Untitled
+    type:
+      - General Practitioner
+    provides:
+      - Blood test
+    address: |-
+      19 Lor 7 Toa Payoh, #01-268 Kim Keat Palm, Singapore 310019
+    notes: |-
+      Generally remarked as friendly
+    links:
+      - label: HealthHub listing
+        url: https://eservices.healthhub.sg/healthhubng/public/services/directory/clinicDetails/61/173291/FINEST-HEALTH-MEDICAL-CENTRE
+
+  - name: Dr Abel Soh, Mt Elizabeth
+    type:
+      - Endocrinologist (specialist)
+    provides:
+      - Blood test
+      - HRT
+    address: |-
+      3 Mount Elizabeth, #07-08
+    notes: |-
+      Note that private endos are EXTREMELY EXPENSIVE. May prescribe puberty blockers but that generally requires parent consent
+    links:
+      - label: Website
+        url: https://www.mountelizabeth.com.sg/patient-services/specialists/profile/soh-wah-ek-abel
+      - label: Website
+        url: https://drabelsohclinic.com/
+
+  - name: Dr Leonard Koh, Gleneagles
+    type:
+      - Endocrinologist (specialist)
+    provides:
+      - Blood test
+      - HRT
+    address: |-
+      6 Napier Road #04-12
+      Gleneagles Medical Centre
+      SG 258499
+    notes: |-
+      Private endos are expensive…. nya…
+    links:
+      - label: Website
+        url: https://www.gleneagles.com.sg/patient-services/specialists/profile/koh-kia-hui-leonard
+
+  - name: Dr Foo Joo Pin, Specialist Endocrine, Camden Medical Center
+    type:
+      - Endocrinologist (specialist)
+    provides:
+      - Blood test
+      - HRT
+    address: |-
+      1 Orchard Boulevard
+      #04-03 Singapore 248649
+    notes: |-
+      Expensive, premium, luxury, sparkling HRT :3
+    links:
+      - label: Website
+        url: https://www.specialistendocrine.com/the-doctor/
+
+  - name: Dr Tan Sheng Neng, The Safety Net
+    type:
+      - Psychiatrist
+    provides:
+      - Gender dysphoria assessment
+    address: |-
+      290 Orchard Road
+      #09-07 Paragon
+      Singapore 238859
+    notes: |-
+      Note that Dr Tan is a psychiatrist and will only be able to give you a dysphoria assessment, not HRT
+    links:
+      - label: Website
+        url: https://www.thesafetynet.com.sg/about-dr-tan/
+
+  - name: Dr Zheng Zhimin, Nobel Medical Group
+    type:
+      - Psychiatrist
+    provides:
+      - Gender dysphoria assessment
+    address: |-
+      10 Sinaran Drive #09-35 Novena Medical Centre Singapore 307506 (Novena)
+
+      Blk 452 Ang Mo Kio Ave 10 #01-1773 Singapore 560452
+      (Ang Mo Kio)
+    notes: |-
+      Extensive assessment on gender dysphoria and also treats/prescribes for other conditions, like depression and ADHD. Can refer you to TTSH endocrinology if needed
+    links:
+      - label: Website
+        url: https://nobelmedicalgroup.com/doctor/dr-zheng-zhimin/
+
+  - name: Dr Tham Keng Seng, Raffles Medical Group
+    type:
+      - Psychiatrist
+    provides:
+      - Gender dysphoria assessment
+    address: |-
+      Raffles Hospital
+      585 North Bridge Road
+      Singapore 188770
+    notes: |-
+      Formerly CGH
+    links:
+      - label: Website
+        url: https://www.rafflesmedicalgroup.com/doctor/dr-tham-keng-seng/
+
+  - name: Dr Poon Shi Hui, Mount Elizabeth
+    type:
+      - Psychiatrist
+    provides:
+      - Gender dysphoria assessment
+    address: |-
+      #04-04 Mount Elizabeth Medical Centre, 3 Mount Elizabeth, Singapore 228510
+    notes: |-
+      Listed under one of Dr J’s alternates
+    links:
+      - label: Website
+        url: https://www.memc.com.sg/specialist/dr-poon-shi-hui/
+
+# The colour of each label. A label that isn't here is plain.
+# Choose from: gray, brown, orange, yellow, green, blue, purple, pink, red.
+colours:
+  Blood test: pink
+  HRT: yellow
+  Transfem HRT: brown
+  Transmasc HRT: purple
+  Sexual & Gender Health Specialist: orange
+  STD testing: gray
+  Endocrinologist (specialist): red
+  Psychiatrist: blue
