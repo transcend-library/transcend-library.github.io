@@ -1,0 +1,114 @@
+# The two lists on the psychological and emotional resources page
+# (_guides/psychological-emotional-resources.md), in the order shown.
+# Leave out any part you don't have, apart from the name. Text can use *italics*,
+# **bold** and [links](https://example.org/).
+
+# "Private psychiatric support and assessments"
+psychiatrists:
+  - name: Dr Zheng Zhimin
+    role: Psychiatric assessment
+    provides: |-
+      Assessments for procedures like sex reassignment surgery
+      Doctor’s memos for SAF medical reviews or university admissions
+    remarks: |-
+      *Dr Zheng will likely give you a reference for a public endocrinologist, though private endos can be available on request.*
+
+      *She will probably continue to be a good* (if not costly) *place for things like memos for NS/university/school accommodations and visits with parents.*
+    links:
+      - label: Website
+        url: https://www.dr-zhengzhimin.com/
+
+  - name: Dr Tan Sheng Neng
+    role: Psychiatric assessment
+    provides: |-
+      Assessments for HRT (with the private route)
+    remarks: |-
+      A diagnosis with GD will be more thorough with more sessions to get through.
+    links:
+      - label: Website
+        url: https://www.thesafetynet.com.sg/
+
+# "List of providers for psychological support"
+providers:
+  - name: T Project
+    role: Professional counselling
+    prices: |-
+      *Variable, dependent on income level*
+    links:
+      - label: Website
+        url: https://www.thetprojectsg.org/professional-counselling
+
+  - name: Oogachaga
+    role: Professional counselling
+    prices: |-
+      *Variable, dependent on income level*
+    provides: |-
+      Email and hotline counselling
+    links:
+      - label: Website
+        url: https://oogachaga.com/services
+
+  - name: Heart Knocks
+    role: Professional therapy / couples therapy
+    prices: |-
+      $140 per 60 min session (individual)
+      $180 per 90 min session
+      (couple)
+    links:
+      - label: Website
+        url: https://heartknocks.org/
+
+  - name: Counselling and Care Centre
+    role: Professional therapy
+    prices: |-
+      $180 per hour; *subsidies applicable for low-income individuals*
+    links:
+      - label: Website
+        url: https://counsel.org.sg/
+
+  - name: Singapore Counselling Centre
+    role: Professional counselling
+    links:
+      - label: Website
+        url: https://scc.sg/e/
+      - label: Prices and costs
+        url: https://scc.sg/e/counselling-fees/
+
+  - name: Brahm Centre
+    role: Mental wellness nonprofit
+    provides: |-
+      Counselling and creative art therapy
+      Youth events
+    remarks: |-
+      Queer-friendly staff.
+    links:
+      - label: Website
+        url: https://brahmcentre.com/
+
+  - name: Alliance Counselling
+    role: Psychotherapy
+    links:
+      - label: Website
+        url: https://www.alliancecounselling.com.sg/
+      - label: Prices and costs
+        url: https://www.alliancecounselling.com.sg/fees-terms/
+
+  - name: Dr Cecilia Chu
+    role: Clinical psychology
+    prices: |-
+      ~$200 per session
+    provides: |-
+      Can assist with gender dysphoria issues in younger people (<18)
+    links:
+      - label: Website
+        url: https://www.rafflesmedicalgroup.com/doctor/dr-cecilia-chu/
+
+  - name: CGH Psychological Medicine
+    role: Psychology and psychotherapy
+    prices: |-
+      $40 per session
+    provides: |-
+      You can visit the psychologist if needed; it’s uncertain if you can bring family members or others.
+    links:
+      - label: Website
+        url: https://www.cgh.com.sg/our-specialties/psychological-medicine

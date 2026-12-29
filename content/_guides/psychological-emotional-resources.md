@@ -132,18 +132,7 @@ A list of private psychiatrists (from the version 1 guide) can be found below. T
 Note that some of these private psychiatrists may be able to help you get through requirements for assessment with regards to gender dysphoria in the public healthcare system. For more, go to the [gender-affirming healthcare guide]({{site.baseurl}}/guide/gender-affirming-healthcare/#h-0b3252d9-4244-44aa-9d53-0377af45d82b).
 
 <p class="db-title"><strong>Private psychiatric support and assessments</strong></p>
-<div class="db-cards">
-<article class="db-card">
-<h3 class="db-card-title">Dr Zheng Zhimin</h3>
-<div class="db-card-type"><span class="db-card-role">Psychiatric assessment</span></div>
-<dl class="db-card-fields"><dd><a href="https://www.dr-zhengzhimin.com/">Website</a></dd><dt>What can they provide?</dt><dd>Assessments for procedures like sex reassignment surgery<br>Doctor’s memos for SAF medical reviews or university admissions</dd><dt>Remarks</dt><dd><em>Dr Zheng will likely give you a reference for a public endocrinologist, though private endos can be available on request.<br></em><br><em>She will probably continue to be a good</em> (if not costly) <em>place for things like memos for NS/university/school accommodations and visits with parents.</em></dd></dl>
-</article>
-<article class="db-card">
-<h3 class="db-card-title">Dr Tan Sheng Neng</h3>
-<div class="db-card-type"><span class="db-card-role">Psychiatric assessment</span></div>
-<dl class="db-card-fields"><dd><a href="https://www.thesafetynet.com.sg/">Website</a></dd><dt>What can they provide?</dt><dd>Assessments for HRT (with the private route)</dd><dt>Remarks</dt><dd>A diagnosis with GD will be more thorough with more sessions to get through.</dd></dl>
-</article>
-</div>
+{% include mental-health.html list="psychiatrists" %}
 
 ### Counselling and psychotherapy
 {: #h-88627bb7-1c4e-4851-8901-14c2ddf7ed7a}
@@ -180,57 +169,4 @@ Seeking a counsellor or psychotherapist may be difficult, and you may find yours
 A list of providers for counselling and psychotherapy (from the version 1 guide) can be found below. This list is incomplete - if you have contacts for counsellors or psychotherapists who are gender-affirming, please reach out to us on #library-suggestions!
 
 <p class="db-title"><strong>List of providers for psychological support</strong></p>
-<div class="db-cards">
-<article class="db-card">
-<h3 class="db-card-title">T Project</h3>
-<div class="db-card-type"><span class="db-card-role">Professional counselling</span></div>
-<dl class="db-card-fields"><dt>Prices and costs</dt><dd><em>Variable, dependent on income level</em></dd></dl>
-<p class="db-card-links"><a href="https://www.thetprojectsg.org/professional-counselling">Website</a></p>
-</article>
-<article class="db-card">
-<h3 class="db-card-title">Oogachaga</h3>
-<div class="db-card-type"><span class="db-card-role">Professional counselling</span></div>
-<dl class="db-card-fields"><dt>Prices and costs</dt><dd><em>Variable, dependent on income level</em></dd><dt>What else can they provide?</dt><dd>Email and hotline counselling</dd></dl>
-<p class="db-card-links"><a href="https://oogachaga.com/services">Website</a></p>
-</article>
-<article class="db-card">
-<h3 class="db-card-title">Heart Knocks</h3>
-<div class="db-card-type"><span class="db-card-role">Professional therapy / couples therapy</span></div>
-<dl class="db-card-fields"><dt>Prices and costs</dt><dd>$140 per 60 min session (individual)<br>$180 per 90 min session<br>(couple)</dd></dl>
-<p class="db-card-links"><a href="https://heartknocks.org/">Website</a></p>
-</article>
-<article class="db-card">
-<h3 class="db-card-title">Counselling and Care Centre</h3>
-<div class="db-card-type"><span class="db-card-role">Professional therapy</span></div>
-<dl class="db-card-fields"><dt>Prices and costs</dt><dd>$180 per hour; <em>subsidies applicable for low-income individuals</em></dd></dl>
-<p class="db-card-links"><a href="https://counsel.org.sg/">Website</a></p>
-</article>
-<article class="db-card">
-<h3 class="db-card-title">Singapore Counselling Centre</h3>
-<div class="db-card-type"><span class="db-card-role">Professional counselling</span></div>
-<p class="db-card-links"><a href="https://scc.sg/e/">Website</a> <a href="https://scc.sg/e/counselling-fees/">Prices and costs</a></p>
-</article>
-<article class="db-card">
-<h3 class="db-card-title">Brahm Centre</h3>
-<div class="db-card-type"><span class="db-card-role">Mental wellness nonprofit</span></div>
-<dl class="db-card-fields"><dt>What else can they provide?</dt><dd>Counselling and creative art therapy<br>Youth events</dd><dt>Remarks</dt><dd>Queer-friendly staff.</dd></dl>
-<p class="db-card-links"><a href="https://brahmcentre.com/">Website</a></p>
-</article>
-<article class="db-card">
-<h3 class="db-card-title">Alliance Counselling</h3>
-<div class="db-card-type"><span class="db-card-role">Psychotherapy</span></div>
-<p class="db-card-links"><a href="https://www.alliancecounselling.com.sg/ ">Website</a> <a href="https://www.alliancecounselling.com.sg/fees-terms/">Prices and costs</a></p>
-</article>
-<article class="db-card">
-<h3 class="db-card-title">Dr Cecilia Chu</h3>
-<div class="db-card-type"><span class="db-card-role">Clinical psychology</span></div>
-<dl class="db-card-fields"><dt>Prices and costs</dt><dd>~$200 per session</dd><dt>What else can they provide?</dt><dd>Can assist with gender dysphoria issues in younger people (&lt;18)</dd></dl>
-<p class="db-card-links"><a href="https://www.rafflesmedicalgroup.com/doctor/dr-cecilia-chu/">Website</a></p>
-</article>
-<article class="db-card">
-<h3 class="db-card-title">CGH Psychological Medicine</h3>
-<div class="db-card-type"><span class="db-card-role">Psychology and psychotherapy</span></div>
-<dl class="db-card-fields"><dt>Prices and costs</dt><dd>$40 per session</dd><dt>What else can they provide?</dt><dd>You can visit the psychologist if needed; it’s uncertain if you can bring family members or others.</dd></dl>
-<p class="db-card-links"><a href="https://www.cgh.com.sg/our-specialties/psychological-medicine">Website</a></p>
-</article>
-</div>
+{% include mental-health.html list="providers" %}

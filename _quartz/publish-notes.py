@@ -216,9 +216,9 @@ def read_notices():
     return {name: " ".join(line.strip() for line in body.splitlines()) for name, body in found}
 
 
-def doctor_cards():
-    """The cards for content/_data/doctors.yml. The main site's copy is _includes/doctors.html."""
-    path = ROOT / "content/_data/doctors.yml"
+def read_list(name):
+    """One of the lists in content/_data/."""
+    path = ROOT / "content/_data" / name
     # Python can't read YAML by itself, so this borrows the reader that comes with Quartz.
     script = ("import fs from 'node:fs'; import YAML from 'yaml';"
               "console.log(JSON.stringify(YAML.parse(fs.readFileSync(process.argv[1], 'utf8'))))")
@@ -227,7 +227,40 @@ def doctor_cards():
     if result.returncode:
         reason = re.search(r"^YAMLParseError: (.*)", result.stderr, re.M)
         sys.exit(f"Stopped: there's a mistake in {path.relative_to(ROOT)}. {reason.group(1) if reason else result.stderr}")
-    data = json.loads(result.stdout)
+    return json.loads(result.stdout)
+
+
+def card_links(entry):
+    links = " ".join(f'<a href="{html.escape(link["url"])}">{html.escape(link.get("label") or "Website")}</a>'
+                     for link in entry.get("links") or [])
+    return f'<p class="db-card-links">{links}</p>\n' if links else ""
+
+
+def mental_health_cards(name):
+    """One list from content/_data/mental-health.yml. The main site's copy is _includes/mental-health.html."""
+    def text(value):
+        value = html.escape(str(value).strip(), quote=False)
+        value = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", r'<a href="\2">\1</a>', value)
+        value = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", value)
+        return re.sub(r"\*(.+?)\*", r"<em>\1</em>", value).replace("\n", "<br>")
+
+    provides = "What can they provide?" if name == "psychiatrists" else "What else can they provide?"
+    labels = (("prices", "Prices and costs"), ("provides", provides), ("remarks", "Remarks"))
+    cards = []
+    for entry in read_list("mental-health.yml")[name]:
+        card = f'<article class="db-card">\n<h3 class="db-card-title">{html.escape(str(entry["name"]))}</h3>\n'
+        if entry.get("role"):
+            card += f'<div class="db-card-type"><span class="db-card-role">{html.escape(entry["role"])}</span></div>\n'
+        fields = "".join(f"<dt>{label}</dt><dd>{text(entry[key])}</dd>" for key, label in labels if entry.get(key))
+        if fields:
+            card += f'<dl class="db-card-fields">{fields}</dl>\n'
+        cards.append(card + card_links(entry) + "</article>\n")
+    return f'<div class="db-cards">\n{"".join(cards)}</div>'
+
+
+def doctor_cards():
+    """The cards for content/_data/doctors.yml. The main site's copy is _includes/doctors.html."""
+    data = read_list("doctors.yml")
     colours = data.get("colours") or {}
     text = lambda value: html.escape(str(value))
     lines = lambda value: text(value).strip().replace("\n", "<br>")
@@ -245,11 +278,7 @@ def doctor_cards():
                          (("address", "Clinic Address"), ("notes", "Notes")) if doctor.get(name))
         if fields:
             card += f'<dl class="db-card-fields">{fields}</dl>\n'
-        if doctor.get("links"):
-            links = " ".join(f'<a href="{text(link["url"])}">{text(link.get("label") or "Website")}</a>'
-                             for link in doctor["links"])
-            card += f'<p class="db-card-links">{links}</p>\n'
-        cards.append(card + "</article>\n")
+        cards.append(card + card_links(doctor) + "</article>\n")
     return f'<div class="db-cards">\n{"".join(cards)}</div>'
 
 
@@ -271,6 +300,8 @@ def site_markup(body):
             return notices.get(options.get("audience"), notices["community"])
         if name == "doctors":
             return doctor_cards()
+        if name == "mental-health" and options.get("list") in ("psychiatrists", "providers"):
+            return mental_health_cards(options["list"])
         if name == "relative-time" and long_date(options.get("date", "")):
             return options.get("prefix", "") + long_date(options["date"])
         return match.group(0)

@@ -18,7 +18,7 @@
 <dl class="db-card-fields">{% if d.address %}<dt>Clinic Address</dt><dd>{{ d.address | escape | newline_to_br | strip_newlines }}</dd>{% endif %}{% if d.notes %}<dt>Notes</dt><dd>{{ d.notes | escape | newline_to_br | strip_newlines }}</dd>{% endif %}</dl>
 {%- endif %}
 {%- if d.links %}
-<p class="db-card-links">{% for l in d.links %}<a href="{{ l.url | escape }}">{{ l.label | default: 'Website' | escape }}</a>{% unless forloop.last %} {% endunless %}{% endfor %}</p>
+<p class="db-card-links">{% for l in d.links %}<a href="{{ l.url | escape }}">{{ l.label | default: 'Website' | escape }}</a> {% endfor %}</p>
 {%- endif %}
 </article>
 {%- endfor %}

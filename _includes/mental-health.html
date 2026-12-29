@@ -1,0 +1,28 @@
+{%- comment -%}
+  Renders one list from content/_data/mental-health.yml: list="psychiatrists" or list="providers".
+  Styles in _sass/_notion.scss, search box in assets/js/db-filter.js.
+  _quartz/publish-notes.py has its own copy of this for /notes/ (mental_health_cards), so change both.
+  No blank lines in the output: they would end the HTML early in Markdown.
+{%- endcomment -%}
+{%- assign provides_label = 'What else can they provide?' -%}
+{%- if include.list == 'psychiatrists' %}{% assign provides_label = 'What can they provide?' %}{% endif -%}
+<div class="db-cards">
+{%- for p in site.data.mental-health[include.list] %}
+<article class="db-card">
+<h3 class="db-card-title">{{ p.name | escape }}</h3>
+{%- if p.role %}
+<div class="db-card-type"><span class="db-card-role">{{ p.role | escape }}</span></div>
+{%- endif %}
+{%- if p.prices or p.provides or p.remarks %}
+<dl class="db-card-fields">
+{%- if p.prices %}<dt>Prices and costs</dt><dd>{{ p.prices | newline_to_br | strip_newlines | markdownify | remove: '<p>' | remove: '</p>' | strip }}</dd>{% endif -%}
+{%- if p.provides %}<dt>{{ provides_label }}</dt><dd>{{ p.provides | newline_to_br | strip_newlines | markdownify | remove: '<p>' | remove: '</p>' | strip }}</dd>{% endif -%}
+{%- if p.remarks %}<dt>Remarks</dt><dd>{{ p.remarks | newline_to_br | strip_newlines | markdownify | remove: '<p>' | remove: '</p>' | strip }}</dd>{% endif -%}
+</dl>
+{%- endif %}
+{%- if p.links %}
+<p class="db-card-links">{% for l in p.links %}<a href="{{ l.url | escape }}">{{ l.label | default: 'Website' | escape }}</a> {% endfor %}</p>
+{%- endif %}
+</article>
+{%- endfor %}
+</div>
