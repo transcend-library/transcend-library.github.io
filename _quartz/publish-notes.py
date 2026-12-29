@@ -346,6 +346,9 @@ def stage(notes, images, password, folder):
         front = f"title: {json.dumps(note.title)}\npassword: {json.dumps(password)}"
         # The table of contents would show every heading without the password.
         front += "\nenableToc: false"
+        if note.is_template:
+            # Groups them in the sidebar, with "start here" first; see quartz.config.yaml.
+            front += "\ntags: [template, first]" if note.path.stem == "start here" else "\ntags: [template]"
         # The page heading is removed below, so put it in the encrypted part.
         # Code is set aside so that examples of links and settings stay as written.
         code = []

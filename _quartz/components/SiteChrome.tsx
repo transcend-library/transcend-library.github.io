@@ -31,6 +31,17 @@ Element.prototype.addEventListener = function (type, handler, options) {
 }
 `
 
+// The sidebar's templates group starts open. After that, it stays how the reader left it.
+const openTemplates = `
+try {
+  const saved = JSON.parse(localStorage.getItem("fileTree") || "[]")
+  if (!saved.some((folder) => folder.path === "templates/index")) {
+    saved.push({ path: "templates/index", collapsed: false })
+    localStorage.setItem("fileTree", JSON.stringify(saved))
+  }
+} catch {}
+`
+
 // Opens the notes with the key in the access link (/notes/#key=...). The key is only
 // kept until the tab closes, for people who share a computer, and it's taken out of
 // the address bar so it doesn't end up in screenshots.
@@ -85,7 +96,7 @@ export const SiteBar = (() => {
       </nav>
     </div>
   )
-  Bar.beforeDOMLoaded = oneClickPerButton + accessLink
+  Bar.beforeDOMLoaded = oneClickPerButton + openTemplates + accessLink
   Bar.afterDOMLoaded = siteScripts
   return Bar
 }) satisfies QuartzComponentConstructor

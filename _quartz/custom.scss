@@ -263,6 +263,21 @@ body {
     font-weight: 400;
     font-size: 14px;
   }
+  ul li button .folder-title {
+    font-family: var(--bodyFont);
+  }
+  // On phones the menu covers the page, so start it below the header and menu button.
+  .explorer-content {
+    @media all and ($mobile) {
+      padding: calc(#{$barHeight} + 4rem) 18px 2rem;
+    }
+  }
+  // The templates group, below the drafts.
+  .explorer-ul > li:has(> .folder-container) {
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+    border-top: var(--tl-border);
+  }
   ul li a.active {
     text-decoration: underline;
     text-decoration-color: var(--tl-accent);

@@ -183,6 +183,29 @@ plugins:
     enabled: true
   - source: "@quartz-community/explorer"
     enabled: true
+    options:
+      folderClickBehavior: collapse  # the templates group has no page of its own
+      # Puts templates in their own group, below the drafts. publish-notes.py tags them.
+      mapFn: |-
+        (node) => {
+          if (node.slugSegments.length > 0) return
+          const isTemplate = (child) => child.data?.tags?.includes("template")
+          const templates = node.children.filter(isTemplate)
+          if (templates.length === 0) return
+          node.children = node.children.filter((child) => !isTemplate(child))
+          const group = node.makeChild(["templates"])
+          group.isFolder = true
+          group.children = templates
+        }
+      # A to Z, with the templates group last and its introduction first. Don't write
+      # page titles here: these settings aren't encrypted.
+      sortFn: |-
+        (a, b) => {
+          if (a.isFolder !== b.isFolder) return a.isFolder ? 1 : -1
+          const isStart = (node) => Boolean(node.data?.tags?.includes("first"))
+          if (isStart(a) !== isStart(b)) return isStart(a) ? -1 : 1
+          return a.displayName.localeCompare(b.displayName, undefined, { numeric: true, sensitivity: "base" })
+        }
     layout:
       position: left
       priority: 50
