@@ -34,6 +34,8 @@ __pycache__/
 # Plugins keep passwords in their settings (LiveSync does), so never commit them.
 **/.obsidian/plugins/
 **/.obsidian/community-plugins.json
+# Downloaded copy of assets/transcend-library.scss
+**/.obsidian/snippets/
 **/.trash/
 
 # Local Quartz build checkout for previews (see _quartz/README.md)

@@ -157,6 +157,7 @@ python3 _tools/make_previews.py
 | `assets/js/` | Small scripts: theme and text-size toggles, menu, image zoom (`nav.js`, `prefs.js`), database filters, table layout, relative dates, home cover stars |
 | `assets/img/` | Logos (`brand/`), covers, link previews (`previews/`), home cover artwork |
 | `assets/notion/` | Images from the Notion exports, by guide |
+| `assets/transcend-library.scss` | Makes Obsidian look like the site. Writers download the built `.css` (see `_livesync/preview-guide.md`) |
 | `assets/fonts/` | Apfel Grotezk (logo font), with its licence |
 | `_plugins/social.rb` | Link-preview images and descriptions |
 | `_tools/` | Notion converter and preview generator (not part of the built site) |
