@@ -69,7 +69,7 @@ plugins:
       wikilinks: true
       callouts: true
       mermaid: true
-      parseTags: true
+      parseTags: false  # so #library-discussion stays a channel name
       parseArrows: true
       parseBlockReferences: true
       enableInHtmlEmbed: false
@@ -149,7 +149,8 @@ plugins:
   - source: "@quartz-community/encrypted-pages"
     enabled: true
     options:
-      iterations: 600000
+      # Slow unlocking protects short passwords. Our key is 256 random bits, so it can be quick.
+      iterations: 1000
       passwordField: password
       unlistWhenEncrypted: true
       outputPath: static/encryptedContentIndex.json

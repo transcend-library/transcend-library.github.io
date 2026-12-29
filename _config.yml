@@ -63,5 +63,5 @@ exclude:
   - THEME-LICENSE.txt
   - README.md
   - vendor
-  - notes        # Obsidian vault, built separately (see _quartz/README.md)
+  - notes        # Obsidian vault, built separately (see _quartz/publish-notes.py)
   - _quartz      # Quartz config and build script for notes/

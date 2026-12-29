@@ -138,9 +138,14 @@ body {
       grid-template-columns: $sidebarWidth minmax(0, 1fr);
       padding: 0;
     }
+    // Long commands scroll sideways instead of widening the page.
+    @media all and ($mobile) {
+      grid-template-columns: minmax(0, 1fr);
+    }
 
     .center,
     footer {
+      width: 100%; // or long commands would stretch it, because of the auto margins
       max-width: 760px;
       min-width: 0;
       box-sizing: border-box;
@@ -363,6 +368,9 @@ article {
     border: var(--tl-soft-border);
     border-radius: 3px;
   }
+  :not(pre) > code {
+    overflow-wrap: anywhere; // long addresses wrap on phones
+  }
 
   blockquote:not(.callout) {
     margin: 1rem 0;
@@ -412,24 +420,9 @@ article {
   .table-container > table,
   table {
     margin: 0;
-  }
-}
-
-// Password box on locked notes.
-.encrypted-content,
-.encrypted-page {
-  input,
-  button {
-    font-family: var(--bodyFont);
-    border-radius: 0;
-  }
-  button {
-    border: var(--tl-border);
-    background: transparent;
-    color: var(--darkgray);
-    &:hover {
-      color: var(--tl-on-accent);
-      background-color: var(--tl-accent);
+    @media all and ($mobile) {
+      display: block; // wide tables scroll by themselves
+      overflow-x: auto;
     }
   }
 }

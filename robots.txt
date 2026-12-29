@@ -1,5 +1,5 @@
 # Keep the whole site out of search engines and crawlers.
 User-agent: *
 Disallow: /
-# Drafts (password-protected Quartz site); already covered by the line above.
+# Drafts (encrypted Quartz site); already covered by the line above.
 Disallow: /notes/

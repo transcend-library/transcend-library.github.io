@@ -38,12 +38,15 @@ __pycache__/
 **/.obsidian/snippets/
 **/.trash/
 
-# Local Quartz build checkout for previews (see _quartz/README.md)
+# Old Quartz preview checkout
 /.quartz-src/
 
 # Obsidian drafts: never commit these, the repo is public. Only the encrypted
-# pages in _notes-site/ go to GitHub (see _quartz/README.md).
+# pages in _notes-site/ go to GitHub (see _quartz/publish-notes.py).
 /notes/
+
+# The key in the /notes/ access link. Never commit it: the repo is public.
+/.notes-access-key
 
 # Quartz checkout used by _quartz/publish-notes.py
 /.quartz-publish/

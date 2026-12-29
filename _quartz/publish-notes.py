@@ -1,11 +1,13 @@
-"""Builds the password-protected /notes/ site from notes/ into _notes-site/.
+"""Builds the encrypted /notes/ site from notes/ into _notes-site/.
 
 Run it on your own computer, then commit _notes-site/. The Markdown in notes/
 is ignored by git, so GitHub only ever gets encrypted pages.
 
-Usage: python3 _quartz/publish-notes.py
+Usage: python3 _quartz/publish-notes.py [--new-link]
 
-It asks for the /notes/ password (or reads NOTES_PASSWORD, if set).
+It prints the access link, which has the key to the notes after the "#". Browsers
+don't send that part to the website. --new-link replaces the link, so old ones stop
+working once the new pages are pushed.
 
 Quartz encrypts the body of each note but not its title, description, tags, file
 name or images, so this script also:
@@ -16,7 +18,6 @@ name or images, so this script also:
 """
 
 import base64
-import getpass
 import hashlib
 import hmac
 import html
@@ -24,6 +25,7 @@ import json
 import mimetypes
 import os
 import re
+import secrets
 import shutil
 import subprocess
 import sys
@@ -40,6 +42,7 @@ ROOT = Path(__file__).resolve().parent.parent
 NOTES = Path(os.environ.get("NOTES_DIR", ROOT / "notes")).resolve()
 OUTPUT = Path(os.environ.get("NOTES_OUTPUT", ROOT / "_notes-site")).resolve()
 QUARTZ = ROOT / ".quartz-publish"
+KEY_FILE = ROOT / ".notes-access-key"
 
 SITE = "https://transcend-library.github.io"
 SKIP_FOLDERS = {"private"}
@@ -47,21 +50,30 @@ TEMPLATES = "templates"
 IMAGES = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".avif"}
 
 MD_LINK = re.compile(r'(!?)\[([^\]]*)\]\((?:<([^>]+)>|([^)\s]+))(?:\s+"[^"]*")?\)')
+CODE = re.compile(r"^[ \t]*(`{3,}|~{3,})[^\n]*\n.*?^[ \t]*\1[ \t]*$|(?<!`)(`+)(?!`)[^\n]+?(?<!`)\2(?!`)", re.S | re.M)
 WIKI_LINK = re.compile(r"(!?)\[\[([^\]|#]*)(#[^\]|]*)?(?:\|([^\]]*))?\]\]")
 
 
-def get_password():
-    password = os.environ.get("NOTES_PASSWORD")
-    if not password:
-        password = getpass.getpass("Password for /notes/: ")
-        if password != getpass.getpass("Same password again: "):
-            sys.exit("The passwords didn't match. Nothing was changed.")
-    if not password:
-        sys.exit("The password can't be empty. Nothing was changed.")
-    if len(password) < 16:
-        print("Warning: this password is short. Anyone can download the encrypted")
-        print("pages and try to guess it; four or more random words is safer.")
-    return password
+def get_key():
+    """The random key in the access link, and whether it's new.
+
+    It's kept in .notes-access-key, which git ignores, so the link stays the same
+    from one publish to the next. --new-link makes a new one.
+    """
+    key = os.environ.get("NOTES_KEY")
+    if not key and KEY_FILE.exists() and "--new-link" not in sys.argv:
+        key = KEY_FILE.read_text().strip()
+    if not key:
+        return secrets.token_hex(32), True
+    if not re.fullmatch(r"[0-9a-f]{64}", key):
+        sys.exit(f"The key in {KEY_FILE.name} is damaged. Run this again with --new-link to replace it.")
+    return key, False
+
+
+def save_key(key):
+    KEY_FILE.touch(mode=0o600)
+    KEY_FILE.chmod(0o600)
+    KEY_FILE.write_text(key + "\n")
 
 
 def run(*command, cwd=None):
@@ -162,7 +174,7 @@ def image_tag(path, alt, width=""):
     return f'<img src="data:{kind};base64,{data}" alt="{html.escape(alt)}"{size}>'
 
 
-def rewrite(note, by_path, images):
+def rewrite(note, text, by_path, images):
     candidates = [*by_path, *images]
 
     def markdown_link(match):
@@ -191,7 +203,7 @@ def rewrite(note, by_path, images):
             return image_tag(found, found.stem, label or "")
         return match.group(0)
 
-    return WIKI_LINK.sub(wiki_link, MD_LINK.sub(markdown_link, note.body))
+    return WIKI_LINK.sub(wiki_link, MD_LINK.sub(markdown_link, text))
 
 
 def read_notices():
@@ -262,9 +274,13 @@ def stage(notes, images, password, folder):
         # The table of contents would show every heading without the password.
         front += "\nenableToc: false"
         # The page heading is removed below, so put it in the encrypted part.
-        body = heading(note) + rewrite(note, by_path, images)
+        # Code is set aside so that examples of links and settings stay as written.
+        code = []
+        text = CODE.sub(lambda m: code.append(m.group(0)) or f"\0{len(code) - 1}\0", note.body)
+        body = heading(note) + rewrite(note, text, by_path, images)
         if not note.is_template:
             body = site_markup(body)
+        body = re.sub("\0(\\d+)\0", lambda m: code[int(m.group(1))], body)
         (folder / f"{note.slug}.md").write_text(f"---\n{front}\n---\n\n{body}", encoding="utf-8")
 
 
@@ -282,6 +298,26 @@ def clean(site):
         page = re.sub(r'<h1 class="article-title.*?</h1>', "", page, flags=re.S)
         page = re.sub(r'<details class="note-properties.*?</details>', "", page, flags=re.S)
         path.write_text(page, encoding="utf-8")
+
+
+def use_link(site):
+    """Replaces Quartz's password box with a note about the access link."""
+    # \u2019 is an apostrophe that can't end the text early in JavaScript.
+    message = (r"You need the library\u2019s access link to read this. Open your link again, or ask a "
+               "librarian for the latest one.")
+    changed = 0
+    for path in site.rglob("*.js"):
+        text = path.read_text(encoding="utf-8")
+        new, words = re.subn(r"This page is encrypted\. Enter the password to view its content\.", lambda _: message, text)
+        new, box = re.subn(r"""'<div class="encrypted-page-input-row">',.*?"</div>",""", "", new, flags=re.S)
+        if words and box:
+            path.write_text(new, encoding="utf-8")
+            copy = site.parent / "check.mjs"
+            copy.write_text(new, encoding="utf-8")
+            run("node", "--check", copy)  # stops if the edit broke the script
+            changed += 1
+    if changed != 1:
+        sys.exit("Stopped: Quartz's password script has changed, so use_link() needs updating.")
 
 
 def refresh_menu(site):
@@ -363,7 +399,7 @@ def check(site, notes, password):
 def main():
     if not (NOTES / "index.md").is_file():
         sys.exit(f"{NOTES} has no index.md. Nothing was changed.")
-    password = get_password()
+    password, is_new = get_key()  # Quartz calls it a password
     notes, images, skipped, drafts = collect(password)
     set_up_quartz()
 
@@ -374,11 +410,14 @@ def main():
         stage(notes, images, password, staged)
         run("npx", "quartz", "build", "-d", staged, "-o", site, cwd=QUARTZ)
         clean(site)
+        use_link(site)
         refresh_menu(site)
         check(site, notes, password)
         if OUTPUT.exists():
             shutil.rmtree(OUTPUT)
         shutil.copytree(site, OUTPUT)
+        if is_new:
+            save_key(password)
 
     print(f"\nEncrypted {len(notes)} notes into {OUTPUT.name}/. Commit that folder to publish them.")
     if drafts:
@@ -389,6 +428,10 @@ def main():
         print("Left out (only notes and images can be encrypted):")
         for path in skipped:
             print(f"  {path}")
+    print("\nAccess link (only share it privately, with librarians):")
+    print(f"  {SITE}/notes/#key={password}")
+    if is_new:
+        print("This link is new. It works once you push, and any older link stops working then.")
 
 
 if __name__ == "__main__":

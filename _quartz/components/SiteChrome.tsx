@@ -15,7 +15,7 @@ try {
 } catch {}
 
 // Quartz sets up its sidebar buttons when a page opens, and again when a
-// password-locked note unlocks, without removing the first set. One click then
+// locked note unlocks, without removing the first set. One click then
 // counts twice and the light/dark button switches straight back. This keeps
 // only the newest click handler on each of those buttons.
 const oneClickPerButton = `
@@ -29,6 +29,21 @@ Element.prototype.addEventListener = function (type, handler, options) {
   }
   return add.call(this, type, handler, options)
 }
+`
+
+// Opens the notes with the key in the access link (/notes/#key=...). The key is only
+// kept until the tab closes, for people who share a computer, and it's taken out of
+// the address bar so it doesn't end up in screenshots.
+const accessLink = `
+const useLink = () => {
+  const key = /^#key=([0-9a-f]{64})$/.exec(location.hash)?.[1]
+  if (!key) return false
+  sessionStorage.setItem("encrypted-pages-passwords", JSON.stringify([key]))
+  history.replaceState(history.state, "", location.pathname + location.search)
+  return true
+}
+useLink()
+window.addEventListener("hashchange", () => useLink() && location.reload())
 `
 
 // The main site's card filters and table tidying. They run once on whatever is on
@@ -70,7 +85,7 @@ export const SiteBar = (() => {
       </nav>
     </div>
   )
-  Bar.beforeDOMLoaded = oneClickPerButton
+  Bar.beforeDOMLoaded = oneClickPerButton + accessLink
   Bar.afterDOMLoaded = siteScripts
   return Bar
 }) satisfies QuartzComponentConstructor
