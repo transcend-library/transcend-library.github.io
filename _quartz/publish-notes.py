@@ -28,6 +28,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from datetime import date
 from pathlib import Path
 from urllib.parse import unquote
 
@@ -40,7 +41,9 @@ NOTES = Path(os.environ.get("NOTES_DIR", ROOT / "notes")).resolve()
 OUTPUT = Path(os.environ.get("NOTES_OUTPUT", ROOT / "_notes-site")).resolve()
 QUARTZ = ROOT / ".quartz-publish"
 
-SKIP_FOLDERS = {"templates", "private"}
+SITE = "https://transcend-library.github.io"
+SKIP_FOLDERS = {"private"}
+TEMPLATES = "templates"
 IMAGES = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".avif"}
 
 MD_LINK = re.compile(r'(!?)\[([^\]]*)\]\((?:<([^>]+)>|([^)\s]+))(?:\s+"[^"]*")?\)')
@@ -85,6 +88,7 @@ def set_up_quartz():
     for component in (ROOT / "_quartz/components").glob("*.tsx"):
         shutil.copy(component, QUARTZ / "quartz/components")
     shutil.copy(ROOT / "_quartz/custom.scss", QUARTZ / "quartz/styles")
+    shutil.copy(ROOT / "_sass/_notion.scss", QUARTZ / "quartz/styles/_site-notion.scss")
     shutil.copy(ROOT / "assets/img/favicon.png", QUARTZ / "quartz/static/icon.png")
     shutil.copy(ROOT / "assets/img/social-card.png", QUARTZ / "quartz/static/og-image.png")
     run("npx", "quartz", "plugin", "install", "--from-config", cwd=QUARTZ)
@@ -102,6 +106,17 @@ class Note:
         self.is_draft = bool(re.search(r"^draft:\s*[\"']?true\b", front, re.M | re.I))
         title = re.search(r"^title:[ \t]*(.+?)[ \t]*$", front, re.M)
         self.title = title.group(1).strip("\"'") if title else path.stem
+        self.is_template = TEMPLATES in self.relative.parts[:-1]
+        if self.is_template:
+            self.is_draft = False  # "draft: true" is for notes made from the template
+            settings = [line for line in front.split("\n") if line.strip() and not line.startswith("title:")]
+            if settings:
+                # The settings are the point of these, so show the whole file to copy.
+                self.title = path.stem
+                self.body = f"~~~~~markdown\n{text.rstrip()}\n~~~~~\n"
+            if not self.title.lower().startswith("template"):
+                self.title = f"Template: {self.title}"
+        self.settings = dict(re.findall(r"^(\w+):[ \t]*(.+?)[ \t]*$", front, re.M))
         self.is_home = self.relative == Path("index.md")
         # Keyed with the password, so names can't be guessed and checked.
         key = hmac.new(password.encode(), self.relative.as_posix().encode(), hashlib.sha256)
@@ -109,7 +124,7 @@ class Note:
 
 
 def collect(password):
-    notes, files, skipped = [], [], []
+    notes, files, skipped, drafts = [], [], [], []
     for path in sorted(NOTES.rglob("*")):
         parts = path.relative_to(NOTES).parts
         if not path.is_file() or any(p.startswith(".") for p in parts):
@@ -118,13 +133,12 @@ def collect(password):
             continue
         if path.suffix.lower() == ".md":
             note = Note(path, password)
-            if not note.is_draft:
-                notes.append(note)
+            (drafts if note.is_draft else notes).append(note)
         elif path.suffix.lower() in IMAGES:
             files.append(path)
         else:
             skipped.append(path.relative_to(NOTES))
-    return notes, files, skipped
+    return notes, files, skipped, drafts
 
 
 def find(target, note, candidates):
@@ -180,6 +194,66 @@ def rewrite(note, by_path, images):
     return WIKI_LINK.sub(wiki_link, MD_LINK.sub(markdown_link, note.body))
 
 
+def read_notices():
+    """The wording in content/_data/notices.yml, by name."""
+    text = (ROOT / "content/_data/notices.yml").read_text(encoding="utf-8")
+    found = re.findall(r"^(\w+): *>-\n((?:[ \t]+.*\n?)+)", text, re.M)
+    return {name: " ".join(line.strip() for line in body.splitlines()) for name, body in found}
+
+
+def long_date(text):
+    try:
+        day = date.fromisoformat(text.strip("\"'")[:10])
+    except ValueError:
+        return ""
+    return f"{day.day} {day:%B %Y}"
+
+
+def site_markup(body):
+    """Turns the main site's own code (Jekyll) into something Quartz understands."""
+    notices = read_notices()
+
+    def include(match):
+        name, options = match.group(1), dict(re.findall(r'(\w+)="([^"]*)"', match.group(2)))
+        if name == "notice":
+            return notices.get(options.get("audience"), notices["community"])
+        if name == "relative-time" and long_date(options.get("date", "")):
+            return options.get("prefix", "") + long_date(options["date"])
+        return match.group(0)
+
+    body = re.sub(r"\{%-?\s*include ([\w-]+)\.html(.*?)-?%\}", include, body)
+    body = re.sub(r"\{\{\s*site\.baseurl\s*\}\}", "", body)
+    # Links and images on the main site, written from its root.
+    body = re.sub(r'(\]\(|(?:href|src)=")(/(?!/))', rf"\g<1>{SITE}\2", body)
+    body = re.sub(r"^[*-] .*\n\{:toc\}[ \t]*$", "", body, flags=re.M)
+    # A heading's own id, so links to it work; then drop other {: ...} lines.
+    body = re.sub(r"^(#+ .*)\n\{:\s*#([\w-]+)[^}]*\}[ \t]*$", r'<a id="\2"></a>\n\n\1', body, flags=re.M)
+    return re.sub(r"^[ \t]*\{:[^}\n]*\}[ \t]*$\n?", "", body, flags=re.M)
+
+
+def heading(note):
+    """The page's title, with the cover and dates if it's written as a guide."""
+    if note.is_home:
+        return ""
+    settings = {} if note.is_template else note.settings
+    if settings.get("layout") != "guide":
+        return f"# {note.title}\n\n"
+    value = lambda name: html.escape(settings.get(name, "").strip("\"'"))
+    parts = []
+    if cover := value("cover"):
+        src = SITE + cover if cover.startswith("/") else cover
+        full = " cover-full" if value("cover_full") == "true" else ""
+        position = value("cover_position") or "50%"
+        parts.append(f'<div class="cover{full}"><img src="{src}" alt="{value("cover_alt")}" '
+                     f'style="object-position: center {position}"></div>')
+    parts.append(f'<h1 class="page-title">{html.escape(note.title)}</h1>')
+    dates = [f"{label} {long_date(value(name))}" for label, name in
+             (("Published", "date"), ("Updated", "last_modified_at")) if long_date(value(name))]
+    if dates:
+        parts.append(f'<p class="page-meta">{" · ".join(dates)}</p>')
+    return "\n".join(parts) + "\n\n"
+
+
 def stage(notes, images, password, folder):
     by_path = {note.path: note for note in notes}
     for note in notes:
@@ -188,8 +262,9 @@ def stage(notes, images, password, folder):
         # The table of contents would show every heading without the password.
         front += "\nenableToc: false"
         # The page heading is removed below, so put it in the encrypted part.
-        heading = "" if note.is_home else f"# {note.title}\n\n"
-        body = heading + rewrite(note, by_path, images)
+        body = heading(note) + rewrite(note, by_path, images)
+        if not note.is_template:
+            body = site_markup(body)
         (folder / f"{note.slug}.md").write_text(f"---\n{front}\n---\n\n{body}", encoding="utf-8")
 
 
@@ -207,6 +282,34 @@ def clean(site):
         page = re.sub(r'<h1 class="article-title.*?</h1>', "", page, flags=re.S)
         page = re.sub(r'<details class="note-properties.*?</details>', "", page, flags=re.S)
         path.write_text(page, encoding="utf-8")
+
+
+def refresh_menu(site):
+    """Makes open tabs load the new menu after each publish.
+
+    Quartz's password plugin saves the unlocked menu in the browser tab by position,
+    so after an update it can mix old and new entries up and hide notes. Giving each
+    build its own saved menu and file addresses avoids that.
+    """
+    index = site / "static/encryptedContentIndex.json"
+    build = hashlib.sha256(index.read_bytes()).hexdigest()[:12]
+    saved = "encrypted-pages:decryptedShadowEntries"
+    scripts = [p for p in site.rglob("*.js") if saved in p.read_text(encoding="utf-8")]
+    if not scripts:
+        sys.exit("Stopped: Quartz's password script has changed, so refresh_menu() needs updating.")
+    for path in scripts:
+        text = path.read_text(encoding="utf-8").replace(saved, f"{saved}:{build}")
+        text = text.replace("encryptedContentIndex.json", f"encryptedContentIndex.json?v={build}")
+        path.write_text(text, encoding="utf-8")
+    # Point to the changed scripts at new addresses: first in the script that loads
+    # them, then in the pages that load that one.
+    loaders = [p for p in site.glob("postscript-*.js")]
+    for changed, users in ((scripts, loaders), (loaders, site.rglob("*.html"))):
+        for path in users:
+            text = path.read_text(encoding="utf-8")
+            for script in changed:
+                text = text.replace(f'{script.name}"', f'{script.name}?v={build}"')
+            path.write_text(text, encoding="utf-8")
 
 
 def check(site, notes, password):
@@ -261,7 +364,7 @@ def main():
     if not (NOTES / "index.md").is_file():
         sys.exit(f"{NOTES} has no index.md. Nothing was changed.")
     password = get_password()
-    notes, images, skipped = collect(password)
+    notes, images, skipped, drafts = collect(password)
     set_up_quartz()
 
     # The temporary folder holds readable notes; it's deleted even on errors.
@@ -271,12 +374,17 @@ def main():
         stage(notes, images, password, staged)
         run("npx", "quartz", "build", "-d", staged, "-o", site, cwd=QUARTZ)
         clean(site)
+        refresh_menu(site)
         check(site, notes, password)
         if OUTPUT.exists():
             shutil.rmtree(OUTPUT)
         shutil.copytree(site, OUTPUT)
 
     print(f"\nEncrypted {len(notes)} notes into {OUTPUT.name}/. Commit that folder to publish them.")
+    if drafts:
+        print("Left out (these have \"draft: true\" at the top; remove that line to publish them):")
+        for note in drafts:
+            print(f"  {note.relative}")
     if skipped:
         print("Left out (only notes and images can be encrypted):")
         for path in skipped:

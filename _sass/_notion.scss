@@ -1,6 +1,8 @@
 /**
  * Styles for Notion blocks that jekyll-theme-console has no equivalent for.
  * Markup is produced by _tools/notion2jekyll.py.
+ * Also used by /notes/ (see _quartz/custom.scss), so keep to plain CSS and the
+ * colour variables from _colors.scss.
  */
 
 /* Page cover + icon */
@@ -12,7 +14,7 @@
 .page-meta { color: var(--muted-color); font-size: 0.9em; margin: 0.6em 0 1.4em; }
 
 /* Callouts — border colour alternates blue / pink / purple (set by the converter) */
-.callout { display: flex; gap: 12px; margin: 0 0 15px; padding: 12px 14px; background: var(--panel-background); border-left: 4px solid var(--callout-colour, var(--accent)); }
+aside.callout { display: flex; gap: 12px; margin: 0 0 15px; padding: 12px 14px; background: var(--panel-background); border-left: 4px solid var(--callout-colour, var(--accent)); }
 .callout-blue { --callout-colour: var(--callout-blue); }
 .callout-pink { --callout-colour: var(--callout-pink); }
 .callout-purple { --callout-colour: var(--callout-purple); }

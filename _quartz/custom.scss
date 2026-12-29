@@ -1,9 +1,10 @@
 @use "./variables.scss" as *;
+@use "sass:meta";
 
 // Styles that make /notes/ match the main site (_sass/base.scss and
 // _sass/_colors.scss): Milk / Dark Jungle Green, dashed console rules,
 // pink-underlined links, IBM Plex Mono text and Inter headings.
-// Copied over Quartz's quartz/styles/custom.scss by .github/workflows/pages.yml.
+// Copied over Quartz's quartz/styles/custom.scss by _quartz/publish-notes.py.
 
 $barHeight: 56px;
 $sidebarWidth: 280px;
@@ -368,6 +369,49 @@ article {
     padding: 0.4rem 1rem;
     border-left: 3px solid var(--tl-accent);
     background: var(--tl-panel);
+  }
+}
+
+// ---- The main site's callouts, tables, cards and tags ----
+// Loaded straight from the main site (_sass/_notion.scss), using its variable names.
+article {
+  --accent: var(--tl-accent);
+  --background-color: var(--light);
+  --text-color: var(--darkgray);
+  --link-color: var(--darkgray);
+  --link-underline: var(--tl-accent);
+  --muted-color: var(--tl-muted);
+  --border: var(--tl-border);
+  --soft-border: var(--tl-soft-border);
+  --panel-background: var(--tl-panel);
+  --callout-blue: #74d7ec;
+  --callout-pink: #ffafc7;
+  --callout-purple: #967bb6;
+
+  @include meta.load-css("site-notion");
+
+  aside.callout {
+    border-radius: 0;
+  }
+  .callout-body > :first-child {
+    margin-top: 0;
+  }
+  .cover img {
+    margin: 0;
+    border-radius: 0;
+  }
+  h1.page-title {
+    font-size: 2rem;
+    line-height: 1.25;
+    margin: 0.5rem 0 0.75rem;
+  }
+  h3.db-card-title {
+    font-size: 1.08em;
+    line-height: 1.3;
+  }
+  .table-container > table,
+  table {
+    margin: 0;
   }
 }
 

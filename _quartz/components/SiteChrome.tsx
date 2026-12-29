@@ -1,6 +1,6 @@
 // Site-specific pieces for the /notes/ Quartz site, so it matches the main
 // Jekyll site (transcend-library.github.io). Copied into Quartz's components
-// folder by .github/workflows/pages.yml; wired into the layout by
+// folder by _quartz/publish-notes.py; wired into the layout by
 // _quartz/quartz.ts. Styles for these live in _quartz/custom.scss.
 //
 // Links and images are root-relative: /notes/ is served from the same site.
@@ -31,6 +31,28 @@ Element.prototype.addEventListener = function (type, handler, options) {
 }
 `
 
+// The main site's card filters and table tidying. They run once on whatever is on
+// the page, so load them again when a note opens or unlocks.
+const siteScripts = `
+const load = (name) => {
+  const script = document.createElement("script")
+  script.src = "/assets/js/" + name
+  script.onload = () => script.remove()
+  document.head.append(script)
+}
+const enhance = () => {
+  const fresh = (selector) => {
+    const found = [...document.querySelectorAll(selector)].filter((el) => !el.dataset.enhanced)
+    found.forEach((el) => (el.dataset.enhanced = "true"))
+    return found.length > 0
+  }
+  if (fresh("article .db-cards")) load("db-filter.js")
+  if (fresh("article table")) load("tables.js")
+}
+document.addEventListener("nav", enhance)
+document.addEventListener("render", enhance)
+`
+
 // The main site's header: logo and wordmark on the left, menu on the right,
 // between two dashed rules (see _includes/header.html).
 export const SiteBar = (() => {
@@ -49,6 +71,7 @@ export const SiteBar = (() => {
     </div>
   )
   Bar.beforeDOMLoaded = oneClickPerButton
+  Bar.afterDOMLoaded = siteScripts
   return Bar
 }) satisfies QuartzComponentConstructor
 

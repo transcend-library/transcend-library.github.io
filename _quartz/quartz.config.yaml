@@ -11,7 +11,6 @@ configuration:
   baseUrl: transcend-library.github.io/notes
   ignorePatterns:
     - private
-    - templates
     - .obsidian
     - .trash
   theme:

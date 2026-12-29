@@ -7,7 +7,7 @@ await Promise.all([
   import("./static/scripts/script-5-7e107d7e.js"),
   import("./static/scripts/script-6-5ef560a8.js"),
   import("./static/scripts/script-7-632b2822.js"),
-  import("./static/scripts/script-8-296b30c3.js"),
+  import("./static/scripts/script-8-296b30c3.js?v=093409fb62be"),
   import("./static/scripts/script-9-be15df42.js")
 ]);
 await import("./static/scripts/script-10-4a1444dc.js");

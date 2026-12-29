@@ -29,7 +29,7 @@ npm ci --prefix .quartz-src
 Then copy in the site's styling:
 
 ```bash
-cp _quartz/quartz.ts .quartz-src/ && cp _quartz/custom.scss .quartz-src/quartz/styles/ && cp _quartz/components/*.tsx .quartz-src/quartz/components/
+cp _quartz/quartz.ts .quartz-src/ && cp _quartz/custom.scss .quartz-src/quartz/styles/ && cp _sass/_notion.scss .quartz-src/quartz/styles/_site-notion.scss && cp _quartz/components/*.tsx .quartz-src/quartz/components/
 ```
 
 ## Start the preview
@@ -72,9 +72,9 @@ git add _notes-site && git commit -m "Update /notes/" -- _notes-site && git push
 
 - **No password locally.** The password is only added by the publish script. While the
   preview runs, others on the same Wi-Fi may be able to open it, so stop it on public networks.
-- **What doesn't show up:** notes with `draft: true`, and anything in `templates/` or
-  `private/`. (If you edit a template while the preview is running, it may appear until you
-  restart the preview. It won't be published.)
+- **What doesn't show up:** notes with `draft: true`, and anything in `private/`.
+  Notes made from the note template start with `draft: true`; remove that line to publish
+  them. Templates do get published, as pages to copy from.
 - Don't use `npx quartz sync`; it's
   for a different kind of setup.
 - **Changing how /notes/ looks:** changes to `quartz.config.yaml` are picked up by
