@@ -91,7 +91,7 @@ doctors:
       - label: HealthHub listing
         url: https://eservices.healthhub.sg/healthhubng/public/services/directory/clinicDetails/61/159739/CHUAH-CLINIC-SURGERY-PTE-LTD
 
-  - name: Untitled
+  - name: Finest Health
     type:
       - General Practitioner
     provides:
