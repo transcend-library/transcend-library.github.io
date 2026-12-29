@@ -3,6 +3,7 @@
 // - Search matches any text on a card.
 // - "Type" tags (the card subtitle): a card matches if it has ANY selected type.
 // - Other tag groups (e.g. "What they provide"): a card must have ALL selected tags.
+// Add data-filter="off" to a grid to leave the search box out.
 // Without JS the cards simply all show.
 (function () {
   var grids = document.querySelectorAll(".db-cards");
@@ -12,7 +13,7 @@
 
   grids.forEach(function (grid, gi) {
     var cards = Array.prototype.slice.call(grid.querySelectorAll(".db-card"));
-    if (cards.length < 4) return;
+    if (cards.length < 4 || grid.getAttribute("data-filter") === "off") return;
 
     // Collect tag groups from the cards: [{name, any, values: [{text, cls}]}]
     var groups = [];

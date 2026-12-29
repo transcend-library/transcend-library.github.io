@@ -6,4 +6,4 @@ permalink: /guide/
 
 # Guides
 
-{% include guide-list.html %}
+{% include guide-cards.html %}

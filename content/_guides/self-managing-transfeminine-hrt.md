@@ -83,13 +83,43 @@ This is the most important portion of *safe* self-management. While it may be po
 
 Here are several blood tests that will be essential depending on what you are using to self-manage your medical transition:
 
-<div class="table-wrap"><table>
-<tr><td><u>Transfeminine pre-HRT baseline<br><br></u>You don’t need to get a baseline test, especially if you can’t afford it; hospital tests and clinic tests can always refer to a baseline rate for AMAB people. <u><br><br></u>Full blood cell count<br>Testosterone<br>Estradiol<br>Prolactin<br>Fasting glucose or haemoglobin A1C blood sugar test<br>Thyroid panel</td></tr>
-<tr><td><u>Estradiol monotherapy<br><br></u>Critical each time: <em>Estradiol, testosterone<br></em>Optional: <em>Prolactin, full blood cell count, dihydrotestosterone </em></td></tr>
-<tr><td><u>Estradiol with spironolactone</u><br><br>Critical each time: <em>Estradiol, testosterone<br></em>Optional: <em>Urea and electrolyte test, prolactin, full blood cell count, dihydrotestosterone</em></td></tr>
-<tr><td><u>Estradiol with cyproterone acetate<br><br></u>Critical each time: <em>Estradiol, testosterone, prolactin<br></em>Optional: <em>Vitamin B12, liver function panel, full blood cell count, dihydrotestosterone</em></td></tr>
-<tr><td><u>Estradiol with bicalutamide<br><br></u>Critical each time: <em>Estradiol, testosterone, liver function panel<br></em>Optional: <em>Prolactin, full blood cell count, dihydrotestosterone</em></td></tr>
-</table></div>
+<div class="db-cards" data-filter="off">
+<article class="db-card">
+<h3 class="db-card-title">Transfeminine pre-HRT baseline</h3>
+<p style="margin: 0;">You don’t need to get a baseline test, especially if you can’t afford it; hospital tests and clinic tests can always refer to a baseline rate for AMAB people.</p>
+<dl class="db-card-fields">
+<dt>Tests</dt><dd>Full blood cell count<br>Testosterone<br>Estradiol<br>Prolactin<br>Fasting glucose or haemoglobin A1C blood sugar test<br>Thyroid panel</dd>
+</dl>
+</article>
+<article class="db-card">
+<h3 class="db-card-title">Estradiol monotherapy</h3>
+<dl class="db-card-fields">
+<dt>Critical each time</dt><dd>Estradiol, testosterone</dd>
+<dt>Optional</dt><dd>Prolactin, full blood cell count, dihydrotestosterone</dd>
+</dl>
+</article>
+<article class="db-card">
+<h3 class="db-card-title">Estradiol with spironolactone</h3>
+<dl class="db-card-fields">
+<dt>Critical each time</dt><dd>Estradiol, testosterone</dd>
+<dt>Optional</dt><dd>Urea and electrolyte test, prolactin, full blood cell count, dihydrotestosterone</dd>
+</dl>
+</article>
+<article class="db-card">
+<h3 class="db-card-title">Estradiol with cyproterone acetate</h3>
+<dl class="db-card-fields">
+<dt>Critical each time</dt><dd>Estradiol, testosterone, prolactin</dd>
+<dt>Optional</dt><dd>Vitamin B12, liver function panel, full blood cell count, dihydrotestosterone</dd>
+</dl>
+</article>
+<article class="db-card">
+<h3 class="db-card-title">Estradiol with bicalutamide</h3>
+<dl class="db-card-fields">
+<dt>Critical each time</dt><dd>Estradiol, testosterone, liver function panel</dd>
+<dt>Optional</dt><dd>Prolactin, full blood cell count, dihydrotestosterone</dd>
+</dl>
+</article>
+</div>
 
 *Getting blood tests*
 
@@ -100,9 +130,7 @@ You can find a list of doctors in the private sector here: [🥼List of private 
 #### Acquiring safe medication
 {: #acquiring-safe-medication}
 
-There are several safe medication sources, all online. Since the demise of [hrt.cafe](http://hrt.cafe), several other sites have sprung up, all offering the same directories:
-
-- [https://valerie.vg/](https://valerie.vg/)
+There are several safe medication sources, all online, but the big one that we recommend is [valerie.vg](https://valerie.vg/).
 
 *Before you make your purchase*
 
