@@ -47,6 +47,7 @@ KEY_FILE = ROOT / ".notes-access-key"
 SITE = "https://transcend-library.github.io"
 SKIP_FOLDERS = {"private"}
 TEMPLATES = "templates"
+GUIDES = "guides"
 IMAGES = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".avif"}
 
 MD_LINK = re.compile(r'(!?)\[([^\]]*)\]\((?:<([^>]+)>|([^)\s]+))(?:\s+"[^"]*")?\)')
@@ -136,6 +137,15 @@ class Note:
         # Keyed with the password, so names can't be guessed and checked.
         key = hmac.new(password.encode(), self.relative.as_posix().encode(), hashlib.sha256)
         self.slug = "index" if self.is_home else "n-" + key.hexdigest()[:16]
+
+    def sidebar_tags(self):
+        """The sidebar group it goes in, and whether it comes first there. See quartz.config.yaml."""
+        introductions = {"README.md": GUIDES, f"{TEMPLATES}/start here.md": TEMPLATES}
+        if group := introductions.get(self.relative.as_posix()):
+            return [group, "first"]
+        if self.is_template:
+            return [TEMPLATES]
+        return [GUIDES] if self.relative.parts[0] == GUIDES else []
 
 
 def collect(password):
@@ -346,9 +356,8 @@ def stage(notes, images, password, folder):
         front = f"title: {json.dumps(note.title)}\npassword: {json.dumps(password)}"
         # The table of contents would show every heading without the password.
         front += "\nenableToc: false"
-        if note.is_template:
-            # Groups them in the sidebar, with "start here" first; see quartz.config.yaml.
-            front += "\ntags: [template, first]" if note.path.stem == "start here" else "\ntags: [template]"
+        if tags := note.sidebar_tags():
+            front += f"\ntags: {json.dumps(tags)}"
         # The page heading is removed below, so put it in the encrypted part.
         # Code is set aside so that examples of links and settings stay as written.
         code = []

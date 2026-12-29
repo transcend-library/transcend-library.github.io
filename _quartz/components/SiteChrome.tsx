@@ -31,14 +31,14 @@ Element.prototype.addEventListener = function (type, handler, options) {
 }
 `
 
-// The sidebar's templates group starts open. After that, it stays how the reader left it.
-const openTemplates = `
+// The sidebar's groups start open. After that, they stay how the reader left them.
+const openGroups = `
 try {
   const saved = JSON.parse(localStorage.getItem("fileTree") || "[]")
-  if (!saved.some((folder) => folder.path === "templates/index")) {
-    saved.push({ path: "templates/index", collapsed: false })
-    localStorage.setItem("fileTree", JSON.stringify(saved))
+  for (const path of ["drafts/index", "guides/index", "templates/index"]) {
+    if (!saved.some((folder) => folder.path === path)) saved.push({ path, collapsed: false })
   }
+  localStorage.setItem("fileTree", JSON.stringify(saved))
 } catch {}
 `
 
@@ -96,7 +96,7 @@ export const SiteBar = (() => {
       </nav>
     </div>
   )
-  Bar.beforeDOMLoaded = oneClickPerButton + openTemplates + accessLink
+  Bar.beforeDOMLoaded = oneClickPerButton + openGroups + accessLink
   Bar.afterDOMLoaded = siteScripts
   return Bar
 }) satisfies QuartzComponentConstructor

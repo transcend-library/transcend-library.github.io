@@ -272,8 +272,8 @@ body {
       padding: calc(#{$barHeight} + 4rem) 18px 2rem;
     }
   }
-  // The templates group, below the drafts.
-  .explorer-ul > li:has(> .folder-container) {
+  // A line between the drafts, guides and templates groups.
+  .explorer-ul > li:has(> .folder-container) ~ li:has(> .folder-container) {
     margin-top: 0.75rem;
     padding-top: 0.75rem;
     border-top: var(--tl-border);

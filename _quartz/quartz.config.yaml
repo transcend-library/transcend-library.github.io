@@ -184,26 +184,29 @@ plugins:
   - source: "@quartz-community/explorer"
     enabled: true
     options:
-      folderClickBehavior: collapse  # the templates group has no page of its own
-      # Puts templates in their own group, below the drafts. publish-notes.py tags them.
+      folderClickBehavior: collapse  # the groups have no pages of their own
+      # Sorts pages into groups: guides and templates, which publish-notes.py tags, and
+      # drafts for the rest. Don't write page titles here: these settings aren't encrypted.
       mapFn: |-
         (node) => {
           if (node.slugSegments.length > 0) return
-          const isTemplate = (child) => child.data?.tags?.includes("template")
-          const templates = node.children.filter(isTemplate)
-          if (templates.length === 0) return
-          node.children = node.children.filter((child) => !isTemplate(child))
-          const group = node.makeChild(["templates"])
-          group.isFolder = true
-          group.children = templates
+          const groupOf = (page) =>
+            ["guides", "templates"].find((name) => page.data?.tags?.includes(name)) ?? "drafts"
+          const pages = node.children
+          node.children = []
+          for (const name of ["drafts", "guides", "templates"]) {
+            const inGroup = pages.filter((page) => groupOf(page) === name)
+            if (inGroup.length === 0) continue
+            const group = node.makeChild([name])
+            group.isFolder = true
+            group.children = inGroup
+          }
         }
-      # A to Z, with the templates group last and its introduction first. Don't write
-      # page titles here: these settings aren't encrypted.
+      # A to Z, for the groups and the pages in them, with each group's introduction first.
       sortFn: |-
         (a, b) => {
-          if (a.isFolder !== b.isFolder) return a.isFolder ? 1 : -1
-          const isStart = (node) => Boolean(node.data?.tags?.includes("first"))
-          if (isStart(a) !== isStart(b)) return isStart(a) ? -1 : 1
+          const isFirst = (node) => Boolean(node.data?.tags?.includes("first"))
+          if (isFirst(a) !== isFirst(b)) return isFirst(a) ? -1 : 1
           return a.displayName.localeCompare(b.displayName, undefined, { numeric: true, sensitivity: "base" })
         }
     layout:
