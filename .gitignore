@@ -31,6 +31,9 @@ __pycache__/
 # Obsidian (per-device UI state, changes constantly)
 **/.obsidian/workspace*.json
 **/.obsidian/cache
+# Plugins keep passwords in their settings (LiveSync does), so never commit them.
+**/.obsidian/plugins/
+**/.obsidian/community-plugins.json
 **/.trash/
 
 # Local Quartz build checkout for previews (see _quartz/README.md)
@@ -42,3 +45,6 @@ __pycache__/
 
 # Quartz checkout used by _quartz/publish-notes.py
 /.quartz-publish/
+
+# Tools for building the notes admin page
+/_livesync/node_modules/

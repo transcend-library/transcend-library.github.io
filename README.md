@@ -91,6 +91,7 @@ Then open http://localhost:4000. Most changes appear on refresh; changes to
 The drafts in `notes/` are not in this repo, because it is public. They are encrypted on
 an editor's computer and only the result, `_notes-site/`, is committed. See
 [`_quartz/README.md`](_quartz/README.md) to preview and publish them.
+To share them with the team, see [`_livesync/README.md`](_livesync/README.md).
 
 ## Deploying
 

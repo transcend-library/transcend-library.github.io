@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; form-action 'none'; base-uri 'none'">
+<title>library notes admin</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><h1>library notes admin</h1></header>
+<p id="message" role="status" hidden></p>
+
+<form id="sign-in" class="card">
+  <h2>Sign in</h2>
+  <p>Use the admin account for the database server, not an Obsidian or Discord login.</p>
+  <label>Username <input id="username" autocomplete="username" autocapitalize="none" required></label>
+  <label>Password <input id="password" type="password" autocomplete="current-password" required></label>
+  <details><summary>Server address</summary>
+    <label>Address <input id="server-address" type="url" required></label>
+    <p>Leave this as it is unless your guide says otherwise.</p>
+  </details>
+  <button>Sign in</button>
+</form>
+
+<main id="main" hidden>
+  <section class="card">
+    <h2>Right now</h2>
+    <p id="status"></p>
+    <button type="button" id="check-again">Check again</button>
+    <button type="button" id="sign-out">Sign out</button>
+  </section>
+
+  <details class="card" id="server"><summary>Server settings</summary>
+    <ul id="server-list"></ul>
+  </details>
+
+  <section class="card">
+    <h2 id="reset-title">Set up sharing</h2>
+    <h3>Step 1: make a new passphrase</h3>
+    <div id="reset-warning">
+      <p>This locks everyone out until you invite them again. Before you start:</p>
+      <ul>
+        <li>Ask everyone to open Obsidian and let it finish syncing, then stop editing.</li>
+        <li>Check that your own Obsidian has everyone's latest changes.</li>
+        <li>Make a copy of your library folder.</li>
+      </ul>
+    </div>
+    <form id="reset-form">
+      <label>Folders to share <input id="folders" value="content, notes, assets" required></label>
+      <button id="reset-button">Set up sharing</button>
+    </form>
+    <div id="new-key"></div>
+    <div id="finish">
+      <h3>Step 2: upload your notes</h3>
+      <p>In Obsidian, use your own setup link with the option “I am setting this up for the first time”. Your guide has every click. Wait until it finishes.</p>
+      <h3>Step 3: let the team back in</h3>
+      <form id="finish-form">
+        <label>Team key <input id="finish-key" type="password" autocomplete="off" required></label>
+        <button>My upload is finished</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="card" id="invite">
+    <h2>Invite people</h2>
+    <p>Each person gets their own link. They can use it on all their devices until it runs out.</p>
+    <form id="invite-form">
+      <label>Team key <input id="key" type="password" autocomplete="off" required></label>
+      <label>Names, one on each line <textarea id="names" rows="4" autocapitalize="none" required></textarea></label>
+      <label>Folders to share <input id="invite-folders" value="content, notes, assets" required></label>
+      <details><summary>Team address</summary>
+        <label>Address <input id="team-address" type="url" required></label>
+        <p>The public address your team connects through. Leave this as it is unless your guide says otherwise.</p>
+      </details>
+      <button>Make invites</button>
+    </form>
+    <div id="invites"></div>
+  </section>
+
+  <section class="card">
+    <h2>People with access</h2>
+    <p id="nobody">Nobody yet.</p>
+    <ul id="people"></ul>
+  </section>
+
+  <section class="card" id="old">
+    <h2>Old copies</h2>
+    <p>These encrypted copies are left over from earlier resets. Nobody on the team can open them. Delete them once everyone is syncing again.</p>
+    <ul id="old-list"></ul>
+  </section>
+</main>
+</body>
+</html>
