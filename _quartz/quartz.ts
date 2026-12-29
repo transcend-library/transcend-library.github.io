@@ -1,4 +1,4 @@
-// Replaces Quartz's own quartz.ts (copied in by .github/workflows/pages.yml).
+// Replaces Quartz's own quartz.ts (copied in by _quartz/publish-notes.py).
 // Loads quartz.config.yaml as usual, then adds this site's own pieces from
 // components/SiteChrome.tsx to every page's layout.
 //

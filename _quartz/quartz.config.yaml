@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 # Quartz config for /notes/ (the Obsidian vault in notes/). Copied over
-# Quartz's own config by .github/workflows/pages.yml.
+# Quartz's own config by _quartz/publish-notes.py.
 configuration:
   pageTitle: drafts
   pageTitleSuffix: " · transcend library"
@@ -145,8 +145,8 @@ plugins:
     enabled: true
     options: {}
     order: 45
-  # Password barrier: the deploy adds a password to every note (see
-  # _quartz/add-password.py). Unlisted, so titles stay hidden until unlocked.
+  # Password barrier: _quartz/publish-notes.py adds a password to
+  # every note. Unlisted, so titles stay hidden until unlocked.
   - source: "@quartz-community/encrypted-pages"
     enabled: true
     options:

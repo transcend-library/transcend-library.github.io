@@ -5,6 +5,7 @@
   "attachmentFolderPath": "./",
   "userIgnoreFilters": [
     "_site/",
+    "_notes-site/",
     "_layouts/",
     "_includes/",
     ".jekyll-cache/",
