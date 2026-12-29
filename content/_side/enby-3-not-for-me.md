@@ -17,5 +17,5 @@ cover_position: "50%"
 No pressure. You are completely valid no matter who you are. We'll always be here for you if you ever want to come back later.
 
 <p class="enby-buttons">
-<a class="enby-button" href="{{site.baseurl}}/guide/turn-me-into-a-non-binary-person/">← Turn Me Into A Non-Binary Person!</a>
+<a class="enby-button" href="{{site.baseurl}}/guide/turn-me-into-a-non-binary-person/">Go back to the beginning</a>
 </p>

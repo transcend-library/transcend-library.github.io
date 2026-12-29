@@ -40,3 +40,7 @@ This feeling shows up in many ways, so we strongly encourage you to talk with ot
 {: #helplines}
 
 {% include helpline-list.html class="enby-helplines" %}
+
+<p class="enby-buttons">
+<a class="enby-button" href="{{site.baseurl}}/guide/turn-me-into-a-non-binary-person/">Go back to the beginning</a>
+</p>

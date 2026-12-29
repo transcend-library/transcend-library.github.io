@@ -53,3 +53,4 @@ __pycache__/
 
 # Tools for building the notes admin page
 /_livesync/node_modules/
+_discohook/
