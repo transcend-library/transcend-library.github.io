@@ -98,10 +98,10 @@ providers:
     prices: |-
       ~$200 per session
     provides: |-
-      Can assist with gender dysphoria issues in younger people (<18)
+      Can assist with gender dysphoria issues in younger people (<18). 
     links:
       - label: Website
-        url: https://www.rafflesmedicalgroup.com/doctor/dr-cecilia-chu/
+        url: https://www.at-ease-psychology.com/
 
   - name: CGH Psychological Medicine
     role: Psychology and psychotherapy
