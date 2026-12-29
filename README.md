@@ -168,7 +168,7 @@ sizes are remembered per browser.
 ## Credits and licences
 
 - Site content: the Transcend Library and its contributors (see `/copyright/`).
-- Transcend logo and wordmark: © 2023 Naaliyah Noor Daneen, under the Transcend Rebrand
+- Transcend logo and wordmark: © 2023 Lily Nadine, under the Transcend Rebrand
   Asset Package licence.
 - Theme: [jekyll-theme-console](https://github.com/b2a3e8/jekyll-theme-console) (MIT).
 - Fonts: Apfel Grotezk, IBM Plex Mono and Inter (SIL Open Font Licence).

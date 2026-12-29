@@ -25,7 +25,7 @@ Other work by the Pleiadesfolk: [plurality.systems](https://plurality.systems)
 
 ## Transcend logo and wordmark
 
-Copyright (c) 2023 [Naaliyah Noor Daneen](https://naaliyah.webflow.io).
+Copyright (c) 2023 [Lily Nadine](https://naaliyah.webflow.io).
 
 ## Animated home page cover
 
