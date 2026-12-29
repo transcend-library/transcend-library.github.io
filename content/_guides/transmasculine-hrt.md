@@ -32,12 +32,12 @@ Most of this article is adapted from [Hudson’s FTM Resource Guide](http://www.
 
 <nav class="toc" aria-label="Contents" markdown="1">
 
-- [An introduction to testosterone](#h-87172273-2146-4a40-9090-e0b9cefc2236)
-- [T and its various forms](#h-a39a3bae-30f6-4680-ba27-bcc8d2f526d9)
-- [Expected changes from T](#h-7f399f4d-87e9-4ce0-8801-c27867f1a985)
-- [Permanent and reversible changes](#h-cc089ac3-89d1-4a2a-a92f-b04e757f1321)
-- [Lab tests](#h-189a9997-ca49-480f-9ecc-86b82e0b502c)
-- [Useful links](#h-44cce646-1659-4e96-a79d-61dfe11992dc)
+- [An introduction to testosterone](#an-introduction-to-testosterone)
+- [T and its various forms](#t-and-its-various-forms)
+- [Expected changes from T](#expected-changes)
+- [Permanent and reversible changes](#permanent-and-reversible-changes)
+- [Lab tests](#lab-tests)
+- [Useful links](#useful-links)
 
 </nav>
 
@@ -45,7 +45,7 @@ Most of this article is adapted from [Hudson’s FTM Resource Guide](http://www.
 </aside>
 
 #### An introduction to testosterone
-{: #h-87172273-2146-4a40-9090-e0b9cefc2236}
+{: #an-introduction-to-testosterone}
 
 Testosterone (or T) is the chief sex hormone used in transmasculine medical transition, for people assigned female at birth. Like estradiol in transfeminine hormone therapy, T has several delivery methods:
 
@@ -65,7 +65,7 @@ Every person will experience varying degrees of change to testosterone hormone t
 Transmasculine people don’t need to repress the estrogen their body naturally makes, as T is often enough to cause masculinisation in general (this is unlike transfeminine therapy, where an anti-androgen is often taken to repress T).
 
 #### T and its various forms
-{: #h-a39a3bae-30f6-4680-ba27-bcc8d2f526d9}
+{: #t-and-its-various-forms}
 
 *For a full list, go to* [*Hudson’s FTM Resource Guide*](http://www.ftmguide.org/ttypes.html) *- this list will only include testosterone that is locally available.*
 
@@ -77,7 +77,7 @@ Transmasculine people don’t need to repress the estrogen their body naturally 
 </table></div>
 
 #### Expected changes from T
-{: #h-7f399f4d-87e9-4ce0-8801-c27867f1a985}
+{: #expected-changes}
 
 Getting T means that you’ll develop secondary sexual characteristics similar to those of men. These changes aren’t going to happen overnight — they’ll take months to be noticeable and will continue to develop over a period of years.
 
@@ -165,7 +165,7 @@ In the first year, you should have your levels checked once every 3-4 months. If
 </aside>
 
 #### Permanent and reversible changes
-{: #h-cc089ac3-89d1-4a2a-a92f-b04e757f1321}
+{: #permanent-and-reversible-changes}
 
 People choose to stop taking T for many reasons - a desire to have children, an inability to socially transition, adverse medical effects, or a desire to detransition. As such, before taking T, you should be aware of the permanent and reversible changes:
 
@@ -182,7 +182,7 @@ People choose to stop taking T for many reasons - a desire to have children, an 
 Starting and stopping hormone therapy will be a big decision that will in part perhaps mean a resurgence of dysphoria as your body is forced to adjust to changes. You should weigh these carefully with your endocrinologist before starting or ending hormone treatment.
 
 #### Lab tests
-{: #h-189a9997-ca49-480f-9ecc-86b82e0b502c}
+{: #lab-tests}
 
 To monitor your health, doctors will perform a variety of tests in the lab - mostly a test on your testosterone levels, a blood cell count, a liver function test, clotting factor test and lipid profile test. For more on these tests, take a look at [FTM Testosterone Therapy and General Health](http://www.ftmguide.org/tandhealth.html).
 
@@ -198,7 +198,7 @@ To monitor your health, doctors will perform a variety of tests in the lab - mos
 For reference ranges for all laboratory providers in Singapore, take a look at the blood test reference range document [here](https://docs.google.com/spreadsheets/d/143mMN6wdRRfaISQFDVFldLmYTdPcg_sc/edit?usp=sharing&ouid=110576942819404182187&rtpof=true&sd=true). Blood tests often go by the legal gender (or the gender that hospital systems have assigned to you).
 
 #### Useful links
-{: #h-44cce646-1659-4e96-a79d-61dfe11992dc}
+{: #useful-links}
 
 [Hormones: A Guide for FTMs](https://d31kydh6n6r5j5.cloudfront.net/uploads/sites/161/2019/08/hormones_FTM.pdf) - Vancouver Coastal Health, Transcend Transgender Support and Education Society (Canada) and Canadian Rainbow Health Coalition
 

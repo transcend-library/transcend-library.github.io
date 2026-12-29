@@ -160,7 +160,7 @@ Starting the assessment for the treatment review panel involves getting referral
 <br>The SOCs are where your assessments are expected to begin. None of the TRP pathways have been set up yet (as of writing {% include relative-time.html date="2026-10-05" prefix="on " %}). so this guide will focus on what will be expected. 
 
 ### Getting assessed
-{: #h-22b2690f-21a7-4913-a25b-c63c59555b28}
+{: #getting-assessed}
 
 Assessments will be thorough and can take a long time. Clinicians were advised in the guidelines to "take the necessary time to gather relevant information and perform careful assessments" before making a gender dysphoria diagnosis. While it is not standardised or formally recommended, MOH cites published data that suggests an assessment period of 12-18 months.
 
@@ -203,7 +203,7 @@ The guidelines will also ask professionals to support parents in letting the chi
 As the child approaches puberty, care should move smoothly to adolescent services.
 
 ### Obtaining gender-affirming care when you're between 18 and 20
-{: #h-4d93e0bf-6ffb-4d23-9c96-0be896ea0874}
+{: #between-18-and-20}
 
 Hormones or surgery can only be offered if **all** of these conditions are met: 
 
@@ -249,21 +249,21 @@ The guidelines warn that cheaper surgery overseas may come with too little couns
 It's fairly unlikely, if you're between 18 to 20, for you to get surgery scheduled before you turn 21. Even if, say, you begin your assessment right on your 18th birthday, you'll still need to have had at least 12 months of HRT prescribed before you are eligible for surgery — i.e. you'll only be eligible when you turn 20, and from there you only have another 12 months before you turn 21 and can be assessed for surgery through the adult route. 
 
 ### What you can do in the meanwhile
-{: #h-c604555e-9609-491c-8cb0-f49a92d179b9}
+{: #what-you-can-do-in-the-meanwhile}
 
 Psychological care and support for gender dysphoria will be difficult without parental permission or approval. Some services have a lower age limit - TransBefrienders’ befriending support service begins at 16.
 
-If your parents can afford it and are open to them, you can perhaps ask to go to a LGBTQ-affirming counselling and therapy service, which we will list on the [psychological and emotional resource guide]({{site.baseurl}}/guide/psychological-emotional-resources/#h-0a7f10d5-5ed2-4265-ab40-1939a1ab61a9). Functionally, having one parent consent should be enough, though some other places will have stricter rules on consent.
+If your parents can afford it and are open to them, you can perhaps ask to go to a LGBTQ-affirming counselling and therapy service, which we will list on the [psychological and emotional resource guide]({{site.baseurl}}/guide/psychological-emotional-resources/#counselling-providers). Functionally, having one parent consent should be enough, though some other places will have stricter rules on consent.
 
 #### Coming out to parents - I’ll Walk With You
-{: #h-e183015c-b325-4084-807b-55901b8e9439}
+{: #coming-out-to-parents}
 
 *I’ll Walk With You* is a pretty comprehensive resource guide for parents of transgender children that is available in all four of Singapore’s official languages - Malay, English, Chinese and Tamil. It’s available in PDF form here: [https://www.congregaytion.com/ill-walk-with-you](https://www.congregaytion.com/ill-walk-with-you)
 
 Support from parents is a key part of obtaining gender-affirming care when you are between 18 and 21. It's important to note that there are support *for* parents out there, including with *My Family Matters*, a safe space for parents of queer and trans children to speak with others, run by TransgenderSG and Oogachaga. Follow [TransSG's Instagram](https://www.instagram.com/transgendersg) for more details.
 
 #### Navigating the school counselling systems
-{: #h-e35a1f2f-db94-464b-a8a8-87f1a87db5b8}
+{: #school-counselling}
 
 The Ministry of Education counselling system lacks homogeneity overall, and it is not possible to guarantee that you will not be outed by your school counsellor or teacher if you opt to confide in them.
 

@@ -96,7 +96,10 @@
   }
 
   /* ---- image zoom ---- */
-  var images = document.querySelectorAll("main figure.image img, main td img, main .column img, main p > img");
+  // Add class="no-zoom" to an image to leave it out.
+  var images = Array.prototype.filter.call(
+    document.querySelectorAll("main figure.image img, main td img, main .column img, main p > img"),
+    function (img) { return !img.classList.contains("no-zoom"); });
   if (!images.length || typeof HTMLDialogElement === "undefined") return;
 
   var dialog = document.createElement("dialog");

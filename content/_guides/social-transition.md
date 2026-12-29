@@ -29,26 +29,26 @@ Suggest edits in #library-suggestions and reach out to a librarian for changes i
 
 <nav class="toc" aria-label="Contents" markdown="1">
 
-- [Legally changing your name](#h-d15875ca-2b6f-412a-9d55-eb00e56f10b9)
-  - [If you’re above 21](#h-a24a7f19-edb7-4d4f-8047-63a01d191af5)
-  - [If you’re under 21](#h-a5974485-d98d-4fd7-ba3e-9cc5b6ec0768)
-  - [List of lawyers where you can do your deed poll](#h-4a981ae3-e122-4d4c-836c-d85758a8e1c2)
-  - [After you’ve done your deed poll](#h-19ab9e73-e201-492f-b1da-bc32609c1f9b)
-  - [Updating other information (bank accounts, insurance, etc)](#h-e8acedac-784d-4ad2-87da-d693e1d622df)
-- [Legally changing your gender marker](#h-7c6b698a-987a-4d11-a622-23c13f9910b5)
-  - [Requirements as a Singaporean](#h-724a48ce-9802-464e-bedf-9480c58d6f1d)
-  - [List of doctors who will sign the ICA medical examination report](#h-e4741761-ece0-4d5d-a5b8-98e1f08e0ae2)
-  - [As a non-Singaporean](#h-99369f71-1d6d-4bce-bafd-bc96ef799434)
-- [Socially transitioning at work](#h-e109508d-c028-41f5-96e8-e63df180272e)
-  - [Workplace safety](#h-e4935c6c-2a77-4e55-9e43-3a96a8764d3f)
-  - [Transitioning at work](#h-b29c4100-2c01-4a9d-91eb-47537eb9e587)
-  - [Looking for a new job](#h-43c3c932-aee2-469f-9864-02c6629fbfb5)
-- [Socially transitioning in school](#h-92fd5317-1446-4d85-b0ad-058461274da0)
-  - [Changing your name on your polytechnic, university degree and university correspondence](#h-8cb737b1-007a-4449-ba3b-b30f2ae55a95)
-  - [Changing your name with a pre-university or junior college](#h-f728372b-9891-4ab7-9940-d5495a9c001e)
-- [Socially transitioning in life](#h-5260c9d7-e647-4538-837f-99a9c55665f8)
-  - [Dealing with pre-transition photos on social media networks](#h-fd55e9cd-5efd-4e39-8ac2-72892ace8840)
-  - [Social media hygiene](#h-b0673b56-f16e-4366-a333-a24d8c50b10e)
+- [Legally changing your name](#legally-changing-your-name)
+  - [If you’re above 21](#if-youre-above-21)
+  - [If you’re under 21](#if-youre-under-21)
+  - [List of lawyers where you can do your deed poll](#deed-poll-lawyers)
+  - [After you’ve done your deed poll](#after-youve-done-your-deed-poll)
+  - [Updating other information (bank accounts, insurance, etc)](#updating-other-information)
+- [Legally changing your gender marker](#legally-changing-your-gender-marker)
+  - [Requirements as a Singaporean](#requirements-as-a-singaporean)
+  - [List of doctors who will sign the ICA medical examination report](#ica-report-doctors)
+  - [As a non-Singaporean](#as-a-non-singaporean)
+- [Socially transitioning at work](#socially-transitioning-at-work)
+  - [Workplace safety](#workplace-safety)
+  - [Transitioning at work](#transitioning-at-work)
+  - [Looking for a new job](#looking-for-a-new-job)
+- [Socially transitioning in school](#socially-transitioning-in-school)
+  - [Changing your name on your polytechnic, university degree and university correspondence](#changing-your-name-at-poly-or-university)
+  - [Changing your name with a pre-university or junior college](#changing-your-name-at-pre-university-or-jc)
+- [Socially transitioning in life](#socially-transitioning-in-life)
+  - [Dealing with pre-transition photos on social media networks](#pre-transition-photos)
+  - [Social media hygiene](#social-media-hygiene)
 
 </nav>
 
@@ -64,7 +64,7 @@ If you hold another nationality and am a permanent resident, and if your country
 Socially transitioning at work or in school however may also require dealing with administrative hassle - HR at work, for instance, or teachers in school. Some institutions may continue to insist upon honourifics and pronouns that match your legal gender, however - this may not be something you can change, and you may have to continue to live with it.
 
 ### Legally changing your name
-{: #h-d15875ca-2b6f-412a-9d55-eb00e56f10b9}
+{: #legally-changing-your-name}
 
 <figure class="image"><a href="/assets/notion/social-transition/Kimi-no-Na-wa.jpg"><img src="/assets/notion/social-transition/Kimi-no-Na-wa.jpg" alt="" width="480" loading="lazy"></a></figure>
 
@@ -77,12 +77,12 @@ A deed poll should not cost more than \$60 - lawyers often charge a flat rate of
 It goes without saying that you don’t need to be on HRT or go on surgery before changing your name with a deed poll. But you should feel safe enough to do so; physical correspondence (letters, packets) for banking services that you’ve signed up after your name change will come with your legal name. You can still address packages (from Shopee, Lazada) under your previous name if you live with family that isn’t accepting, and name changes do not happen automatically with most services (more below).
 
 #### If you’re above 21
-{: #h-a24a7f19-edb7-4d4f-8047-63a01d191af5}
+{: #if-youre-above-21}
 
 Make an appointment at the lawyer and you’ll be asked to provide information, like a scanned version of your current IC. If you have a Chinese or Tamil name and wish to include them in your IC, you’ll have to provide this to the lawyer.
 
 #### If you’re under 21
-{: #h-a5974485-d98d-4fd7-ba3e-9cc5b6ec0768}
+{: #if-youre-under-21}
 
 You’ll need both parents to approve of the name change. This means that your parents will be required to bring their IC, and you’ll have to bring your original birth certificates (or certificates of citizenships) and original NRICs.
 
@@ -92,7 +92,7 @@ Exceptions to the both parents rule would apply if:
 - If one of your parents have passed on. You’ll have to furnish a death certificate in this case.
 
 <details class="toggle" open>
-<summary><h4 id="h-4a981ae3-e122-4d4c-836c-d85758a8e1c2">List of lawyers where you can do your deed poll</h4></summary>
+<summary><h4 id="deed-poll-lawyers">List of lawyers where you can do your deed poll</h4></summary>
 <div markdown="1">
 
 Technically, any lawyer can do a deed poll for you; it’s just a simple document. Here’s a list of lawyers who can do a deed poll.
@@ -109,7 +109,7 @@ Technically, any lawyer can do a deed poll for you; it’s just a simple documen
 </details>
 
 #### After you’ve done your deed poll
-{: #h-19ab9e73-e201-492f-b1da-bc32609c1f9b}
+{: #after-youve-done-your-deed-poll}
 
 You’ll need to apply to update your particulars using the ICA [e-Service](https://www.ica.gov.sg/documents/ic/update_particulars). To do so, you’ll need:
 
@@ -142,7 +142,7 @@ You can apply for a new passport and IC at the same time via the ICA portal. Thi
 If you want to update your driver’s licence, however, you’ll have to go direct to the Traffic Police Headquarters to replace your licence. Bring a physical copy of your passport-sized photo to do so; this will cost \$25.
 
 #### Updating other information (bank accounts, insurance, etc)
-{: #h-e8acedac-784d-4ad2-87da-d693e1d622df}
+{: #updating-other-information}
 
 As most banks use information listed with SingPass and SingPass’ MyInfo database - changing your name with your bank may be simpler procedure (with the big local banks, DBS and OCBC) through your internet banking app.
 
@@ -155,12 +155,12 @@ Some insurers may require you to submit your deed poll; check with your insuranc
 Updating information with your hospital, however, may be simpler - present your new NRIC to the nurse on the date of your next appointment.
 
 ### Legally changing your gender marker
-{: #h-7c6b698a-987a-4d11-a622-23c13f9910b5}
+{: #legally-changing-your-gender-marker}
 
 Changing your gender marker might be a long process depending on your nationality, and may be complicated and expensive, especially if you have had surgery.
 
 #### Requirements as a Singaporean
-{: #h-724a48ce-9802-464e-bedf-9480c58d6f1d}
+{: #requirements-as-a-singaporean}
 
 To legally change your gender marker as a Singaporean, you’ll need to first get surgery. This is a process that can take years, and includes very heavy costs - often out of pocket. Insurers will not cover transition-related surgery, as they’re often deemed as elective.
 
@@ -199,7 +199,7 @@ You are required to furnish the relevant supporting documents including a medica
 </aside>
 
 <details class="toggle" open>
-<summary><h4 id="h-e4741761-ece0-4d5d-a5b8-98e1f08e0ae2">List of doctors who will sign the ICA medical examination report</h4></summary>
+<summary><h4 id="ica-report-doctors">List of doctors who will sign the ICA medical examination report</h4></summary>
 <div markdown="1">
 
 <div class="table-wrap"><table>
@@ -215,12 +215,12 @@ You are required to furnish the relevant supporting documents including a medica
 </details>
 
 #### As a non-Singaporean
-{: #h-99369f71-1d6d-4bce-bafd-bc96ef799434}
+{: #as-a-non-singaporean}
 
 You may have to check with authorities in your country if you can change your marker there. Some countries [may require similar processes](https://apnews.com/article/transgender-sterilization-e2cd525389eb17bf5201fa0fcbabdbf3) like ours, while others may have policies that differ by state or region. Either way, as your documents (your work permit, or PR) often follow your primary document - i.e. your passport. You can then legally marry someone who is legally the other gender.
 
 ### Socially transitioning at work
-{: #h-e109508d-c028-41f5-96e8-e63df180272e}
+{: #socially-transitioning-at-work}
 
 Depending on your current career stage, you may have to deal with many different ordeals when you socially transition. Most employers will ask to see your IC, and you may have to out yourself to human resources at some point.
 
@@ -231,7 +231,7 @@ If you’re seeking to change your name and appearance and you feel that your cu
 Socially transitioning at your workplace might not be necessary until a year or two into your transition - that is largely when changes begin to show.
 
 #### Workplace safety
-{: #h-e4935c6c-2a77-4e55-9e43-3a96a8764d3f}
+{: #workplace-safety}
 
 Queer-friendly policies are largely just that - policy. Remember that you are not beholden to your employer (unless you actually are with a scholarship).
 
@@ -240,7 +240,7 @@ It’s entirely possible that in some fields - like programming, software engine
 In sectors like public education, it may however be difficult for you to transition. It might be good to consider a new job in your sector (in private education, if you were trained as a teacher, for instance).
 
 #### Transitioning at work
-{: #h-b29c4100-2c01-4a9d-91eb-47537eb9e587}
+{: #transitioning-at-work}
 
 Set a timeline for you to transition at work, if you can do so. Depending on your particular career path, you may have to update socials, keep LinkedIn updated, or update a portfolio page. You may also have to update systems and software, and keep from them from being broken.
 
@@ -251,7 +251,7 @@ If you need a draft template for coming out - here’s a rough sketch (that you 
 → [Draft template for social transition in the workplace](https://app.notion.com/p/Draft-template-for-social-transition-in-the-workplace-6b48b0f3f91a49e6aa8434aaec1c0e8d)
 
 #### Looking for a new job
-{: #h-43c3c932-aee2-469f-9864-02c6629fbfb5}
+{: #looking-for-a-new-job}
 
 Generally - the guide here is that if you are able to - only out yourself at the end of the job search if you have to. If you present well and are comfortably seen as the gender you’re most comfortable with \[but are not legally the gender you are\], it might not be necessary to inform HR until you are at a later stage of your job interview.
 
@@ -271,7 +271,7 @@ You could also opt to inform a recruiter at the start of the job interview proce
 If your university degree (or latest qualification) is in your previous name or birth name, you may have to include your deed poll when you send HR your degree or degree transcript.
 
 ### Socially transitioning in school
-{: #h-92fd5317-1446-4d85-b0ad-058461274da0}
+{: #socially-transitioning-in-school}
 
 School systems generally vary in how they accept trans and queer students, and some school systems *may* allow you to socially transition without legally changing your name. MOE policy however (on the pre-university level) has generally been one of *not encouraging* queerness \[insert very loud booing, #FixSchoolsNotStudents\].
 
@@ -282,7 +282,7 @@ Universities and polytechnics are generally more accepting spaces, with the Inte
 At ITE colleges, in order to sport long hair (or deviate from the official school hair policies), you are required to submit an official request with medical proof that you are seeing a public or private doctor for gender dysphoria, like a memo from CGC (Child Guidance Clinic). This does not require an official diagnosis. The same can be done for the mandatory public swimming in your Sports and Wellness modules.
 
 #### Changing your name on your polytechnic, university degree and university correspondence
-{: #h-8cb737b1-007a-4449-ba3b-b30f2ae55a95}
+{: #changing-your-name-at-poly-or-university}
 
 <aside class="callout callout-purple">
 <div class="callout-icon" aria-hidden="true"><img src="/assets/notion/social-transition/847531501603258471.png" alt=""></div>
@@ -305,14 +305,14 @@ Some polytechnics (like SP, NP or RP) may allow you to change your name on your 
 </table></div>
 
 #### Changing your name with a pre-university or junior college
-{: #h-f728372b-9891-4ab7-9940-d5495a9c001e}
+{: #changing-your-name-at-pre-university-or-jc}
 
 Your name will be updated automatically after you collect your IC (when your Singpass updates) in the MOE system, but you’ll have to send your deed poll and NRIC to your teacher-in-charge as there will be other admin work to be done - you’ll have to have your name changed in the Cockpit system if you have exams that you need to register for.
 
 Retroactive name changes - if you’ve already sat for an exam, for example, or if you’ve already had a certificate for your PSLE, N or O-Levels - will not be granted.
 
 ### Socially transitioning in life
-{: #h-5260c9d7-e647-4538-837f-99a9c55665f8}
+{: #socially-transitioning-in-life}
 
 The hard part about changing your name is telling everyone about it. Depending on how you feel about being known as your previous name, how many friends you’d like to tell, or how you want people to know, you may choose to deal with this in different ways.
 
@@ -321,7 +321,7 @@ You can opt to compartmentalise information - if your current name is something 
 It goes without saying that you don’t need to be on HRT or even legally change your name before socially transitioning; a change of name is just that, a change! Transcend is usually a good space for you to try out new identities and new names.
 
 #### Dealing with pre-transition photos on social media networks
-{: #h-fd55e9cd-5efd-4e39-8ac2-72892ace8840}
+{: #pre-transition-photos}
 
 It might be helpful for you to delete all instances of pre-transition photos on social media networks. If you would like to store them, a good place would be on a hard disk or thumb drive, or your phone (as long as you have appropriate privacy instances).
 
@@ -332,7 +332,7 @@ Most social media instances will have a function to download the information you
 Note that you *must* do the above - if you wish to - before you formally announce your transition and come out in public.
 
 #### Social media hygiene
-{: #h-b0673b56-f16e-4366-a333-a24d8c50b10e}
+{: #social-media-hygiene}
 
 This is the second most tedious thing here - trying to figure out who you’re comfortable with coming out to.
 

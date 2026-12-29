@@ -30,7 +30,7 @@ These things technically *also apply* to everyone (cis or trans) to be honest, a
 The stylists recommended here are more conscious of how you want to look gender-wise, and can be trusted to give you something that’s truly gender-affirming, but it might help to follow these steps:
 
 #### 1) Have a view of what you might want!
-{: #h-0e525ebf-d010-4e64-b6c1-a73f47ec0e5f}
+{: #have-a-view-of-what-you-might-want}
 
 This is the most important step, and it means having a mood board. Here’s an example of a Pinterest board you can use: [https://pin.it/1QLIvgm](https://pin.it/1QLIvgm)
 
@@ -51,7 +51,7 @@ This does one of two things:
 </div>
 
 #### 2) Keep your hair as long as you can (if you want to)
-{: #h-6aad7809-d5b5-4b58-bd6a-1c1c7d6f230d}
+{: #keep-your-hair-long}
 
 This means giving the stylist enough material to work with, especially if you want a style that is slightly longer than what your birth gender would usually have.
 
@@ -60,7 +60,7 @@ If you can’t do that for long, try to just simply push it off for as long as p
 A simple and effective tip, assuming you’re relatively independent and not in school or National Service, is to say you don’t have the time to cut your hair.
 
 #### 3) Ask for, and understand hair care tips
-{: #h-e4a0fdad-fe7b-4b90-81ff-20f8a201ec89}
+{: #ask-for-and-understand-hair-care-tips}
 
 Most experienced stylists will have some understanding on how you should care for your hair. Some may recommend blowdrying, others might recommend towel drying, but these things are dependent on how your hair is personally.
 
@@ -69,7 +69,7 @@ You don’t need to purchase the products they recommend (for Dolly’s - she wo
 Shampooing is important in our humid weather. Purchase shampoos that do not contain sulphates as sulphates can strip your hair of its natural oils. You can opt to condition your hair occasionally and shampoo daily, though if you leave the house and sweat often shampooing daily is advised.
 
 #### 4) Get hair accessories if you’re keeping your hair long
-{: #h-fb80e983-1b22-4f0a-9e36-55145be1c932}
+{: #hair-accessories}
 
 <figure class="image"><a href="/assets/notion/haircuts/Screenshot_2022-08-01_at_02.44.43.png"><img src="/assets/notion/haircuts/Screenshot_2022-08-01_at_02.44.43.png" alt="" width="1144" loading="lazy"></a></figure>
 
@@ -87,14 +87,14 @@ If you want a ponytail, a hair tie will do; don’t use a rubber band because th
 </aside>
 
 #### 5) Bring wet wipes in exceptionally humid weather (which is… just our weather)
-{: #h-4535404f-0c66-45e2-8205-2913f1aad18a}
+{: #bring-wet-wipes}
 
 If you’re used to those \$12 cut and blow-dry spaces, you might have had the awkward experience of having a blow-dry machine brush across your face, walked out into the humid weather, brush your hair or touch your face and find tiny hairs that they’ve not managed to clean!
 
 A \$50 cut and wash at Kimage and you might find the same problem. Just bring a wet wipe in exceptionally humid weather you can use to clean your face with after, and bring a spare mask.
 
 #### With that said, here’s some places to recommend:
-{: #h-d9a88476-9c4f-43a5-9ede-c7415d4f9339}
+{: #recommended-places}
 
 <u>For the girls</u>
 
@@ -116,13 +116,13 @@ There’s been a lot of varied experiences when it comes to trying to get a more
 </table></div>
 
 #### Here’s some places to NOT recommend:
-{: #h-92ab7513-44d5-4849-bd1a-db397acee905}
+{: #places-to-avoid}
 
 <div class="table-wrap"><table>
 <tr><td><em>Jean Yip</em><br><br>In general, just <strong>AVOID THE WHOLE CHAIN</strong>. The quality of their haircuts is poor. In particular, there’s been at least one report of a stylist at Nex just straight up ruining a trans girl’s haircut and saying how they wish she was a boy. There’s been also many accounts of hard selling with predatory actions.</td></tr>
 </table></div>
 
 #### Additional links
-{: #h-ad237fe3-95a8-4083-be1a-32c4ea79e001}
+{: #additional-links}
 
 [FTM Hair Timeline and Tips for Your First Masculine Haircut](https://www.youtube.com/watch?v=Y8CNwOb92_0&ab_channel=ArthurRockwell) - YouTube, Arthur Rockwell

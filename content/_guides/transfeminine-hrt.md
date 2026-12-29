@@ -31,11 +31,11 @@ Most of this article is adapted from the /HRTGen/ image (stored on Google Drive 
 
 <nav class="toc" aria-label="Contents" markdown="1">
 
-- [An introduction to female hormones](#h-b30555a3-8756-4775-854a-177eef359836)
-  - [Obtaining and administering estrogen, progesterone and anti-androgens in Singapore](#h-24c04309-0fb4-46b6-ab44-70186e68fadb)
-  - [Expected changes from transfeminine hormone therapy](#h-bd64ad1e-1700-45f0-8dce-dcca645819dc)
-  - [Lab tests](#h-d674ec9d-2d99-45b4-815a-e116c5a638f7)
-  - [Useful links](#h-b85c4982-5bed-45db-8f33-5097ef9fc58e)
+- [An introduction to female hormones](#an-introduction-to-female-hormones)
+  - [Obtaining and administering estrogen, progesterone and anti-androgens in Singapore](#obtaining-hormones)
+  - [Expected changes from transfeminine hormone therapy](#expected-changes)
+  - [Lab tests](#lab-tests)
+  - [Useful links](#useful-links)
 
 </nav>
 
@@ -43,7 +43,7 @@ Most of this article is adapted from the /HRTGen/ image (stored on Google Drive 
 </aside>
 
 ### An introduction to female hormones
-{: #h-b30555a3-8756-4775-854a-177eef359836}
+{: #an-introduction-to-female-hormones}
 
 Estrogen is the chief sex hormone used in transfeminine hormone therapy. A person’s hormonal profile is dependent on the gonads they were born with; natal males have testes while natal females have ovaries.
 
@@ -58,7 +58,7 @@ In addition to their effects on the body, sex hormones have actions on the brain
 Each person will experience varying degrees of change to transfeminine hormone therapy; some will have more changes than others, while others may not see changes for a while. Be patient with your own body as you navigate a second puberty; while you technically can’t overdose on estrogen, a high dose will impact prolactin, liver and kidney function. Feminisation can occur on a moderate dose and at moderate levels, and you do not need to take a high dose in order to kickstart your second puberty.
 
 #### Obtaining and administering estrogen, progesterone and anti-androgens in Singapore
-{: #h-24c04309-0fb4-46b6-ab44-70186e68fadb}
+{: #obtaining-hormones}
 
 Many of the available routes - with the exception of injectables - are available for estrogen, progesterone and anti-androgens locally. A table of locally available prescriptions can be found below:
 
@@ -80,7 +80,7 @@ Many of the available routes - with the exception of injectables - are available
 If you self-manage your HRT, it may be possible to obtain other forms of estrogen, anti-androgen and progesterone, such as injectable estradiol valerate and estradiol enthanate.
 
 #### Expected changes from transfeminine hormone therapy
-{: #h-bd64ad1e-1700-45f0-8dce-dcca645819dc}
+{: #expected-changes}
 
 Every person’s body is ultimately different, and this timeline of expected changes will vary significantly between individuals due to factors like genetics, diet and hormone levels as well as hormone regimen. In gender-affirming hormone therapy, adult or higher amounts of hormones are generally administered; this means that your second puberty is going to be slightly faster.
 
@@ -111,7 +111,7 @@ Other effects of a masculine puberty may also be very difficult to reverse witho
 As mentioned above - be patient with your own body. It is normal to feel as though you aren’t making progress; we are, after all, our own worst critics.
 
 #### Lab tests
-{: #h-d674ec9d-2d99-45b4-815a-e116c5a638f7}
+{: #lab-tests}
 
 To monitor your health, doctors will perform a variety of tests in the lab. Labs are useful as it is an objective snapshot of your hormone levels, and diagnosing issues and providing assistance. It is important to confirm that suppression of T has occurred to prevent further masculinization.
 
@@ -142,7 +142,7 @@ Here are some tests that you should take, depending on the type of anti-androgen
 For reference ranges for all laboratory providers in Singapore, take a look at the blood test reference range document [here](https://docs.google.com/spreadsheets/d/143mMN6wdRRfaISQFDVFldLmYTdPcg_sc/edit?usp=sharing&ouid=110576942819404182187&rtpof=true&sd=true). Blood tests often go by the legal gender (or the gender that hospital systems have assigned to you).
 
 #### Useful links
-{: #h-b85c4982-5bed-45db-8f33-5097ef9fc58e}
+{: #useful-links}
 
 [An Introduction to Hormone Therapy for Transfeminine People](https://transfemscience.org/articles/transfem-intro/) - Transfeminine Science
 

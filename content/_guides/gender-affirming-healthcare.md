@@ -29,34 +29,34 @@ Suggest edits in #library-suggestions and reach out to a librarian for changes i
 
 <nav class="toc" aria-label="Contents" markdown="1">
 
-- [Introduction](#h-844fa814-572d-4c22-a675-3eddd850a1a4)
-- [A summary of the public and private routes to gender-affirming healthcare](#h-ec695659-d1f4-47a2-bc69-0793215adae1)
-  - [The basic process](#h-5b9c47db-b097-46fd-9edb-d86de3600311)
-    - [Being referred from the polyclinic](#h-1bd43ae6-c2ce-42ab-8c76-5bc57f5fdea9)
-  - [Accessing gender-affirming HRT across all known routes](#h-830fc323-de70-4410-bfd6-a653a36b81e3)
-    - [The CGH route](#h-89e707a0-1b2b-47a0-8204-0a211323231c)
-    - [The NUH route](#h-0d3633fb-7d1f-45ca-8400-89c2b680ac03)
-    - [The route from IMH](#h-0dd2d765-fa85-4594-a93d-fe8b756f174c)
-    - [Other places to get gender-affirming care](#h-3733bd9a-13d8-4cf0-88b5-d17167831e8d)
-    - [Private routes](#h-1e3b5afb-fdb1-4aff-8be4-3a0c4400b94d)
-- [What gender-affirming healthcare can do for you](#h-71299346-da57-4a4a-af7f-f470cc6d0272)
-  - [What the public healthcare system can do in self-reflection and discovery](#h-ee6866cc-4c2d-4ae1-84bc-1d5fc6ff9d7e)
-  - [What the public healthcare system can do in social transition](#h-bcd3ed2c-efef-489f-b0e8-45fb2f04222e)
-  - [What gender-affirming hormone therapy (or HRT) can do for you](#h-f084d1e4-757e-4e3d-8802-4c9f53bc85be)
-- [Components of gender-affirming healthcare](#h-452d3b66-1864-49d3-9307-5057389eb782)
-  - [Endocrinology](#h-263bd216-18bd-4a05-b399-daa510f95a58)
-    - [What to expect at your first visit with the endocrinologist](#h-5a9dd8f5-d317-49be-8a14-b1312e3528f7)
-  - [Psychological medicine](#h-5657a66f-6ba7-4b79-8b43-5d873adb7950)
-    - [Having a first visit be at a psychiatrist/psychologist](#h-6f7abefa-52e0-4b4a-b516-5e4f5cf0d6da)
-    - [Psychiatry evaluation](#h-b45327ef-a756-440d-a211-27e197439a51)
-    - [Psychology evaluation](#h-e39ec670-c336-4829-ae66-7e81de0e2121)
-  - [Private psychological assessments](#h-0b3252d9-4244-44aa-9d53-0377af45d82b)
+- [Introduction](#introduction)
+- [A summary of the public and private routes to gender-affirming healthcare](#public-and-private-routes)
+  - [The basic process](#the-basic-process)
+    - [Being referred from the polyclinic](#being-referred-from-the-polyclinic)
+  - [Accessing gender-affirming HRT across all known routes](#accessing-hrt)
+    - [The CGH route](#the-cgh-route)
+    - [The NUH route](#the-nuh-route)
+    - [The route from IMH](#the-route-from-imh)
+    - [Other places to get gender-affirming care](#other-places-to-get-gender-affirming-care)
+    - [Private routes](#private-routes)
+- [What gender-affirming healthcare can do for you](#what-healthcare-can-do)
+  - [What the public healthcare system can do in self-reflection and discovery](#self-reflection-and-discovery)
+  - [What the public healthcare system can do in social transition](#social-transition)
+  - [What gender-affirming hormone therapy (or HRT) can do for you](#what-hrt-can-do)
+- [Components of gender-affirming healthcare](#components)
+  - [Endocrinology](#endocrinology)
+    - [What to expect at your first visit with the endocrinologist](#first-endocrinologist-visit)
+  - [Psychological medicine](#psychological-medicine)
+    - [Having a first visit be at a psychiatrist/psychologist](#first-psychiatrist-visit)
+    - [Psychiatry evaluation](#psychiatry-evaluation)
+    - [Psychology evaluation](#psychology-evaluation)
+  - [Private psychological assessments](#private-psychological-assessments)
 - [Gender-affirming care for minors]({{site.baseurl}}/guide/gender-affirming-healthcare/below-21/)
-  - [Through the private healthcare route]({{site.baseurl}}/guide/gender-affirming-healthcare/below-21/#h-22b2690f-21a7-4913-a25b-c63c59555b28)
-  - [Through the public healthcare route]({{site.baseurl}}/guide/gender-affirming-healthcare/below-21/#h-4d93e0bf-6ffb-4d23-9c96-0be896ea0874)
-  - [What you can do in the meanwhile]({{site.baseurl}}/guide/gender-affirming-healthcare/below-21/#h-c604555e-9609-491c-8cb0-f49a92d179b9)
-    - [Coming out to parents - I’ll Walk With You]({{site.baseurl}}/guide/gender-affirming-healthcare/below-21/#h-e183015c-b325-4084-807b-55901b8e9439)
-    - [Navigating school counselling systems]({{site.baseurl}}/guide/gender-affirming-healthcare/below-21/#h-e35a1f2f-db94-464b-a8a8-87f1a87db5b8)
+  - [Through the private healthcare route]({{site.baseurl}}/guide/gender-affirming-healthcare/below-21/#getting-assessed)
+  - [Through the public healthcare route]({{site.baseurl}}/guide/gender-affirming-healthcare/below-21/#between-18-and-20)
+  - [What you can do in the meanwhile]({{site.baseurl}}/guide/gender-affirming-healthcare/below-21/#what-you-can-do-in-the-meanwhile)
+    - [Coming out to parents - I’ll Walk With You]({{site.baseurl}}/guide/gender-affirming-healthcare/below-21/#coming-out-to-parents)
+    - [Navigating school counselling systems]({{site.baseurl}}/guide/gender-affirming-healthcare/below-21/#school-counselling)
 
 </nav>
 
@@ -64,7 +64,7 @@ Suggest edits in #library-suggestions and reach out to a librarian for changes i
 </aside>
 
 ## Introduction
-{: #h-844fa814-572d-4c22-a675-3eddd850a1a4}
+{: #introduction}
 
 If you're reading this, you're probably starting or intending to start hormone replacement therapy through the public healthcare system, and wondering how to start. 
 
@@ -92,14 +92,14 @@ With the closure of the adult Gender Care Clinic at the Institute of Mental Heal
 Gender-affirming healthcare for minors is technically unavailable in the public healthcare sector, but workarounds exist primarily in the private healthcare sector.
 
 ## A summary of the public and private routes to gender-affirming healthcare
-{: #h-ec695659-d1f4-47a2-bc69-0793215adae1}
+{: #public-and-private-routes}
 
 Gender-affirming healthcare - especially for medical transition - has two separate components: **endocrinology** and **psychological medicine** (psychologists and psychiatrists).
 
 Endocrinologists assess you for medical health risks with regard to transition, prescribe and manage your hormone doses, and follow up with potential health risks related to transition; psychologists and psychiatrists assess you for gender dysphoria (per the medical definition) and are also available to assist with social and psychological aspects of transition.
 
 ### The basic process
-{: #h-5b9c47db-b097-46fd-9edb-d86de3600311}
+{: #the-basic-process}
 
 If you are **21 or above** and are intending to transition, or wish to have a formal memo or evaluation for gender dysphoria through the public health system, your first step is to go to the polyclinic.
 
@@ -108,7 +108,7 @@ If you are **21 or above** and are intending to transition, or wish to have a fo
 This guide presumes that you are above 21.  
 
 #### **Being referred from the polyclinic**
-{: #h-1bd43ae6-c2ce-42ab-8c76-5bc57f5fdea9}
+{: #being-referred-from-the-polyclinic}
 
 Your experience will vary depending on the general practitioner that you will see, but most GPs will understand and accept that you wish to have a referral to either hospital (NUH or CGH) for gender-related issues. The GPs understand that this is more or less a job for a specialist.
 
@@ -133,7 +133,7 @@ We have had at least one instance of someone being rejected for not living under
 *Specify where you wish to go.* Some GPs may not have the knowledge, or may send you to IMH instead, where the Gender Care Clinic has closed since early 2022. Be careful to not insist upon the specific specialist who you want to see, as you will not be eligible for subsidies if you do so.
 
 ### Accessing gender-affirming HRT across all known routes
-{: #h-830fc323-de70-4410-bfd6-a653a36b81e3}
+{: #accessing-hrt}
 
 <aside class="callout callout-pink">
 <div class="callout-icon" aria-hidden="true">⚠️</div>
@@ -169,7 +169,7 @@ On 5 May 2026, MOH issued treatment guidelines for children and adolescents with
 </aside>
 
 #### **The CGH route**
-{: #h-89e707a0-1b2b-47a0-8204-0a211323231c}
+{: #the-cgh-route}
 
 The CGH route begins through a polyclinic referral. The route with CGH will start with an assessment with the endocrinologist; you can also choose to obtain a referral to the psychological medicine department to speed things up. 
 
@@ -178,7 +178,7 @@ It is recommended that if you are undergoing HRT (either via self-administered o
 If you are above 21, assessment by a psychologist may be made optional. You may be referred to one if you have expressed (or are evaluated to have) a need for psychological support. You will still need approval by a psychiatrist before you can obtain HRT.
 
 #### **The NUH route**
-{: #h-0d3633fb-7d1f-45ca-8400-89c2b680ac03}
+{: #the-nuh-route}
 
 <aside class="callout callout-blue">
 <div class="callout-icon" aria-hidden="true">📒</div>
@@ -200,7 +200,7 @@ If you live outside the catchment area, you can opt to be referred to the NUH en
 While NUH can evaluate you with their own psychiatrist at the Gender Care Clinic, **a psychiatrist memo for gender dysphoria from a private psychiatrist may also be accepted.**
 
 #### The route *from* IMH
-{: #h-0dd2d765-fa85-4594-a93d-fe8b756f174c}
+{: #the-route-from-imh}
 
 If you are above 21 and are regularly seeing a general psychiatrist at the Institute for Mental Health, it is possible to obtain a referral directly to either NUH or CGH. IMH is aware that they have shut the Gender Care Clinic and that they won’t be able to evaluate you for gender dysphoria.
 
@@ -213,7 +213,7 @@ If you are not seeing an IMH psychiatrist, you should <u><strong>NOT</strong></u
 If you are between the ages of 18 to 21, and are going the local polyclinic to start the Treatment Review Panel process you may be referred to an IMH Specialist Outpatient Clinic. You may be triaged to the appropriate subspecialty there, before being sent to TTSH or another hospital. 
 
 #### Other places to get gender-affirming care
-{: #h-3733bd9a-13d8-4cf0-88b5-d17167831e8d}
+{: #other-places-to-get-gender-affirming-care}
 
 <aside class="callout callout-purple">
 <div class="callout-icon" aria-hidden="true">❤️‍🩹</div>
@@ -247,21 +247,21 @@ It is also possible for you to be referred to another hospital once you have bee
 Assessments for gender dysphoria through the public system (and hence approval for HRT) are only reliably available through Changi General Hospital and National University Hospital.
 
 #### Private routes
-{: #h-1e3b5afb-fdb1-4aff-8be4-3a0c4400b94d}
+{: #private-routes}
 
-Several private psychiatrists can evaluate you for gender dysphoria. Some private psychiatrists may be able to prescribe HRT on the first visit, though that may be costly; others might only be able to refer you to a private endocrinologist, or write you a referral that you can bring to a public health endocrinologist (see [here](#h-3733bd9a-13d8-4cf0-88b5-d17167831e8d)).
+Several private psychiatrists can evaluate you for gender dysphoria. Some private psychiatrists may be able to prescribe HRT on the first visit, though that may be costly; others might only be able to refer you to a private endocrinologist, or write you a referral that you can bring to a public health endocrinologist (see [here](#other-places-to-get-gender-affirming-care)).
 
 Private endocrinologists are typically more expensive, but may be advisable if subsidies do not apply to you (for instance, if you are not a citizen or resident here).
 
 ## What gender-affirming healthcare can do for you
-{: #h-71299346-da57-4a4a-af7f-f470cc6d0272}
+{: #what-healthcare-can-do}
 
 As it says on the tin, clearly - gender-affirming healthcare helps *affirm your gender*. That varies a lot, however, depending on how you feel about yourself and what you want to be; hence this section.
 
 The primary objective of getting through the healthcare system is gender-affirming hormone therapy (or HRT for short). Still, assessments from psychiatrists and psychologists have been known to provide some assistance with social transition in the workplace, school or with family.
 
 #### What the public healthcare system can do in self-reflection and discovery
-{: #h-ee6866cc-4c2d-4ae1-84bc-1d5fc6ff9d7e}
+{: #self-reflection-and-discovery}
 
 While a majority of us go through the healthcare system certain that we are transgender, a significant minority enter the system still discovering gender dysphoria and still finding the answers towards how they feel about themselves and their gender.
 
@@ -271,10 +271,10 @@ If you’re hoping to socially transition without medical transition, counsellin
 
 It is likely that the public healthcare system is not as equipped in assisting you in understanding your gender. Some hospitals - like CGH - have trans-affirming psychologists, while other hospitals may not have psychologists who understand trans identity and the structural struggles we face.
 
-We’ll expand more on this in the [psychological and emotional resource guide.]({{site.baseurl}}/guide/psychological-emotional-resources/#h-db96e90e-7dbc-42e5-9dc6-35e928e457a2)
+We’ll expand more on this in the [psychological and emotional resource guide.]({{site.baseurl}}/guide/psychological-emotional-resources/#public-healthcare)
 
 #### What the public healthcare system can do in social transition
-{: #h-bcd3ed2c-efef-489f-b0e8-45fb2f04222e}
+{: #social-transition}
 
 Assessments from psychologists and psychiatrists can assist in providing evidence that you intend to transition if you are liable for National Service.
 
@@ -287,7 +287,7 @@ The very same assessments can also help in acquiring certain accommodations from
 Additionally, through a joint session with a psychiatrist, it may be possible for you to help a loved one or relative understand the various aspects or reasons *why* you are transgender.
 
 #### What gender-affirming hormone therapy (or HRT) can do for you
-{: #h-f084d1e4-757e-4e3d-8802-4c9f53bc85be}
+{: #what-hrt-can-do}
 
 The biggest and most immediate relief, perhaps, that HRT can do for trans people is to alleviate dysphoria, an experience that is more common than even most trans people think.
 
@@ -304,7 +304,7 @@ You can take a look at the [HRT guide for transmascs]({{site.baseurl}}/guide/tra
 At the moment, it seems that non-binary medical transition - or, perhaps, medical transition that is specifically catered for non-binary goals - may seem more difficult to obtain than transmasculine or transfeminine hormone therapy in itself. You can take a look at the [transition guide for non-binary people]({{site.baseurl}}/guide/non-binary-transition/) for more information.
 
 ## Components of gender-affirming healthcare
-{: #h-452d3b66-1864-49d3-9307-5057389eb782}
+{: #components}
 
 As we have previously established, gender-affirming healthcare chiefly involves endocrinology and psychological medicine.
 
@@ -315,7 +315,7 @@ For a safe medical transition, you’ll need to see the endocrinologist or do bl
 In the Singapore system, an endocrinologist is where you also obtain your HRT (be in through gel, pills or patches). At NUH and CGH, the gender clinic is at least partially headed by an endocrinologist.
 
 ### Endocrinology
-{: #h-263bd216-18bd-4a05-b399-daa510f95a58}
+{: #endocrinology}
 
 An endocrinologist’s main job, amongst others - is to ensure that HRT is not straining your liver or kidneys, and mitigate possible risks. They are also responsible for making sure that the pace of your second puberty is at a level that you want.
 
@@ -325,10 +325,10 @@ Still though, there are limits to how much you can take. In most cases, it is no
 
 For instance, it would be unwise to take more than 50mg of cyproterone acetate (an anti-androgen) daily (though some endocrinologists will prescribe this initially); a major side effect of CPA overuse is elevated prolactin levels and the potential development of a prolactinoma.
 
-Testosterone (T) levels for transmasculine HRT should ideally be between 5 nmol/L and 36 nmol/L, though levels of T that are good for one person may be dangerously high or low for another; if T levels are in the normal range, but hematocrit levels are too high, you may need a lower dosage (which is why blood tests are important; we go deeper into blood tests in the [transmasculine guide to HRT]({{site.baseurl}}/guide/transmasculine-hrt/#h-189a9997-ca49-480f-9ecc-86b82e0b502c)).
+Testosterone (T) levels for transmasculine HRT should ideally be between 5 nmol/L and 36 nmol/L, though levels of T that are good for one person may be dangerously high or low for another; if T levels are in the normal range, but hematocrit levels are too high, you may need a lower dosage (which is why blood tests are important; we go deeper into blood tests in the [transmasculine guide to HRT]({{site.baseurl}}/guide/transmasculine-hrt/#lab-tests)).
 
 #### What to expect at your first visit with the endocrinologist
-{: #h-5a9dd8f5-d317-49be-8a14-b1312e3528f7}
+{: #first-endocrinologist-visit}
 
 When you first visit the endocrinologist, they will do a preliminary evaluation for your gender dysphoria and related health risks for HRT from family medical histories. You do not need detailed documentation at this stage; though if you have them - like private psychiatrist memos, overseas dysphoria evaluations, logs kept during self-managed HRT - it will be good to produce them.
 
@@ -356,7 +356,7 @@ If you require, or have asked for, both visits to the psychiatrist and psycholog
 </aside>
 
 ### Psychological medicine
-{: #h-5657a66f-6ba7-4b79-8b43-5d873adb7950}
+{: #psychological-medicine}
 
 Psychological medicine - an umbrella term we are using for both psychology and psychiatry - is in an ideal world an unnecessary step in transition (with informed consent being the norm in many countries). Still, it is a necessary step in our medical system; you will need to be evaluated for gender dysphoria as defined in DSM-V and ICD-11 through the public health system if you are to be approved with HRT.
 
@@ -374,7 +374,7 @@ Inexperienced psychiatrists may quiz you on your non-binary gender identity if y
 </aside>
 
 #### Having a first visit be at a psychiatrist/psychologist
-{: #h-6f7abefa-52e0-4b4a-b516-5e4f5cf0d6da}
+{: #first-psychiatrist-visit}
 
 It is entirely possible that you may be sent to the Psychological Medicine department if you request to do so - for instance, if you have a separate issue that you wish to be looked at (depression, anxiety, ADHD or OCD, to list a few). Referrals to psychological medicine departments are often region-locked depending on where you live.
 
@@ -387,7 +387,7 @@ If you do wish to ask for a referral to a psychological medicine department, you
 <u><strong>You should indicate that you are transgender when you seek a referral.</strong></u> If you don't, you may be assigned a psychiatrist that is not experienced with gender dysphoria. You may also be referred to someone who may not understand that they can refer you, who refuses to refer you, or someone who does not know that you can obtain HRT at the hospital. 
 
 #### Psychiatry evaluation
-{: #h-b45327ef-a756-440d-a211-27e197439a51}
+{: #psychiatry-evaluation}
 
 At your first psychiatrist visit, you will be asked some basic questions regarding your gender dysphoria and your journey.
 
@@ -408,7 +408,7 @@ At CGH, you will get an open-ended ticket with the Psychological Medicine depart
 It is important that you obtain a memo from the psychiatrist once you are seeing one, either at NUH or CGH, if you are going for a medical evaluation for National Service-related issues.
 
 #### Psychology evaluation
-{: #h-e39ec670-c336-4829-ae66-7e81de0e2121}
+{: #psychology-evaluation}
 
 At CGH, it’s likely that the primary objective for the psychologist visit would be for a panel assessment to evaluate if you are ready for HRT. Depending on which session comes first - the psychiatrist or the psychologist - the psychologist may refer to notes taken by the psychiatrist (and vice versa).
 
@@ -423,14 +423,14 @@ If you went through the CGH Endocrinology route, you will be given the option to
 At CGH, you will get an open-ended ticket with the Psychological Medicine department for two years. To keep the ticket open, you can simply visit the psychiatrist or psychologist once every two years.
 
 ### Private psychological assessments
-{: #h-0b3252d9-4244-44aa-9d53-0377af45d82b}
+{: #private-psychological-assessments}
 
 A private psychological assessment through the private psychiatrists should be useful in acquiring HRT through most hospitals - with the only exception being CGH, which requires an in-house evaluation. Some private psychiatrists are affiliated with hospitals; ask if they have a particular recommendation and where they would refer you to in the public health system. (For instance, Dr Zheng is affiliated with TTSH.)
 
 It is possible, at some gender-affirming GP clinics, to get HRT. An example of this would be Dr Pereira’s practice at [Pulse Clinic](https://www.pulse-clinic.com.sg/hormone-replacement-therapy-trans).
 
 ## Gender-affirming care for those under 21
-{: #h-bc1fa2ef-ae43-4e35-8ace-7524a00f723e}
+{: #under-21}
 
 This section now has its own page: **[Gender-affirming care for those under 21 →]({{site.baseurl}}/guide/gender-affirming-healthcare/below-21/)**
 

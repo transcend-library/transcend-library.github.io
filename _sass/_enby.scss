@@ -1,0 +1,44 @@
+/**
+ * "Turn Me Into A Non-Binary Person!" pages (content/_side/turn-me-into-*.md):
+ * purple buttons and cards with purple and yellow borders.
+ * Cards: <div class="enby-card" markdown="1">, or {: .enby-cards} under a list.
+ */
+$enby-purple: #8e008e;
+$enby-yellow: #ffc834;
+
+/* Cards' dashed line: purple in light mode, yellow in dark (same theme rules as _colors.scss) */
+:root { --enby-line: #{$enby-purple}; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --enby-line: #{$enby-yellow}; }
+}
+:root[data-theme="dark"] { --enby-line: #{$enby-yellow}; }
+
+.enby-buttons { display: grid; gap: 12px; margin: 20px 0; }
+/* Same shape, font and focus as the site's own buttons (.nav-btn in base.scss), in purple and yellow */
+.enby-button { display: block; text-align: center; font: inherit; line-height: 1.3; padding: 6px 12px; text-decoration: none; color: #fff; background: $enby-purple; border: var(--border); border-color: $enby-yellow; }
+/* Labels are centred and up to 35 characters (18ch each side), so the blend stays dark enough
+   for white text up to there, then runs to full yellow. */
+.enby-button:hover { color: #fff; background: linear-gradient(to right, $enby-purple, mix($enby-yellow, $enby-purple, 40%) calc(50% + 18ch), $enby-yellow) border-box; }
+.enby-button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Spacing and titles as the database cards (.db-card in _notion.scss), with a dashed
+   line and the /guide menu's gradient "shadow" (.dropdown details > ul::after in base.scss)
+   in purple and yellow */
+@mixin enby-card {
+  position: relative; padding: 12px 14px 14px; background: var(--background-color); border: var(--border); border-color: var(--enby-line); min-width: 0;
+  &::after {
+    content: ""; position: absolute; pointer-events: none;
+    top: 3px; left: 3px; right: -5px; bottom: -5px;   /* the border box, shifted 4px */
+    background: linear-gradient(to bottom right, $enby-purple 50%, $enby-yellow);   /* the first half is behind the card */
+    clip-path: polygon(calc(100% - 4px) 0, 100% 0, 100% 100%, 0 100%, 0 calc(100% - 4px), calc(100% - 4px) calc(100% - 4px));
+  }
+}
+.enby-card { @include enby-card; margin: 0 0 20px; }
+.enby-card > p { margin: 6px 0 0; }
+.enby-card > p:first-child { margin-top: 0; font-family: 'Inter', sans-serif; font-size: 1.08em; line-height: 1.3; }
+.enby-card > p:first-child strong { font-weight: 600; }
+
+main ul.enby-cards, main ul.enby-helplines { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 20px; padding: 0; margin: 10px 0 24px; }
+main ul.enby-cards > li, main ul.enby-helplines > li { @include enby-card; margin: 0; overflow-wrap: anywhere; }
+main ul.enby-cards > li::before { content: none; }
+.enby-helplines { --section-colour: #{$enby-yellow}; }

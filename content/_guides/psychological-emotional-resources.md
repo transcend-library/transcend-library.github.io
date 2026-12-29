@@ -29,15 +29,15 @@ Suggest edits in #library-suggestions and reach out to a librarian for changes i
 
 <nav class="toc" aria-label="Contents" markdown="1">
 
-- [Introduction](#h-1ba1e4e0-d04c-4b84-a774-0821248e228d)
-  - [Psychiatry, psychology, counselling and psychotherapy](#h-b7980115-87a7-433c-bd0e-14f28b43259c)
-  - [The type of support you need](#h-2cb8627e-36be-43d8-87f0-4b4ed2b45d7d)
-- [Psychological medicine in public healthcare](#h-db96e90e-7dbc-42e5-9dc6-35e928e457a2)
-- [Psychological medicine in private healthcare](#h-368c1663-dd06-4ef4-94a1-08abaa39fc9a)
-  - [List of private psychiatrists that you can seek](#h-a06a2bdd-c4a5-4100-b215-02d6c5eba968)
-- [Counselling and psychotherapy](#h-88627bb7-1c4e-4851-8901-14c2ddf7ed7a)
-  - [Best practices for counselling](#h-7d6ab0a4-1239-41fe-95f7-bfc34eb42daa)
-  - [List of providers for counselling and psychotherapy](#h-0a7f10d5-5ed2-4265-ab40-1939a1ab61a9)
+- [Introduction](#introduction)
+  - [Psychiatry, psychology, counselling and psychotherapy](#types-of-care)
+  - [The type of support you need](#the-type-of-support-you-need)
+- [Psychological medicine in public healthcare](#public-healthcare)
+- [Psychological medicine in private healthcare](#private-healthcare)
+  - [List of private psychiatrists that you can seek](#private-psychiatrists)
+- [Counselling and psychotherapy](#counselling-and-psychotherapy)
+  - [Best practices for counselling](#best-practices-for-counselling)
+  - [List of providers for counselling and psychotherapy](#counselling-providers)
 
 </nav>
 
@@ -45,7 +45,7 @@ Suggest edits in #library-suggestions and reach out to a librarian for changes i
 </aside>
 
 ### Introduction
-{: #h-1ba1e4e0-d04c-4b84-a774-0821248e228d}
+{: #introduction}
 
 The nature of our identities and the way systems are structured, as well as the interpersonal nature surrounding our identities and the metaphysical nature of our selves means that psychological and emotional support is important and something we will interact with - if not briefly, then for a sustained manner.
 
@@ -56,9 +56,9 @@ The document here assumes that you’re seeking assistance largely for gender-re
 Seeking help for your gender dysphoria might be the first step in investigating and understanding more of other conditions that may be present in you; most hospital systems will allow you to seek psychological help and will not withhold gender-affirming HRT when you do so. (Exceptions apply, like when the use of testosterone may interfere with antidepressants like selective serotonin reuptake inhibitors - SSRIs.)
 
 #### Psychiatry, psychology, counselling and psychotherapy
-{: #h-b7980115-87a7-433c-bd0e-14f28b43259c}
+{: #types-of-care}
 
-The casual person often refers to psychological medicine as a monolith, when there are fairly strict boundaries between psychiatrists, psychologists, counsellors and psychotherapists, and each have a different role in psychological medicine and psychological care. To recap, from [the guide to gender-affirming healthcare]({{site.baseurl}}/guide/gender-affirming-healthcare/#h-5657a66f-6ba7-4b79-8b43-5d873adb7950):
+The casual person often refers to psychological medicine as a monolith, when there are fairly strict boundaries between psychiatrists, psychologists, counsellors and psychotherapists, and each have a different role in psychological medicine and psychological care. To recap, from [the guide to gender-affirming healthcare]({{site.baseurl}}/guide/gender-affirming-healthcare/#psychological-medicine):
 
 <aside class="callout callout-purple">
 <div class="callout-icon" aria-hidden="true">🗒️</div>
@@ -72,7 +72,7 @@ The casual person often refers to psychological medicine as a monolith, when the
 It’s likely that you’ll encounter all four of these at some point of your transition and your life path if you have some access to them. Most trans people will certainly have to access psychiatric care at some point, given how the pathway to gender-affirming care is structured.
 
 #### The type of support you need
-{: #h-2cb8627e-36be-43d8-87f0-4b4ed2b45d7d}
+{: #the-type-of-support-you-need}
 
 In general, when determining the type of professional support, consider what you would like to seek at the end. Ask yourself:
 
@@ -101,7 +101,7 @@ You should be aware of contraindications for SSRIs, stimulants and other drugs, 
 </aside> 
 
 ### Psychological medicine in public healthcare
-{: #h-db96e90e-7dbc-42e5-9dc6-35e928e457a2}
+{: #public-healthcare}
 
 If you’ve already gone through the gender-affirming care routes that are available in the guide, you’ll have some inkling of what is needed in order for you to acquire psychological care and treatment.
 
@@ -116,7 +116,7 @@ If you want to be assessed for certain mental health conditions in public health
 Your employer should not have access to any of them. If you can afford it and want to be assessed for a certain condition (like autism or ADHD) and do not want it to be formally placed on the record, then it may be better to seek out private practice.
 
 ### Psychological medicine in private healthcare
-{: #h-368c1663-dd06-4ef4-94a1-08abaa39fc9a}
+{: #private-healthcare}
 
 Private mental health treatment is often a faster and sometimes more affirming route that people can choose to take if they can afford it. While rates are significantly higher, the chance that you may be able to embark immediately on therapy or medication to treat the condition you have been experiencing is high.
 
@@ -125,17 +125,17 @@ Assessments for adult ADHD, for instance, may be way more difficult in public he
 There are also other benefits to private healthcare, especially in urgent situations; if you are experiencing thoughts of self-harm, conditions at IMH can be rather distressing, and nurses in public health are required to gender you by your legal gender and you may be warded individually (which is way more costly) or by your birth-assigned gender (which can be distressing).
 
 #### List of private psychiatrists that you can seek
-{: #h-a06a2bdd-c4a5-4100-b215-02d6c5eba968}
+{: #private-psychiatrists}
 
 A list of private psychiatrists (from the version 1 guide) can be found below. This list is incomplete - if you have contacts for private psychiatrists who are gender-affirming, please reach out to us on #library-suggestions!
 
-Note that some of these private psychiatrists may be able to help you get through requirements for assessment with regards to gender dysphoria in the public healthcare system. For more, go to the [gender-affirming healthcare guide]({{site.baseurl}}/guide/gender-affirming-healthcare/#h-0b3252d9-4244-44aa-9d53-0377af45d82b).
+Note that some of these private psychiatrists may be able to help you get through requirements for assessment with regards to gender dysphoria in the public healthcare system. For more, go to the [gender-affirming healthcare guide]({{site.baseurl}}/guide/gender-affirming-healthcare/#private-psychological-assessments).
 
 <p class="db-title"><strong>Private psychiatric support and assessments</strong></p>
 {% include mental-health.html list="psychiatrists" %}
 
 ### Counselling and psychotherapy
-{: #h-88627bb7-1c4e-4851-8901-14c2ddf7ed7a}
+{: #counselling-and-psychotherapy}
 
 In seeking assistance for wider issues related to gender, a counsellor or psychotherapist would be highly recommended; while we largely interact with psychiatrists for assistance with regards to our medical transition, the day-to-day nature of social transition and how we can deal with others’ perceptions means that it may be costly to repeatedly see a psychiatrist to seek support with regards to gender.
 
@@ -144,7 +144,7 @@ The inherent nature of gender also means that it will take time, rather than exp
 Seeking counselling and psychotherapy will also help with dealing with some aspects of social transition, like transitioning with a partner, dealing with family, and transitioning at a workplace.
 
 #### Best practices for counselling
-{: #h-7d6ab0a4-1239-41fe-95f7-bfc34eb42daa}
+{: #best-practices-for-counselling}
 
 <aside class="callout callout-blue">
 <div class="callout-icon" aria-hidden="true"><img src="/assets/notion/psychological-emotional-resources/ralpoint.png" alt=""></div>
@@ -164,7 +164,7 @@ Seeking a counsellor or psychotherapist may be difficult, and you may find yours
 - *Know when your therapist is not right for you* - sometimes you just don’t vibe well. My previous psychotherapist did not have a good understanding of gender, and thus I had to decide to change my therapist, because he was not helpful at that moment. Cost may be an issue - if you work well with your current therapist and still want to continue, you could opt to see the therapist less.
 
 #### List of providers for counselling and psychotherapy
-{: #h-0a7f10d5-5ed2-4265-ab40-1939a1ab61a9}
+{: #counselling-providers}
 
 A list of providers for counselling and psychotherapy (from the version 1 guide) can be found below. This list is incomplete - if you have contacts for counsellors or psychotherapists who are gender-affirming, please reach out to us on #library-suggestions!
 

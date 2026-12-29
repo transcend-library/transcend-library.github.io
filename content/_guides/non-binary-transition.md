@@ -30,17 +30,17 @@ Suggest edits in #library-suggestions and reach out to a librarian for changes i
 
 <nav class="toc" aria-label="Contents" markdown="1">
 
-- [Introduction to non-binary medical transition](#h-c529cc92-22b8-4dea-8b06-d1609ee2fa05)
-- [Understanding what you want from a non-binary transition](#h-afe4e85b-1286-4a8e-aba8-4c0a3eb35341)
-- [AFAB non-binary transition](#h-f5d489b5-4bf5-477b-bcb5-df20896c74aa)
-  - [Microdosing testosterone](#h-f8a0314c-090d-4846-8d5d-94e9c554a50b)
-  - [Top surgery](#h-9fffee9c-0c3c-434f-9391-1afd42b66703)
-- [AMAB non-binary transition](#h-e9600dcc-d014-470b-9617-b21012c4f85c)
-  - [Low dose E and anti-androgen therapy](#h-67b9f7a5-75b7-42ca-8c6f-0eca5a36c7ba)
-  - [A selective estrogen receptor modifier, low dose of E and an anti-androgen](#h-7187f2bf-13be-42a2-b24c-8799347f1b51)
-- [Binding safely](#h-292905a4-4f38-45bd-80cf-d07fdebc669d)
-  - [Types of binders](#h-69b97168-0c6c-4ba2-8a0a-ab67e99c7a27)
-- [Useful links](#h-53bfa657-e5a5-4a0b-a1d1-5a33e782b0fc)
+- [Introduction to non-binary medical transition](#introduction)
+- [Understanding what you want from a non-binary transition](#understanding-what-you-want)
+- [AFAB non-binary transition](#afab-non-binary-transition)
+  - [Microdosing testosterone](#microdosing-testosterone)
+  - [Top surgery](#top-surgery)
+- [AMAB non-binary transition](#amab-non-binary-transition)
+  - [Low dose E and anti-androgen therapy](#low-dose-e-and-anti-androgen-therapy)
+  - [A selective estrogen receptor modifier, low dose of E and an anti-androgen](#serm-low-dose-e-and-anti-androgen)
+- [Binding safely](#binding-safely)
+  - [Types of binders](#types-of-binders)
+- [Useful links](#useful-links)
 
 </nav>
 
@@ -48,7 +48,7 @@ Suggest edits in #library-suggestions and reach out to a librarian for changes i
 </aside>
 
 ### Introduction to non-binary medical transition
-{: #h-c529cc92-22b8-4dea-8b06-d1609ee2fa05}
+{: #introduction}
 
 The topic of a non-binary medical transition can be a tricky one - its approaches, while novel, is thoroughly rooted in the singular idea of gender identity, and how it may change with a greater clarity in your sense of self.
 
@@ -59,7 +59,7 @@ It doesn’t help that at times that medical specialists still do not have a goo
 We don’t have much evidence on what a non-binary medical transition would look like in the context of the Singapore medical system. Most of the medication here - especially in AMAB non-binary transitioning methods - will be prescribed off-label if it is available at all; it is possible that you’ll be asked to microdose a binary hormone instead to facilitate masculinsation and feminisation. AFAB non-binary transitions will largely consist of a more surgical solution (with top surgery) and microdosing testosterone.
 
 ### Understanding what you want from a non-binary transition
-{: #h-afe4e85b-1286-4a8e-aba8-4c0a3eb35341}
+{: #understanding-what-you-want}
 
 The most important thing from wanting a non-binary transition is largely asking yourself, perhaps, what you would like from your body.
 
@@ -91,12 +91,12 @@ You should be allowed to explore your gender without any guilt or shame tied to 
 </aside>
 
 ### AFAB non-binary transition
-{: #h-f5d489b5-4bf5-477b-bcb5-df20896c74aa}
+{: #afab-non-binary-transition}
 
 The AFAB non-binary transition - with goals towards partial masculinisation - will largely be centered around microdosing T and getting top surgery.
 
 #### Microdosing testosterone
-{: #h-f8a0314c-090d-4846-8d5d-94e9c554a50b}
+{: #microdosing-testosterone}
 
 Testosterone - or T - is the chief sex hormone in transmasculine medical transition and a chief driver in masculinisation. T has several delivery methods; the three most common available T agents are testosterone cypionate (via injection), testosterone undecanoate (Nebido, also via injection) and Androgel.
 
@@ -111,10 +111,10 @@ It is possible to get an understanding psychiatrist to write a memo stating that
 
 T can often seem more “powerful” than your body’s natural hormones, and your mileage will thus vary. At a small initial dose you may get a lot more masculinisation or not at all; monitoring with an endocrinologist is hence very very important. Monitor how you feel in relation to what you’d like for yourself and your body; talk to others if you’d like!
 
-For more on the effects of T itself, take a look at the [transmasculine guide to HRT]({{site.baseurl}}/guide/transmasculine-hrt/#h-7f399f4d-87e9-4ce0-8801-c27867f1a985).
+For more on the effects of T itself, take a look at the [transmasculine guide to HRT]({{site.baseurl}}/guide/transmasculine-hrt/#expected-changes).
 
 #### Top surgery
-{: #h-9fffee9c-0c3c-434f-9391-1afd42b66703}
+{: #top-surgery}
 
 Top surgery - or mastectomy - is a surgical procedure for the removal of your breast or chest growths. We’ve included top surgery in this section largely because a chief goal of non-binary transition in both AFAB and AMAB non-binary people is to have an androgynous body, and top surgery may be part of this goal.
 
@@ -152,7 +152,7 @@ Access to a breast reduction and top surgery might be dependent on the size of y
 Depending on the size of your breasts, you may be asked to return post-procedure to have fat placed back into your chest if you’re going for a breast reduction; this is largely because if you have large breasts your skin won’t be able to hold much weight when the breast tissue is removed.
 
 ### AMAB non-binary transition
-{: #h-e9600dcc-d014-470b-9617-b21012c4f85c}
+{: #amab-non-binary-transition}
 
 The transfeminine non-binary transition is partially more complicated than it seems, but don’t let that daunt you! The major hurdle here might perhaps be at the endocrinologist; most seem to believe that the binary transfeminine transition is what we end up wanting in the end, or do not understand the off-label use of the selective estrogen receptor modulators (SERMs) that we are asking for.
 
@@ -161,7 +161,7 @@ Generally, binary transfeminine HRT assumes a desire for us to be demasculinised
 Still, access and monitoring here will be a major hurdle. We’ll focus here on what seems provably accessible at the moment in Singapore; if you’re keen on looking into the more expensive or experimental transition methods, do take a look at the [non-binary transfeminine therapy](https://transfemscience.org/articles/nonbinary-transfem-overview/) article on Transfeminine Science.
 
 #### Low dose E and anti-androgen therapy
-{: #h-67b9f7a5-75b7-42ca-8c6f-0eca5a36c7ba}
+{: #low-dose-e-and-anti-androgen-therapy}
 
 The easiest way to perhaps transition towards a more non-binary body shape is perhaps starting out with demasculinisation. A low dose of estrogen (or E - around 2mg of oral estradiol a day) and an appropriate low dose of anti-androgen (AA) to half (or even zero out your T levels) may help in demasculinisation and allow for some feminisation.
 
@@ -171,7 +171,7 @@ As with most HRT methods, picking and choosing what you’d want is largely impr
 
 As always, monitor how you feel! Operating at a low dose of T and E may mean that you might experience some degree of lethargy. Monitor the top growth that you’re experiencing as well, and adjust or talk to your endocrinologist when you need to.
 
-For more on the effects of E, go to the library article on the [transfeminine guide to HRT.]({{site.baseurl}}/guide/transfeminine-hrt/#h-bd64ad1e-1700-45f0-8dce-dcca645819dc)
+For more on the effects of E, go to the library article on the [transfeminine guide to HRT.]({{site.baseurl}}/guide/transfeminine-hrt/#expected-changes)
 
 <aside class="callout callout-pink">
 <div class="callout-icon" aria-hidden="true"><img src="/assets/notion/non-binary-transition/ralseicook.png" alt=""></div>
@@ -183,7 +183,7 @@ Top surgery after a certain time on estrogen might also be a possible option if 
 </aside>
 
 #### A selective estrogen receptor modifier, low dose of E and an anti-androgen
-{: #h-7187f2bf-13be-42a2-b24c-8799347f1b51}
+{: #serm-low-dose-e-and-anti-androgen}
 
 <aside class="callout callout-purple">
 <div class="callout-icon" aria-hidden="true"><img src="/assets/notion/non-binary-transition/ralpoint.png" alt=""></div>
@@ -242,7 +242,7 @@ If you’re intending to get blood tests and can only self-manage, it is recomme
 </table></div>
 
 ### Binding safely
-{: #h-292905a4-4f38-45bd-80cf-d07fdebc669d}
+{: #binding-safely}
 
 <aside class="callout callout-pink">
 <div class="callout-icon" aria-hidden="true">🩹</div>
@@ -264,7 +264,7 @@ If you’re expecting top growth as an AMAB transfeminine person, you should not
 Naturally, don’t wear a binder while doing strenuous activity or doing anything that requires a lot of lung effort as you’ve basically compressed your lungs. Do not wear them while choir singing, playing a wind instrument, or when sick with a respiratory illness; you will get out of breath easily and it will be difficult to catch your breath.
 
 #### Types of binders
-{: #h-69b97168-0c6c-4ba2-8a0a-ab67e99c7a27}
+{: #types-of-binders}
 
 We’re listing these from how feasible it sounds in our weather - some may not work entirely especially if one gets sweaty very quickly.
 
@@ -285,7 +285,7 @@ The T Project and Transbefrienders have free binders and post-op compression ves
 </aside>
 
 ### Useful links
-{: #h-53bfa657-e5a5-4a0b-a1d1-5a33e782b0fc}
+{: #useful-links}
 
 [Top Surgery Guide](https://www.topsurgery.net/) - TopSurgery.net
 

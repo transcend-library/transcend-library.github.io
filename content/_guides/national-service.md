@@ -35,21 +35,21 @@ This document is also largely compiled from experiences in the SAF, and may not 
 
 <nav class="toc" aria-label="Contents" markdown="1">
 
-- [The basics](#h-d624208f-dbc6-4a6a-b1e7-697a3710e110)
-- [What’s so complicated?](#h-0d415b2e-de03-4706-ae2f-1365bf8c16d6)
-- [A glossary](#h-1f65918b-5af7-453d-81fa-d328d493d511)
-  - [PES Grades and what they mean](#h-ab89b58e-c0ec-47b4-b3d3-992334826a39)
-  - [Common terms](#h-5b023d44-ef0b-48ec-9bd2-146b688c812d)
-- [Declaring gender dysphoria at various stages of your NS life](#h-fa9e2e89-e0e9-420a-8fa8-e613c53e1b2a)
-- [For pre-enlistees](#h-53017a89-6786-44d0-88dc-e9156d5fc13c)
-  - [For the first medical checkup](#h-d8739f9d-37aa-4304-812f-7b9e816dec89)
-  - [For a second review at CMPB’s Medical Classification Centre (or IMH)](#h-553e0b82-7a69-4e34-b8d2-acfe51daaa41)
-- [Between the pre-enlistee stage and enlistment](#h-677ae950-6111-4062-ae65-64f23bcbc535)
-- [For people currently in service](#h-31f21554-18c1-43bc-9290-b820b6455225)
-  - [What you need](#h-61565563-df34-443f-b61a-1782bc6dde22)
-  - [Getting exempted](#h-0d7eb0d9-3194-4e5c-8656-c7e5ef82f7d6)
-- [For people who have ORDed](#h-b2a70afd-e2bf-408f-8963-8c6cc14349ab)
-- [Useful links](#h-2aaa5924-e120-4ef0-a6fd-f2290f6a9221)
+- [The basics](#the-basics)
+- [What’s so complicated?](#whats-so-complicated)
+- [A glossary](#a-glossary)
+  - [PES Grades and what they mean](#pes-grades-and-what-they-mean)
+  - [Common terms](#common-terms)
+- [Declaring gender dysphoria at various stages of your NS life](#declaring-gender-dysphoria)
+- [For pre-enlistees](#for-pre-enlistees)
+  - [For the first medical checkup](#first-medical-checkup)
+  - [For a second review at CMPB’s Medical Classification Centre (or IMH)](#second-review)
+- [Between the pre-enlistee stage and enlistment](#before-enlistment)
+- [For people currently in service](#for-people-currently-in-service)
+  - [What you need](#what-you-need)
+  - [Getting exempted](#getting-exempted)
+- [For people who have ORDed](#for-people-who-have-orded)
+- [Useful links](#useful-links)
 
 </nav>
 
@@ -63,7 +63,7 @@ No worries! Depending on how the system is like, who you meet and how you presen
 Meaning, it’s not that simple.
 
 ### The basics
-{: #h-d624208f-dbc6-4a6a-b1e7-697a3710e110}
+{: #the-basics}
 
 The general guideline to be exempted from National Service for gender dysphoria, according to multiple first-hand sources, appears to be that:
 
@@ -105,7 +105,7 @@ I’m not sure how much I should stress this here - as a big Free Speech Enjoyer
 </aside>
 
 ### What’s so complicated?
-{: #h-0d415b2e-de03-4706-ae2f-1365bf8c16d6}
+{: #whats-so-complicated}
 
 The complexity for this stems from how the above criteria are evaluated. It differs between medical officers, your enlistment status, where you have been posted to, (if applicable) your original Physical Employment Status (PES), etc.
 
@@ -125,10 +125,10 @@ Some of the variables you will want to put into consideration:
 <mark class="highlight-yellow"><strong>Assume they do not understand mental health. Assume they do not have a concept of transgender issues. Assume they do not understand non-binary people. Assume they do not have a concept of gender dysphoria.</strong></mark> I would recommend that you mention as little as needed to anyone else who is not essential in the process of applying for exemption, especially if you have served.
 
 ### A glossary
-{: #h-1f65918b-5af7-453d-81fa-d328d493d511}
+{: #a-glossary}
 
 #### PES Grades and what they mean
-{: #h-ab89b58e-c0ec-47b4-b3d3-992334826a39}
+{: #pes-grades-and-what-they-mean}
 
 - *PES A, B1*: Suitable for combat/frontline operational vocations
 - *PES B2, B3, B4:* Suitable for some combat/frontline operational vocations and combat/frontline support vocations
@@ -141,7 +141,7 @@ Some of the variables you will want to put into consideration:
 PES grades from A to E can be temporary - a temporary grade means you will go through another medical review upon its expiry.
 
 #### Common terms
-{: #h-5b023d44-ef0b-48ec-9bd2-146b688c812d}
+{: #common-terms}
 
 **MO**: Medical Officer - a military officer that is also a certified medical doctor. Some MOs are NSFs, while others are regulars.
 
@@ -152,7 +152,7 @@ PES grades from A to E can be temporary - a temporary grade means you will go th
 **SAF Medical Board**: Chaired by a senior regular Medical Officer, the board handles and is in charge of [your PES reassignment](https://www.mindef.gov.sg/web/portal/mindef/news-and-events/latest-releases/article-detail/2018/july/11jul18_pq/!ut/p/z1/rZJNU9swEIZ_Sw8-KruynMjpzaUdaAcTSgPYujCOLX-ALTm2iMm_74b20M406TCDLhqtnt1995VAQQLKZLumylxjTdbSOVWLB7n6fHaBgX-1mq85Rnfr9eX809XXW7mAO1Cg-rwpIF1ynW8CLliuhWCBEAELRSaYXBQLXiyllCI80Llxvash7RpT6JLl1jhtnIe17bSHRk8jy0zB9I6io4dt5vTo2KBbnY2aAj7y0MPH53bvIee08_Ch38L9_6QqusYjK0LKV6_I6ntwzgP0L1fxzZwqLJfhGq99PJe_gRM1UtIgj2uQcL9r9AS3xg4dufvjjeZdIHx7lXBiSnqx5nG7VREZfXD2xUHyzk5TC3-Iz-KKxGeuZo0pLSQHGJIDDMkfMAmuWrv59ZcisxEhpQ261IMeZs8DhWvn-vGjhx5O0zSrrK1aPctt5-G_Umo70kR_k9B3XSj27KmMv4hAbfZTGbt5Gn34CULSHV0!/dz/d5/L2dBISEvZ0FBIS9nQSEh/?urile=wcm%3Apath%3A%2Fmindef-content%2Fhome%2Fnews-and-events%2Flatest-releases%2F2018%2Fjuly%2F11jul18_pq). **Specialist medical boards** handle cases that require further specialist opinion.
 
 ### Declaring gender dysphoria at various stages of your NS life
-{: #h-fa9e2e89-e0e9-420a-8fa8-e613c53e1b2a}
+{: #declaring-gender-dysphoria}
 
 <aside class="callout callout-blue">
 <div class="callout-icon" aria-hidden="true">🪖</div>
@@ -164,7 +164,7 @@ There’s something we should stress here - your experience at CMPB or at a medi
 </aside>
 
 ### For pre-enlistees
-{: #h-53017a89-6786-44d0-88dc-e9156d5fc13c}
+{: #for-pre-enlistees}
 
 The pre-enlistment process looks like this:
 
@@ -183,7 +183,7 @@ The pre-enlistment process looks like this:
 *Medical screening.* There will be a medical screening at the Central Manpower Base you are required to attend once you are no longer eligible for deferment and before enlistment. This is usually a one-day process for most cisgender males, but for anyone who has a health problem, you’ll be asked during the screening itself to return for an additional review and/or follow-up checks.
 
 #### For the first medical checkup
-{: #h-d8739f9d-37aa-4304-812f-7b9e816dec89}
+{: #first-medical-checkup}
 
 Follow essentially what the [CMPB website says](https://www.cmpb.gov.sg/web/portal/cmpb/home/before-ns/pre-enlistment-process/medical-screening-and-psychometric-test/what-to-bring-for-medical-screening):
 
@@ -230,7 +230,7 @@ The IMH review will be similar to that at the CMPB Medical Classification Centre
 </aside>
 
 #### For a second review at CMPB’s Medical Classification Centre (or IMH)
-{: #h-553e0b82-7a69-4e34-b8d2-acfe51daaa41}
+{: #second-review}
 
 <aside class="callout callout-purple">
 <div class="callout-icon" aria-hidden="true">📖</div>
@@ -267,11 +267,11 @@ If you are taking self-managed or DIY HRT at this point, you should bring along 
 At the end you may be issued a letter for deferment, and you may be sent a notice for exemption if you are deemed to have met the criteria for exemption with gender dysphoria.
 
 ### Between the pre-enlistee stage and enlistment
-{: #h-677ae950-6111-4062-ae65-64f23bcbc535}
+{: #before-enlistment}
 
 If you have completed your pre-enlistee medical screening, and you have documentation related to your own gender dysphoria (like a doctor’s memo) you can either opt to walk in to the CMPB or email contact@ns.sg with your doctor’s memo.
 
-You may be asked to attend a further medical review - you’ll be notified and sent a Further Reporting Order by mail (check the [second review section](#h-553e0b82-7a69-4e34-b8d2-acfe51daaa41) for more). If your PES status changes, you’ll be informed by SMS; if your enlistment date is postponed, they will send you a letter stating so as well.
+You may be asked to attend a further medical review - you’ll be notified and sent a Further Reporting Order by mail (check the [second review section](#second-review) for more). If your PES status changes, you’ll be informed by SMS; if your enlistment date is postponed, they will send you a letter stating so as well.
 
 The review usually takes a month, though they will assist to expedite the submission process.
 
@@ -281,13 +281,13 @@ The review usually takes a month, though they will assist to expedite the submis
 
 There is a possibility that you may not be able to send in your documentation in time, or that the enlistment date is not delayed or that the review is not expedited in time. You may be given a temporary PES status of PES E in this case.
 
-There is no choice, and you will have to enlist. See [the next section](#h-31f21554-18c1-43bc-9290-b820b6455225) for details.
+There is no choice, and you will have to enlist. See [the next section](#for-people-currently-in-service) for details.
 
 </div>
 </aside>
 
 ### For people currently in service
-{: #h-31f21554-18c1-43bc-9290-b820b6455225}
+{: #for-people-currently-in-service}
 
 <aside class="callout callout-pink">
 <div class="callout-icon" aria-hidden="true">🌐</div>
@@ -301,7 +301,7 @@ This section is currently a stub. If you wish to help with expanding this sectio
 First of all - we are so incredibly sorry. Being in service and trying to declare and be exempted from gender dysphoria will be a lot more difficult.
 
 #### What you need
-{: #h-61565563-df34-443f-b61a-1782bc6dde22}
+{: #what-you-need}
 
 <figure class="image"><a href="/assets/notion/national-service/Untitled.png"><img src="/assets/notion/national-service/Untitled.png" alt="" width="384" loading="lazy"></a></figure>
 
@@ -319,7 +319,7 @@ You need a huge dose of community and emotional support. It’s hopefully someth
 </aside>
 
 #### Getting exempted
-{: #h-0d7eb0d9-3194-4e5c-8656-c7e5ef82f7d6}
+{: #getting-exempted}
 
 The chief method of getting exempted here seems to be through a medical review.
 
@@ -333,14 +333,14 @@ There is also evidence to suggest that gender dysphoria as a condition can and w
 
 The wait time to get a medical review may vary but will be long - one servermate reported a length of eight months.
 
-If you wish to medically transition and want to start the process of doing so, you can attempt to get a referral to gender care at CGH or NUH at this point. Take a look at the [gender-affirming healthcare guide]({{site.baseurl}}/guide/gender-affirming-healthcare/#h-830fc323-de70-4410-bfd6-a653a36b81e3) if you wish to do so. However, it is unlikely that you will be able to socially transition until you leave the armed forces.
+If you wish to medically transition and want to start the process of doing so, you can attempt to get a referral to gender care at CGH or NUH at this point. Take a look at the [gender-affirming healthcare guide]({{site.baseurl}}/guide/gender-affirming-healthcare/#accessing-hrt) if you wish to do so. However, it is unlikely that you will be able to socially transition until you leave the armed forces.
 
 If you are in BMT, there is a chance that you may be down PESed and sent to a PES C or PES E vocation.
 
 You may be asked to go to regular reviews at PCC Kent Ridge (or equivalent) once you have been down PESed and sent to a non-combat vocation. If it is clear that you are experiencing psychological distress from serving it will be likely that you will be given some form of exemption, though as a rule it is going to be harder to obtain.
 
 ### For people who have ORDed
-{: #h-b2a70afd-e2bf-408f-8963-8c6cc14349ab}
+{: #for-people-who-have-orded}
 
 So you’re out of the military. It is generally simpler for you to obtain a deferment or exemption from this point on, but this honestly depends on your unit and their attitudes, as well as the medical center you may be assigned to.
 
@@ -370,6 +370,6 @@ You should not be penalised if you have had a mobilisation call up and have long
 If you’ve had a bad experience with a mobilisation call up - let us know so we can update the guide.
 
 ### Useful links
-{: #h-2aaa5924-e120-4ef0-a6fd-f2290f6a9221}
+{: #useful-links}
 
 OneNS — [Medical Center phone numbers](https://www.ns.gov.sg/web/profiles/nsman/health-and-medical#medical-appointments), if you need to contact your camp without going though SAF eHealth

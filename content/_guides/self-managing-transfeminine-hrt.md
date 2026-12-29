@@ -77,7 +77,7 @@ The guidelines say that if you do inform a doctor that you're taking hormones wi
 </aside>
 
 #### Blood testing
-{: #h-e394f321-f184-457d-9441-cef76ed0c39e}
+{: #blood-testing}
 
 This is the most important portion of *safe* self-management. While it may be possible for you to safely consume estradiol and anti-androgens if you get them from a reputable source, you’ll need some knowledge of your own E and T levels before adjusting your dosage (and knowing the levels that are suitable for you).
 
@@ -98,7 +98,7 @@ There are several GP clinics where you can get your blood tested. You have to be
 You can find a list of doctors in the private sector here: [🥼List of private doctors and general practitioners]({{site.baseurl}}/guide/private-doctors/)
 
 #### Acquiring safe medication
-{: #h-1b87d16e-1578-471f-9a0b-1fa4d09984eb}
+{: #acquiring-safe-medication}
 
 There are several safe medication sources, all online. Since the demise of [hrt.cafe](http://hrt.cafe), several other sites have sprung up, all offering the same directories:
 
@@ -119,7 +119,7 @@ Ensure that you are personally safe and able to pay and receive for the package.
 Most sources will have a discreet way of packaging your delivery. Some places do opt for the flamboyant packaging route (like OTNK) but those are often niche and will have an option for discreet packaging.
 
 #### Safe transition
-{: #h-be407c10-8074-4d25-9984-c6e8d7f938b5}
+{: #safe-transition}
 
 If you’re just starting out and you have access to a polyclinic or a gender clinic, we heavily recommend that you begin on the route of getting to a gender clinic as soon as you can. This is because the most reliable way to maintain and ensure supply for HRT is to go to a hospital or GP.
 
@@ -147,7 +147,7 @@ An organisation focused on harm reduction has begun testing samples for their pu
 </aside>
 
 #### Frequently asked questions about self-managed HRT
-{: #h-1dc48ba4-625c-4088-9f9b-3a1cfcd27c18}
+{: #faq}
 
 1. <u>Will self-managed HRT affect your psychiatrist evaluations?</u>
 
