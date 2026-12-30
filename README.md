@@ -12,7 +12,7 @@ Notion archives, on a customised copy of
 - Transcend logo and wordmark: © 2023 Lily Nadine, under the Transcend Rebrand
   Asset Package licence.
 - Theme: [jekyll-theme-console](https://github.com/b2a3e8/jekyll-theme-console) (MIT).
-- Fonts: Apfel Grotezk, IBM Plex Mono and Inter (SIL Open Font Licence).
+- Fonts: Apfel Grotezk, IBM Plex Serif, IBM Plex Mono and Inter (SIL Open Font Licence).
 - Home page cover adapted from three CodePens (MIT):
   [Morning Sun Gradient](https://codepen.io/niallains/pen/RwjNPjM) by Niall,
   [Night Sky with twinkling stars](https://codepen.io/getdesigning/pen/xbGjJX) by

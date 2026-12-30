@@ -18,7 +18,7 @@ configuration:
     cdnCaching: true
     typography:
       header: Inter
-      body: IBM Plex Mono
+      body: IBM Plex Serif
       code: IBM Plex Mono
     colors:
       # Transcend palette, matched to the main site (_sass/_colors.scss):
@@ -111,8 +111,8 @@ plugins:
   - source: "@quartz-community/roam"
     enabled: false
     order: 92
-  # Fonts from the main site: Inter for headings, IBM Plex Mono for text.
-  # (The "transcend library" wordmark uses the site's own Apfel Grotezk,
+  # Fonts from the main site: Inter for headings, IBM Plex Serif for text, IBM Plex
+  # Mono for menus. (The wordmark and page titles use the site's own Apfel Grotezk,
   # loaded in _quartz/custom.scss.)
   - source: "@quartz-community/quartz-fonts"
     enabled: true
@@ -123,8 +123,8 @@ plugins:
       h1: Inter
       header: Inter
       body:
-        name: IBM Plex Mono
-        weights: [400, 600]
+        name: IBM Plex Serif
+        weights: [400, 600, 700]
         includeItalic: true
       interface:
         name: IBM Plex Mono

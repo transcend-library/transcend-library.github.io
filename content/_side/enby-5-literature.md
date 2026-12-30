@@ -32,7 +32,7 @@ This feeling shows up in many ways, so we strongly encourage you to talk with ot
 - [That's Gender Dysphoria, FYI](https://genderdysphoria.fyi/): an ongoing guide for what many kinds of dysphoria look like
 - [Gender Dysphoria Isn't What You Think](https://medium.com/@CassieLaBelle/gender-dysphoria-isnt-what-you-think-6fdc7ae3ac85): one reader's reflections on what her dysphoria looked like before she even knew she had gender dysphoria.
 - [“That was dysphoria?” 8 signs and symptoms of indirect gender dysphoria](https://the-orbit.net/zinniajones/2013/09/that-was-dysphoria-8-signs-and-symptoms-of-indirect-gender-dysphoria/)
-- [These 5 Myths About Body Dysphoria in Trans Folks Are Super Common – But Also Super Wrong](https://everydayfeminism.com/2015/06/these-5-myths-about-body-dysphoria-in-trans-folks-are-super-common-but-also-super-wrong/)
+- [These 5 Myths About Body Dysphoria in Trans Folks Are Super Common — But Also Super Wrong](https://everydayfeminism.com/2015/06/these-5-myths-about-body-dysphoria-in-trans-folks-are-super-common-but-also-super-wrong/)
 - [The Null Hypothecis](https://freethoughtblogs.com/nataliereed/2012/04/17/the-null-hypothecis/): How would you know you're **not** trans?
 {: .enby-cards}
 

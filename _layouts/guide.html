@@ -16,7 +16,9 @@ layout: default
   <h1 class="page-title">{{ page.title }}</h1>
   {%- if page.date and page.collection != "side" -%}
   <p class="page-meta">Published <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
-    {%- if page.last_modified_at %} · Updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%-d %B %Y" }}</time>{% endif -%}
+    {%- if page.last_modified_at %} · Updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%-d %B %Y" }}</time>{% endif %}
+    {%- comment -%} Reading time at about 240 words a minute, rounded up {%- endcomment -%}
+    {%- assign minutes = content | replace: "<", " <" | strip_html | number_of_words | plus: 239 | divided_by: 240 %} · {{ minutes }} min read
   </p>
   {%- endif -%}
   {{ content }}

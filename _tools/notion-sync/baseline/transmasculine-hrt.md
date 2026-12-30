@@ -22,7 +22,7 @@ Suggest edits in #library-suggestions and reach out to a librarian for changes i
 </aside>
 
 <aside class="callout callout-pink">
-<div class="callout-icon" aria-hidden="true"><img src="/assets/notion/transmasculine-hrt/ralseicook.png" alt=""></div>
+<div class="callout-icon" aria-hidden="true"><img src="/assets/by-article/transmasculine-hrt/ralseicook.png" alt=""></div>
 <div class="callout-body" markdown="1">
 
 Most of this article is adapted from [Hudson’s FTM Resource Guide](http://www.ftmguide.org/). They have a much more detailed version of things - this is just a localised version. We’ll link to the relevant sites if you’d like a more in-depth view.
@@ -117,7 +117,7 @@ Views on transition and whether it’ll bring a wholesale change in your persona
 If you’re early in your gender journey, it may be useful for you to log these changes somewhere and journal.
 
 <aside class="callout callout-purple">
-<div class="callout-icon" aria-hidden="true"><img src="/assets/notion/transmasculine-hrt/eggcrack.png" alt=""></div>
+<div class="callout-icon" aria-hidden="true"><img src="/assets/by-article/transmasculine-hrt/eggcrack.png" alt=""></div>
 <div class="callout-body" markdown="1">
 
 <u><strong>Frequently asked questions</strong></u>

@@ -30,7 +30,7 @@ If you have been evaluated for gender dysphoria through a private psychiatrist l
 
 We’ve drafted out a flowchart on how this looks with the information we currently have on hand:
 
-<figure class="image"><a href="/assets/notion/gender-affirming-healthcare/HRT_minors_route_-CGH-.png"><img src="/assets/notion/gender-affirming-healthcare/HRT_minors_route_-CGH-.png" alt="" width="672" loading="lazy"></a></figure>
+<figure class="image"><a href="/assets/by-article/gender-affirming-healthcare/HRT_minors_route_-CGH-.png"><img src="/assets/by-article/gender-affirming-healthcare/HRT_minors_route_-CGH-.png" alt="" width="672" loading="lazy"></a></figure>
 
 Potential wait times on the minor route include:
 

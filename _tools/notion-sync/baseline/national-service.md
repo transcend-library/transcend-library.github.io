@@ -6,7 +6,7 @@ order: 9
 nav_group: 3
 date: 2022-11-17
 last_modified_at: 2026-10-05
-cover: "/assets/notion/national-service/IMG_3010.jpg"
+cover: "/assets/by-article/national-service/IMG_3010.jpg"
 cover_position: "50%"
 ---
 
@@ -27,7 +27,7 @@ This document is also largely compiled from experiences in the SAF, and may not 
 </aside>
 
 <aside class="callout callout-pink">
-<div class="callout-icon" aria-hidden="true"><img src="/assets/notion/national-service/995535475911708672.gif" alt=""></div>
+<div class="callout-icon" aria-hidden="true"><img src="/assets/by-article/national-service/995535475911708672.gif" alt=""></div>
 <div class="callout-body" markdown="1">
 
 <u>Table of contents</u>
@@ -302,7 +302,7 @@ First of all - we are so incredibly sorry. Being in service and trying to declar
 #### What you need
 {: #h-61565563-df34-443f-b61a-1782bc6dde22}
 
-<figure class="image"><a href="/assets/notion/national-service/Untitled.png"><img src="/assets/notion/national-service/Untitled.png" alt="" width="384" loading="lazy"></a></figure>
+<figure class="image"><a href="/assets/by-article/national-service/Untitled.png"><img src="/assets/by-article/national-service/Untitled.png" alt="" width="384" loading="lazy"></a></figure>
 
 You need a huge dose of community and emotional support. It’s hopefully something we hope you can find on Transcend; being in the service can be so alienating and you may end up experiencing sexual (and regular) harassment, on top of familial and social resistance.
 

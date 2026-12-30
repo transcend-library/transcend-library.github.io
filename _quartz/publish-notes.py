@@ -326,8 +326,15 @@ def site_markup(body):
     return re.sub(r"^[ \t]*\{:[^}\n]*\}[ \t]*$\n?", "", body, flags=re.M)
 
 
-def heading(note):
-    """The page's title, with the cover and dates if it's written as a guide."""
+def reading_time(body):
+    """Minutes to read a note, worked out as on the main site (_layouts/guide.html)."""
+    text = re.sub(r"\]\([^)]*\)|<[^>]+>|^\s*\{:.*\}\s*$", " ", body, flags=re.M)
+    words = len(re.findall(r"\S*\w\S*", text))
+    return max(1, -(-words // 240))
+
+
+def heading(note, body):
+    """The page's title, with the cover, dates and reading time if it's written as a guide."""
     if note.is_home:
         return ""
     settings = {} if note.is_template else note.settings
@@ -345,7 +352,7 @@ def heading(note):
     dates = [f"{label} {long_date(value(name))}" for label, name in
              (("Published", "date"), ("Updated", "last_modified_at")) if long_date(value(name))]
     if dates:
-        parts.append(f'<p class="page-meta">{" · ".join(dates)}</p>')
+        parts.append(f'<p class="page-meta">{" · ".join(dates)} · {reading_time(body)} min read</p>')
     return "\n".join(parts) + "\n\n"
 
 
@@ -362,9 +369,10 @@ def stage(notes, images, password, folder):
         # Code is set aside so that examples of links and settings stay as written.
         code = []
         text = CODE.sub(lambda m: code.append(m.group(0)) or f"\0{len(code) - 1}\0", note.body)
-        body = heading(note) + rewrite(note, text, by_path, images)
+        body = rewrite(note, text, by_path, images)
         if not note.is_template:
             body = site_markup(body)
+        body = heading(note, body) + body
         body = re.sub("\0(\\d+)\0", lambda m: code[int(m.group(1))], body)
         (folder / f"{note.slug}.md").write_text(f"---\n{front}\n---\n\n{body}", encoding="utf-8")
 

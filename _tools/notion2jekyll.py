@@ -183,10 +183,10 @@ SELF_LINKS = {
     },
 }
 
-# Replacement cover images (kept outside assets/notion, which is regenerated):
+# Replacement cover images (added by hand, not from the Notion export):
 # (path, focal point, show the whole image instead of a cropped banner)
 COVER_OVERRIDES = {
-    "about": ("/assets/img/about-cover.webp", "45%", True),
+    "about": ("/assets/by-article/about/about-cover.webp", "45%", True),
 }
 
 # Publishing date shown on every guide (front matter `date`).
@@ -226,8 +226,8 @@ class Converter:
         self.cover_alt = None
         self.cross_seen = Counter()
         self.src_dir = html_path.parent
-        self.asset_dir = ROOT / "assets" / "notion" / self.slug
-        self.asset_url = f"/assets/notion/{self.slug}"
+        self.asset_dir = ROOT / "assets" / "by-article" / self.slug
+        self.asset_url = f"/assets/by-article/{self.slug}"
         self.soup = BeautifulSoup(html_path.read_text(), "html.parser")
         self.title = self.soup.find("h1", class_="page-title").get_text().strip()
         self.normalise()

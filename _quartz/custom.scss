@@ -3,13 +3,14 @@
 
 // Styles that make /notes/ match the main site (_sass/base.scss and
 // _sass/_colors.scss): Milk / Dark Jungle Green, dashed console rules,
-// pink-underlined links, IBM Plex Mono text and Inter headings.
+// pink-underlined links, IBM Plex Serif text, IBM Plex Mono menus, Apfel Grotezk
+// page titles and Inter for the other headings.
 // Copied over Quartz's quartz/styles/custom.scss by _quartz/publish-notes.py.
 
 $barHeight: 56px;
 $sidebarWidth: 280px;
 
-// The wordmark font, served by the main site (same origin).
+// The wordmark and page title font, served by the main site (same origin).
 @font-face {
   font-family: "Apfel Grotezk";
   src:
@@ -37,8 +38,8 @@ $sidebarWidth: 280px;
   --tl-soft-border: 1px solid rgba(251, 249, 245, 0.18);
   --tl-panel: rgba(251, 249, 245, 0.06);
   --tl-muted: rgba(251, 249, 245, 0.68);
-  // Wordmark gradient from the logo's own colours (Sky Blue -> Cherry Blossom Pink)
-  --tl-wordmark-bg: linear-gradient(90deg, #74d7ec 0%, #b8e8f1 35%, #fdd4de 65%, #ffafc7 100%);
+  // Wordmark gradient from the logo's own colours (Sky Blue -> Cherry Blossom Pink and back)
+  --tl-wordmark-bg: linear-gradient(90deg, #74d7ec, #b8e8f1, #fdd4de, #ffafc7, #fdd4de, #b8e8f1, #74d7ec);
   --tl-wordmark-fill: transparent;
   --tl-light-only: none;
   --tl-dark-only: inline-block;
@@ -69,7 +70,7 @@ body {
   padding: 0 18px;
   background: var(--light);
   border-bottom: var(--tl-border);
-  font-family: var(--bodyFont);
+  font-family: var(--codeFont);
 
   a {
     color: var(--darkgray);
@@ -101,7 +102,11 @@ body {
       display: var(--tl-dark-only);
     }
     span {
-      background: var(--tl-wordmark-bg);
+      background: var(--tl-wordmark-bg) 0 0 / 200% 100%;
+      animation: wordmark-flow 8s linear infinite;
+      @media (prefers-reduced-motion: reduce) {
+        animation: none;
+      }
       -webkit-background-clip: text;
       background-clip: text;
       -webkit-text-fill-color: var(--tl-wordmark-fill);
@@ -121,6 +126,15 @@ body {
     @media all and ($mobile) {
       display: none;
     }
+  }
+}
+
+@keyframes wordmark-flow {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: 0 0;
   }
 }
 
@@ -217,6 +231,7 @@ body {
   display: block;
   color: var(--tl-muted);
   background: none;
+  font-family: var(--codeFont);
   font-weight: 400;
   font-size: 13px;
   padding-bottom: 14px !important;
@@ -248,10 +263,11 @@ body {
   background: transparent;
 }
 
-// Explorer: plain console list.
+// Explorer: plain console list, in the menu font.
 .explorer {
+  font-family: var(--codeFont);
   .explorer-toggle.desktop-explorer h2 {
-    font-family: var(--bodyFont);
+    font-family: var(--codeFont);
     text-transform: lowercase;
     font-weight: 400;
     font-size: 13px;
@@ -264,7 +280,7 @@ body {
     font-size: 14px;
   }
   ul li button .folder-title {
-    font-family: var(--bodyFont);
+    font-family: var(--codeFont);
   }
   // On phones the menu covers the page, so start it below the header and menu button.
   .explorer-content {
@@ -318,25 +334,61 @@ body {
 
 // ---- Article ----
 .article-title {
-  font-family: var(--headerFont);
-  font-weight: 700;
-  font-size: 2rem;
+  font-family: "Apfel Grotezk", "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 2em;
   line-height: 1.25;
-  letter-spacing: -0.01em;
+  letter-spacing: 0.05rem;
   text-transform: lowercase;
   margin: 0.5rem 0 1.25rem;
 }
 
 article {
   font-size: 14px;
-  line-height: 1.6;
+  line-height: 1.75;
+
+  // Quartz sets its own line height on these.
+  p,
+  li,
+  td,
+  dd {
+    line-height: inherit;
+  }
 
   h1,
   h2,
   h3,
-  h4 {
+  h4,
+  h5,
+  h6 {
     font-weight: 700;
+    line-height: 1.25;
     letter-spacing: -0.01em;
+    text-transform: lowercase;
+  }
+  h1 {
+    font-family: "Apfel Grotezk", "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 2em;
+    letter-spacing: 0.05rem;
+  }
+  h2 {
+    font-size: 1.55em;
+  }
+  h3 {
+    font-size: 1.25em;
+  }
+  h4 {
+    font-size: 1.08em;
+    font-weight: 600;
+  }
+  h5,
+  h6 {
+    font-size: 1em;
+    font-weight: 600;
+  }
+  thead {
+    font-family: inherit;
   }
 
   // Links: pink underline; pink block on hover, as on the main site.
@@ -423,9 +475,12 @@ article {
     margin: 0;
     border-radius: 0;
   }
+  // The sidebar's .page-title above would otherwise win here.
   h1.page-title {
-    font-size: 2rem;
-    line-height: 1.25;
+    font-family: "Apfel Grotezk", "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 2em;
+    letter-spacing: 0.05rem;
     margin: 0.5rem 0 0.75rem;
   }
   h3.db-card-title {
@@ -434,10 +489,6 @@ article {
   }
   .table-container > table,
   table {
-    margin: 0;
-    @media all and ($mobile) {
-      display: block; // wide tables scroll by themselves
-      overflow-x: auto;
-    }
+    margin: 0; // the main site's tables.js makes wide tables fit
   }
 }

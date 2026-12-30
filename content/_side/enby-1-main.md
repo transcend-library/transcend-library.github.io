@@ -11,7 +11,7 @@ cover_position: "50%"
 ---
 
 <aside class="callout callout-blue">
-<div class="callout-icon" aria-hidden="true"><img src="/assets/notion/turn-me-into-a-non-binary-person/nonbinary-flag.png" alt=""></div>
+<div class="callout-icon" aria-hidden="true"><img src="/assets/by-article/turn-me-into-a-non-binary-person/nonbinary-flag.png" alt=""></div>
 <div class="callout-body" markdown="1">
 
 This is the local copy of *Turn Me Into A Non-Binary Person*, a Notion document by Marcy (u/mellowestmarcy). Credits go to the [original document](https://euphorbia-milli.notion.site/euphorbia-milli/Turn-Me-Into-A-Non-Binary-Person-4710c60a76a54347932fca656fb602dc).
@@ -65,7 +65,7 @@ Nobody’s too old to transition into a non-binary person’s life. People at th
 
 <div class="enby-card" markdown="1">
 
-**But else nobody will ever see me as non-binary! I’ll never pass!**
+**But nobody else will ever see me as non-binary! I’ll never pass!**
 
 There isn't a *correct* way to "look non-binary" — the non-binary identity is a spectrum rather than a single gender, and there's no one way a non-binary person is meant to present. 
 
@@ -157,7 +157,7 @@ If you’re a late bloomer, don’t worry! You’re not any lesser than other no
 
 Then don't! Nobody's saying you have to. It’s very common for non-binary people not to want to change their bodies, especially at first. 
 
-It’s also common for some of these feelings to change over time. However, being non-binary has absolutely nothing at all to do with your body -- it’s your desire to be non-binary that makes you non-binary, nothing more and nothing less.
+It’s also common for some of these feelings to change over time. However, being non-binary has absolutely nothing at all to do with your body — it’s your desire to be non-binary that makes you non-binary, nothing more and nothing less.
 
 </div>
 

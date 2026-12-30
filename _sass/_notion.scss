@@ -10,6 +10,7 @@
 .cover img { display: block; width: 100%; height: 180px; object-fit: cover; }
 .cover-full img { height: auto; }
 .page-title { padding-bottom: 0.3em; border-bottom: 3px solid var(--accent); }
+.page-parent, .page-meta { font-family: 'IBM Plex Mono', ui-monospace, monospace; }
 .page-parent { margin: 0 0 0.6em; font-size: 0.9em; }
 .page-meta { color: var(--muted-color); font-size: 0.9em; margin: 0.6em 0 1.4em; }
 
@@ -38,7 +39,12 @@ th, td { border: var(--soft-border); padding: 6px 8px; vertical-align: top; text
 td a, th a { overflow-wrap: anywhere; }
 /* Short cells ("3–6 months", "Permanent") stay on one line; set by assets/js/tables.js. */
 th.cell-nowrap, td.cell-nowrap { white-space: nowrap; }
-th { font-family: 'Inter', sans-serif; font-weight: 600; background: var(--panel-background); }
+/* Tables too wide for the text column are tightened step by step until they fit (tables.js). */
+table.fit-wrap .cell-nowrap { white-space: normal; }
+table.fit-compact { font-size: 0.82em; }
+table.fit-compact th, table.fit-compact td { padding: 5px; -webkit-hyphens: auto; hyphens: auto; }
+table.fit-break th, table.fit-break td { overflow-wrap: anywhere; }
+th { font-weight: 600; background: var(--panel-background); }
 .db-title { margin-top: 20px; margin-bottom: 6px; }
 
 /* Database select / multi-select tags */
@@ -99,7 +105,7 @@ main ul.guide-cards > li::before { content: none; }
 .guide-card { display: flex; flex-direction: column; height: 100%; box-sizing: border-box; border: var(--border); border-top: 4px solid var(--accent); color: var(--text-color); text-decoration: none; background: var(--background-color); transition: transform 0.15s ease, box-shadow 0.15s ease; }
 .guide-card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-bottom: var(--border); }
 .guide-card-body { display: flex; flex-direction: column; gap: 6px; padding: 10px 12px 12px; }
-.guide-card-title { font-family: 'Inter', sans-serif; font-weight: 600; font-size: 1.05em; line-height: 1.3; }
+.guide-card-title { font-family: 'Inter', sans-serif; font-weight: 600; font-size: 1.05em; line-height: 1.3; text-transform: lowercase; }
 .guide-card-meta { color: var(--muted-color); font-size: 0.85em; }
 .guide-card:hover, .guide-card:focus-visible { color: var(--text-color); background: var(--background-color); transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--accent); outline: none; }
 .guide-card:hover .guide-card-title { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 3px; }
@@ -140,12 +146,12 @@ button.db-filter-chip:focus-visible { outline: 2px solid var(--accent); outline-
 .db-card[hidden] { display: none; }
 
 /* Previous / next guide links (_includes/guide-pager.html) */
-.guide-pager { display: flex; justify-content: space-between; gap: 12px; }
+.guide-pager { font-family: 'IBM Plex Mono', ui-monospace, monospace; display: flex; justify-content: space-between; gap: 12px; }
 .guide-pager a { display: flex; flex-direction: column; gap: 2px; text-decoration: none; color: var(--text-color); max-width: 48%; }
 .guide-pager a:hover { background: none; color: var(--text-color); }
 .guide-pager a:hover .pager-title { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .pager-next { margin-left: auto; text-align: right; }
-.pager-label { font-family: 'Inter', sans-serif; font-weight: 600; font-size: 0.78em; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted-color); }
+.pager-label { font-weight: 600; font-size: 0.78em; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted-color); }
 .guide-pager-top, .guide-pager-bottom { font-size: 0.9em; }
 .guide-pager-top { margin: 0 0 14px; }
 .guide-pager-bottom { margin: 36px 0 0; }

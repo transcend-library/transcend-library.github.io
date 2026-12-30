@@ -17,5 +17,7 @@
     "assets/fonts/",
     "assets/js/",
     "vendor/"
-  ]
+  ],
+  "readableLineLength": true,
+  "showLineNumber": true
 }

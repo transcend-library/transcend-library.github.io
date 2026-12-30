@@ -6,7 +6,7 @@ order: 8
 nav_group: 2
 date: 2022-11-17
 last_modified_at: 2026-10-05
-cover: "/assets/notion/haircuts/eq7pq81kbks31.webp"
+cover: "/assets/by-article/haircuts/eq7pq81kbks31.webp"
 cover_position: "50%"
 ---
 
@@ -33,7 +33,7 @@ The stylists recommended here are more conscious of how you want to look gender-
 
 This is the most important step, and it means having a mood board. Here’s an example of a Pinterest board you can use: [https://pin.it/1QLIvgm](https://pin.it/1QLIvgm)
 
-<figure class="image"><a href="/assets/notion/haircuts/Screenshot_2022-08-01_at_01.33.09.png"><img src="/assets/notion/haircuts/Screenshot_2022-08-01_at_01.33.09.png" alt="" width="2166" loading="lazy"></a></figure>
+<figure class="image"><a href="/assets/by-article/haircuts/Screenshot_2022-08-01_at_01.33.09.png"><img src="/assets/by-article/haircuts/Screenshot_2022-08-01_at_01.33.09.png" alt="" width="2166" loading="lazy"></a></figure>
 
 You can also use other apps or just have a random collection of pictures you have on your phone, but Pinterest seems to be the easiest way to discover similar looks.
 
@@ -70,7 +70,7 @@ Shampooing is important in our humid weather. Purchase shampoos that do not cont
 #### 4) Get hair accessories if you’re keeping your hair long
 {: #h-fb80e983-1b22-4f0a-9e36-55145be1c932}
 
-<figure class="image"><a href="/assets/notion/haircuts/Screenshot_2022-08-01_at_02.44.43.png"><img src="/assets/notion/haircuts/Screenshot_2022-08-01_at_02.44.43.png" alt="" width="1144" loading="lazy"></a></figure>
+<figure class="image"><a href="/assets/by-article/haircuts/Screenshot_2022-08-01_at_02.44.43.png"><img src="/assets/by-article/haircuts/Screenshot_2022-08-01_at_02.44.43.png" alt="" width="1144" loading="lazy"></a></figure>
 
 Simple bobby pins or hair clips will do, if you need them, as well as a simple headband that you can get at any store! These will keep your hair out of your face or ears.
 

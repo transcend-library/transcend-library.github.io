@@ -65,7 +65,7 @@ Socially transitioning at work or in school however may also require dealing wit
 ### Legally changing your name
 {: #h-d15875ca-2b6f-412a-9d55-eb00e56f10b9}
 
-<figure class="image"><a href="/assets/notion/social-transition/Kimi-no-Na-wa.jpg"><img src="/assets/notion/social-transition/Kimi-no-Na-wa.jpg" alt="" width="480" loading="lazy"></a></figure>
+<figure class="image"><a href="/assets/by-article/social-transition/Kimi-no-Na-wa.jpg"><img src="/assets/by-article/social-transition/Kimi-no-Na-wa.jpg" alt="" width="480" loading="lazy"></a></figure>
 
 A deed poll is a common way people in this country indicate a change in their name or identity. Many people - cis and trans - do this often with life events (marriage and divorce come to mind). Some even change their names in an attempt to turn their life’s fortunes around.
 
@@ -282,7 +282,7 @@ Universities and polytechnics are generally more accepting spaces, with the Inte
 {: #h-8cb737b1-007a-4449-ba3b-b30f2ae55a95}
 
 <aside class="callout callout-purple">
-<div class="callout-icon" aria-hidden="true"><img src="/assets/notion/social-transition/847531501603258471.png" alt=""></div>
+<div class="callout-icon" aria-hidden="true"><img src="/assets/by-article/social-transition/847531501603258471.png" alt=""></div>
 <div class="callout-body" markdown="1">
 
 It is largely advised for you to complete your legal name change *before* you graduate, as <u>name changes are not allowed after you graduate</u>, even with a deed poll.

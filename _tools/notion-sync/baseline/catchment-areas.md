@@ -23,4 +23,4 @@ The healthcare system is notoriously finicky when it comes to determining your g
 
 In the case of NUH, it seems that referrals from outside their cluster to the Gender Care Clinic may be region-locked and be specific to people with addresses in the west. This may present itself as a tricky problem, especially if you wish to go to a particular clinic to ask for documents to be signed (like a [medical examination report]({{site.baseurl}}/guide/social-transition/#h-e4741761-ece0-4d5d-a5b8-98e1f08e0ae2) for a change in gender marker).
 
-<figure class="image"><a href="/assets/notion/catchment-areas/Healthcare_Clusters.png"><img src="/assets/notion/catchment-areas/Healthcare_Clusters.png" alt="" width="708" loading="lazy"></a></figure>
+<figure class="image"><a href="/assets/by-article/catchment-areas/Healthcare_Clusters.png"><img src="/assets/by-article/catchment-areas/Healthcare_Clusters.png" alt="" width="708" loading="lazy"></a></figure>

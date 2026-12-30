@@ -40,8 +40,9 @@ $purple:     #967BB6;  // non-binary pages + callouts
   --soft-border: 1px solid rgba(251, 249, 245, 0.18);
   --panel-background: rgba(251, 249, 245, 0.06);
   --selection-text: #{$jungle};
-  // Wordmark gradient from the logo's own colours (Sky Blue -> Cherry Blossom Pink)
-  --wordmark-background: linear-gradient(90deg, #{$blue} 0%, #{$pale-blue} 35%, #{$pale-pink} 65%, #{$pink} 100%);
+  // Wordmark gradient from the logo's own colours (Sky Blue -> Cherry Blossom Pink
+  // and back, so it loops smoothly; animated in base.scss)
+  --wordmark-background: linear-gradient(90deg, #{$blue}, #{$pale-blue}, #{$pale-pink}, #{$pink}, #{$pale-pink}, #{$pale-blue}, #{$blue});
   --wordmark-fill: transparent;
   --moon-blend: normal;
   --light-only: none;

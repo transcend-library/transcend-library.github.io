@@ -6,7 +6,7 @@ order: 1
 nav_group: 1
 date: 2022-11-17
 last_modified_at: 2026-10-05
-cover: "/assets/notion/gender-affirming-healthcare/tumblr_587282f1e5f9b3b8b021914c146b85b2_b99553e5_1280.jpeg"
+cover: "/assets/by-article/gender-affirming-healthcare/tumblr_587282f1e5f9b3b8b021914c146b85b2_b99553e5_1280.jpeg"
 cover_position: "63%"
 ---
 
@@ -139,7 +139,7 @@ Most polyclinics are able to make a referral to either NUH or CGH if you specifi
 ### Accessing gender-affirming HRT across all known routes
 {: #h-830fc323-de70-4410-bfd6-a653a36b81e3}
 
-<figure class="image"><a href="/assets/notion/gender-affirming-healthcare/HRT_access_flowchart_-for_Notion-_-1-.png"><img src="/assets/notion/gender-affirming-healthcare/HRT_access_flowchart_-for_Notion-_-1-.png" alt="" width="2446" loading="lazy"></a></figure>
+<figure class="image"><a href="/assets/by-article/gender-affirming-healthcare/HRT_access_flowchart_-for_Notion-_-1-.png"><img src="/assets/by-article/gender-affirming-healthcare/HRT_access_flowchart_-for_Notion-_-1-.png" alt="" width="2446" loading="lazy"></a></figure>
 
 <aside class="callout callout-pink">
 <div class="callout-icon" aria-hidden="true">⚠️</div>
@@ -159,7 +159,7 @@ Gender-affirming care for minors in the public healthcare system appears to be n
 As of August 28, 2022, we have confirmation that Dr Donovan from the IMH Child Guidance Clinic has formally resigned and will no longer see new referrals. It appears that he may not have a successor. We will expand on this further in the [section on gender-affirming care for minors](#h-bc1fa2ef-ae43-4e35-8ace-7524a00f723e), but the chief workaround in the formal route appears to be through private healthcare.
 
 <aside class="callout callout-purple">
-<div class="callout-icon" aria-hidden="true"><img src="/assets/notion/gender-affirming-healthcare/783548188232515807.png" alt=""></div>
+<div class="callout-icon" aria-hidden="true"><img src="/assets/by-article/gender-affirming-healthcare/783548188232515807.png" alt=""></div>
 <div class="callout-body" markdown="1">
 
 <u><em>What is the MOH rule?</em><br><br></u>The (apparent) rule pertaining to gender-affirming care by age in the public healthcare system states the following:<br><br>**People under 18** cannot obtain approval for gender-affirming hormone therapy (HRT) in the public healthcare system. <br><br>**People between 18 and 21** require both parents to approve for HRT before it can be prescribed in the public healthcare system if they fulfil diagnostic criteria and are approved by a psychiatrist (and in some hospitals, a psychologist)<br><br>**People above 21** can be prescribed HRT if they fulfil diagnostic criteria and are approved by a psychiatrist (and in some hospitals, a psychologist)<br><br>*These rules do not appear to apply to private healthcare*. As long as your parents are approving, and as long as your parents can afford it, you can theoretically obtain HRT through an assessment by a private psychiatrist, who can then theoretically refer you to an endocrinologist in either private or public healthcare. We have no conclusive proof this is possible at this current point.
@@ -170,7 +170,7 @@ As of August 28, 2022, we have confirmation that Dr Donovan from the IMH Child G
 #### **The CGH route**
 {: #h-89e707a0-1b2b-47a0-8204-0a211323231c}
 
-<figure class="image"><a href="/assets/notion/gender-affirming-healthcare/CGH_HRT_flowcharts.png"><img src="/assets/notion/gender-affirming-healthcare/CGH_HRT_flowcharts.png" alt="" width="720" loading="lazy"></a></figure>
+<figure class="image"><a href="/assets/by-article/gender-affirming-healthcare/CGH_HRT_flowcharts.png"><img src="/assets/by-article/gender-affirming-healthcare/CGH_HRT_flowcharts.png" alt="" width="720" loading="lazy"></a></figure>
 
 The CGH route begins through a polyclinic referral.
 
@@ -185,7 +185,7 @@ If you are above 21, assessment by a psychologist may be made optional. You may 
 #### **The NUH route**
 {: #h-0d3633fb-7d1f-45ca-8400-89c2b680ac03}
 
-<figure class="image"><a href="/assets/notion/gender-affirming-healthcare/NUH_HRT_flowcharts_-new-.png"><img src="/assets/notion/gender-affirming-healthcare/NUH_HRT_flowcharts_-new-.png" alt="" width="2480" loading="lazy"></a></figure>
+<figure class="image"><a href="/assets/by-article/gender-affirming-healthcare/NUH_HRT_flowcharts_-new-.png"><img src="/assets/by-article/gender-affirming-healthcare/NUH_HRT_flowcharts_-new-.png" alt="" width="2480" loading="lazy"></a></figure>
 
 <aside class="callout callout-blue">
 <div class="callout-icon" aria-hidden="true">📒</div>

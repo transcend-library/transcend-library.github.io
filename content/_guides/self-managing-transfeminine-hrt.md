@@ -7,7 +7,7 @@ order: 10
 nav_group: 3
 date: 2022-11-17
 last_modified_at: 2026-10-05
-cover: "/assets/notion/self-managing-transfeminine-hrt/IMG_2871.jpg"
+cover: "/assets/by-article/self-managing-transfeminine-hrt/IMG_2871.jpg"
 cover_position: "13%"
 ---
 
@@ -29,7 +29,7 @@ Self-managing transfeminine HRT can be a daunting and occasionally costly manoeu
 
 This document will be focused on talking about self-management of gender-affirming HRT.
 
-This means, largely, that there will be little to no doctor supervision or approval expected. Still, doctor involvement - in blood testing - is highly recommended. If you do not have access to an endocrinologist (because of residency status or other reasons) it is recommended that you have a blood test to check your hormone and liver function levels once every four months.
+This means, largely, that there will be little to no doctor supervision or approval expected. Still, doctor involvement — in blood testing — is highly recommended. If you do not have access to an endocrinologist (because of residency status or other reasons) it is recommended that you have a blood test to check your hormone and liver function levels once every four months.
 
 <aside class="callout callout-pink">
 <div class="callout-icon" aria-hidden="true">⚠️</div>
@@ -49,17 +49,17 @@ You should understand the various risks that you will undertake with self-manage
 
 	Sources of E and T can be contaminated and suspicious, even if you get it from a trusted source, and testing can be costly and impossible.
   
-- *Safe transition* - this also means having a plan with regard to the social aspects of your transition. What happens if parents or your school finds out? What happens if you fall sick, and medical professionals discover a disparity in terms of your hormone levels in a blood test? What do you say then in circumstances like that?
+- *Safe transition* — this also means having a plan with regard to the social aspects of your transition. What happens if parents or your school finds out? What happens if you fall sick, and medical professionals discover a disparity in terms of your hormone levels in a blood test? What do you say then in circumstances like that?
 
-	You'll be putting yourself on a knife's edge without a plan in case things go horribly wrong. You'll also face potential disruptions in supply - *this will almost certainly happen for many reasons, including financial, familial and social*.
+	You'll be putting yourself on a knife's edge without a plan in case things go horribly wrong. You'll also face potential disruptions in supply — *this will almost certainly happen for many reasons, including financial, familial and social*.
   
-- *Psychological and emotional risks* - you will need people around you who can answer questions about what you're feeling.
+- *Psychological and emotional risks* — you will need people around you who can answer questions about what you're feeling.
 
 	If you're merely questioning, you need someone who can work you through the effects of HRT, because you may experience very different effects if your brain isn’t primed to work on E or T (depending on the sex hormone you’re taking for your transition. Effects of depersonalisation or derealisation may appear, and you may experience some level of dysphoria that comes with introducing another sex hormone to your system if it isn't right for you \[this also occurs if you end up on a wrong dose\]. *It is not recommended for you to take HRT if you are below 18 and are merely questioning.* 
 
 	The community can help, but a professional will be better equipped.
 
-- *Family risks* - you are probably dependent on your parents for shelter and financial support. If you live in a home that is not welcoming or approving, you may end up facing familial violence. 
+- *Family risks* — you are probably dependent on your parents for shelter and financial support. If you live in a home that is not welcoming or approving, you may end up facing familial violence. 
 
 The number of people taking HRT and regretting it is low but not zero. You may have seen people talk about detransitioners. While they're absolutely valid and it is and absolutely valid thing to decide to be or to present as your birth gender at the end of your gender journey, the notion that you may be experiencing some permanent change will be psychologically heavy, especially if you aren't prepared or are not well-informed.
 
@@ -77,66 +77,43 @@ The guidelines say that if you do inform a doctor that you're taking hormones wi
 </aside>
 
 #### Blood testing
-{: #blood-testing}
+{: #h-e394f321-f184-457d-9441-cef76ed0c39e}
 
 This is the most important portion of *safe* self-management. While it may be possible for you to safely consume estradiol and anti-androgens if you get them from a reputable source, you’ll need some knowledge of your own E and T levels before adjusting your dosage (and knowing the levels that are suitable for you).
 
 Here are several blood tests that will be essential depending on what you are using to self-manage your medical transition:
 
-<div class="db-cards" data-filter="off">
-<article class="db-card">
-<h3 class="db-card-title">Transfeminine pre-HRT baseline</h3>
-<p style="margin: 0;">You don’t need to get a baseline test, especially if you can’t afford it; hospital tests and clinic tests can always refer to a baseline rate for AMAB people.</p>
-<dl class="db-card-fields">
-<dt>Tests</dt><dd>Full blood cell count<br>Testosterone<br>Estradiol<br>Prolactin<br>Fasting glucose or haemoglobin A1C blood sugar test<br>Thyroid panel</dd>
-</dl>
-</article>
-<article class="db-card">
-<h3 class="db-card-title">Estradiol monotherapy</h3>
-<dl class="db-card-fields">
-<dt>Critical each time</dt><dd>Estradiol, testosterone</dd>
-<dt>Optional</dt><dd>Prolactin, full blood cell count, dihydrotestosterone</dd>
-</dl>
-</article>
-<article class="db-card">
-<h3 class="db-card-title">Estradiol with spironolactone</h3>
-<dl class="db-card-fields">
-<dt>Critical each time</dt><dd>Estradiol, testosterone</dd>
-<dt>Optional</dt><dd>Urea and electrolyte test, prolactin, full blood cell count, dihydrotestosterone</dd>
-</dl>
-</article>
-<article class="db-card">
-<h3 class="db-card-title">Estradiol with cyproterone acetate</h3>
-<dl class="db-card-fields">
-<dt>Critical each time</dt><dd>Estradiol, testosterone, prolactin</dd>
-<dt>Optional</dt><dd>Vitamin B12, liver function panel, full blood cell count, dihydrotestosterone</dd>
-</dl>
-</article>
-<article class="db-card">
-<h3 class="db-card-title">Estradiol with bicalutamide</h3>
-<dl class="db-card-fields">
-<dt>Critical each time</dt><dd>Estradiol, testosterone, liver function panel</dd>
-<dt>Optional</dt><dd>Prolactin, full blood cell count, dihydrotestosterone</dd>
-</dl>
-</article>
-</div>
+<div class="table-wrap"><table>
+<tr><td><u>Transfeminine pre-HRT baseline<br><br></u>You don’t need to get a baseline test, especially if you can’t afford it; hospital tests and clinic tests can always refer to a baseline rate for AMAB people. <u><br><br></u>Full blood cell count<br>Testosterone<br>Estradiol<br>Prolactin<br>Fasting glucose or haemoglobin A1C blood sugar test<br>Thyroid panel</td></tr>
+<tr><td><u>Estradiol monotherapy<br><br></u>Critical each time: <em>Estradiol, testosterone<br></em>Optional: <em>Prolactin, full blood cell count, dihydrotestosterone </em></td></tr>
+<tr><td><u>Estradiol with spironolactone</u><br><br>Critical each time: <em>Estradiol, testosterone<br></em>Optional: <em>Urea and electrolyte test, prolactin, full blood cell count, dihydrotestosterone</em></td></tr>
+<tr><td><u>Estradiol with cyproterone acetate<br><br></u>Critical each time: <em>Estradiol, testosterone, prolactin<br></em>Optional: <em>Vitamin B12, liver function panel, full blood cell count, dihydrotestosterone</em></td></tr>
+<tr><td><u>Estradiol with bicalutamide<br><br></u>Critical each time: <em>Estradiol, testosterone, liver function panel<br></em>Optional: <em>Prolactin, full blood cell count, dihydrotestosterone</em></td></tr>
+</table></div>
 
 *Getting blood tests*
 
-There are several GP clinics where you can get your blood tested. You have to be at least above 18 for these tests; this is largely because of parental consent, as well as parents having access to your blood test data if you have yet to be of age or separated your healthcare data from your parents.
+There are several GP clinics where you can get your blood tested. You have to be at least above 18 for these tests; this is largely because of parental consent, as well as parents having access to your blood test data if you have yet to be of age or separated your healthcare data from your parents. Most places no longer do tests under 21, and some places like PULSE charges higher for people 18-21 as they shoulder a risk when doing so.
+
+It is important to get your blood tests done at your trough, which means right before your next dose, for the most accurate results. For injections, it means a day before your shot/directly before your shot, and for pills, it means to take your bloods before your next pill.
 
 You can find a list of doctors in the private sector here: [🥼List of private doctors and general practitioners]({{site.baseurl}}/guide/private-doctors/)
 
 #### Acquiring safe medication
-{: #acquiring-safe-medication}
+{: #h-1b87d16e-1578-471f-9a0b-1fa4d09984eb}
 
-There are several safe medication sources, all online, but the big one that we recommend is [valerie.vg](https://valerie.vg/).
+There are several safe medication sources, all online. Since the demise of [hrt.cafe](http://hrt.cafe), several other sites have sprung up, all offering the same directories:
+
+- [https://valerie.vg/](https://valerie.vg/)
 
 *Before you make your purchase*
 
-Be sure to browse where the source of your HRT will be from, and whether they will ship to Singapore. Some suppliers - like Favskinhouse and Amazing4Health - have been a proven source of E for many transfems here. InHousePharmacy requires that you show that you have a prescription, which may be difficult.
+Be sure to browse where the source of your HRT will be from, and whether they will ship to Singapore. Some suppliers — like Favskinhouse and Amazing4Health — have been a proven source of E for many transfems here. InHousePharmacy requires that you show that you have a prescription, but for estrogen pills and some anti-androgens, you can leave that section back and they’d still ship.
 
-You’ll also need to decide at least on your own dosages. Take a look at dosage equivalence in this [Transfeminine Science article](https://transfemscience.org/articles/e2-equivalent-doses/); determining your dosages will help in determining supply. You should keep some record of your self-managed dosages that you can show to a doctor once you see one. A good starting dose will begin at the low end - 2mg sublingual estradiol hemihydrate and 12.5mg cyproterone acetate (or equivalent).
+If you are getting estrogen pills, gel, or spironolactone, consider a trip to Malaysia. For any pharmacy, notably Curing pharmacy and Watsons, they are allowed to sell you 3 months worth of medicine with no prescription. (This is stackable but at risk of customs)
+Some also sell progesterone (under the brand name Utrogestan) for about $33 a box.
+
+You’ll also need to decide at least on your own dosages. Take a look at dosage equivalence in this [Transfeminine Science article](https://transfemscience.org/articles/e2-equivalent-doses/); determining your dosages will help in determining supply. You should keep some record of your self-managed dosages that you can show to a doctor once you see one. A good starting dose will begin at the low end — 2mg sublingual estradiol hemihydrate and 12.5mg cyproterone acetate (or equivalent).
 
 Both DIY directories state that DashPCT ships from Singapore, but its website states quite clearly that international pharmacy shipments originate in India; as of this moment we do not have grey market unofficial sources that ship from our country. *DashPCT does ship to Singapore.*
 
@@ -144,10 +121,12 @@ Both DIY directories state that DashPCT ships from Singapore, but its website st
 
 Ensure that you are personally safe and able to pay and receive for the package. This means that you should not be using a payment method that is tracked by someone else, and that you should not be using a reception method that is unsafe for you.
 
+ Favskinhouse takes Prompt Pay, which can easily be done through your banking app without any additional fees. If you are sending funds from Singapore to someone in Thailand using their mobile number, which they will provide in a follow up email about 2 days after placing your order, open your Singapore banking app (e.g., DBS/POSB, OCBC, or UOB) and go to PayNow or Fund Transfers, then select Prompt Pay.
+
 Most sources will have a discreet way of packaging your delivery. Some places do opt for the flamboyant packaging route (like OTNK) but those are often niche and will have an option for discreet packaging.
 
 #### Safe transition
-{: #safe-transition}
+{: #h-be407c10-8074-4d25-9984-c6e8d7f938b5}
 
 If you’re just starting out and you have access to a polyclinic or a gender clinic, we heavily recommend that you begin on the route of getting to a gender clinic as soon as you can. This is because the most reliable way to maintain and ensure supply for HRT is to go to a hospital or GP.
 
@@ -165,7 +144,7 @@ Have a plan with regards to the social aspects of your transition, and understan
 
 If you’re choosing to purchase an injectable from the above directories, note that the injectables have not been tested largely; understand that **you are doing so at your own risk**.
 
-The Ukraine war means that Lena, who had reliably supplied injectable estradiol valerate to many around the world, is no longer doing so, causing a crop of homebrew injectable suppliers to appear around the world. This isn’t a necessarily terrible thing; other suppliers, such as Astrovials, OTNK and OE Labs, have been consistent and forward with sending their injectables with testing, but it means that the field of people who supply injectables have expanded and each of them harbour varying qualities of medication.
+The Ukraine war means that Lena, who had reliably supplied injectable estradiol valerate to many around the world, is no longer doing so, causing a crop of homebrew injectable suppliers to appear around the world. This isn’t a necessarily terrible thing; other suppliers, such as Astrovials, OTNK and Symphony labs, have been consistent and forward with sending their injectables with testing, but it means that the field of people who supply injectables have expanded and each of them harbour varying qualities of medication.
 
 Do your homework before purchase; look at what others have said in their reviews, speak to the community, and read what the supplier says with regards to the source of their raws (the powder formulation that is mixed into a solvent to form an injectable).
 
@@ -175,11 +154,13 @@ An organisation focused on harm reduction has begun testing samples for their pu
 </aside>
 
 #### Frequently asked questions about self-managed HRT
-{: #faq}
+{: #h-1dc48ba4-625c-4088-9f9b-3a1cfcd27c18}
 
 1. <u>Will self-managed HRT affect your psychiatrist evaluations?</u>
 
    There is no evidence that self-managed HRT will affect your chances in being formally diagnosed with gender dysphoria. To some extent, if you are feeling comfort in transitioning, the psychiatrist can see this as definitive proof that you do indeed have GD.
+   
+   Keep in mind that the medical professionals are mandated to attempt to talk you out of self-managed HRT, as there is no medical supervision.
 
    This isn’t to say that if you don’t take self-managed HRT you won’t be diagnosed. There are many different ways dysphoria can be evaluated.
 2. <u>Can I experiment while self-managing HRT?</u>

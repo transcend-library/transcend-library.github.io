@@ -130,7 +130,7 @@ Available options are dependent on what is physically possible for yourself, and
 You’ll be told the name of the procedure (so you can look it up). You can also ask for before and after photos to view results; all surgeons will have a portfolio so you can see if the results others have gotten under the surgeon are amenable to yourself.
 
 <aside class="callout callout-blue">
-<div class="callout-icon" aria-hidden="true"><img src="/assets/notion/non-binary-transition/New_Project.png" alt=""></div>
+<div class="callout-icon" aria-hidden="true"><img src="/assets/by-article/non-binary-transition/New_Project.png" alt=""></div>
 <div class="callout-body" markdown="1">
 
 Some surgeons do not require a gender dysphoria diagnosis in order for you to get top surgery; so it is possible entirely to get top surgery done without a psychiatrist’s memo if you’re above 21. To get there you’ll largely need a referral from a GP (claiming back pain, if you have large breasts) to a suitable surgeon (listed in the surgery guide).
@@ -173,7 +173,7 @@ As always, monitor how you feel! Operating at a low dose of T and E may mean tha
 For more on the effects of E, go to the library article on the [transfeminine guide to HRT.]({{site.baseurl}}/guide/transfeminine-hrt/#h-bd64ad1e-1700-45f0-8dce-dcca645819dc)
 
 <aside class="callout callout-pink">
-<div class="callout-icon" aria-hidden="true"><img src="/assets/notion/non-binary-transition/ralseicook.png" alt=""></div>
+<div class="callout-icon" aria-hidden="true"><img src="/assets/by-article/non-binary-transition/ralseicook.png" alt=""></div>
 <div class="callout-body" markdown="1">
 
 Top surgery after a certain time on estrogen might also be a possible option if you are seeking to feminise yourself but still want an androgynous look. While this may seem like a counter-intuitive measure with the endocrinologist or psychiatrist, it will help if you are certain of what you want for your own body.
@@ -185,7 +185,7 @@ Top surgery after a certain time on estrogen might also be a possible option if 
 {: #h-7187f2bf-13be-42a2-b24c-8799347f1b51}
 
 <aside class="callout callout-purple">
-<div class="callout-icon" aria-hidden="true"><img src="/assets/notion/non-binary-transition/ralpoint.png" alt=""></div>
+<div class="callout-icon" aria-hidden="true"><img src="/assets/by-article/non-binary-transition/ralpoint.png" alt=""></div>
 <div class="callout-body" markdown="1">
 
 It’s important for us here at the Transcend Library to point out that many of the drugs listed here are experimental at best when used on AMABs. Their effects, while explored extensively in elderly men and cisgender women, may not be well-understood for the non-binary AMAB.
@@ -275,7 +275,7 @@ We’re listing these from how feasible it sounds in our weather - some may not 
 </table></div>
 
 <aside class="callout callout-purple">
-<div class="callout-icon" aria-hidden="true"><img src="/assets/notion/non-binary-transition/972302599820808222.gif" alt=""></div>
+<div class="callout-icon" aria-hidden="true"><img src="/assets/by-article/non-binary-transition/972302599820808222.gif" alt=""></div>
 <div class="callout-body" markdown="1">
 
 The T Project and Transbefrienders have free binders and post-op compression vests available for transmasculine and non-binary folk! Ask on #library-suggestions or #general-medical if you wish to have one.

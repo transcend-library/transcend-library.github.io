@@ -5,12 +5,14 @@
  * layout, with Transcend fonts and a heading scale (Notion guides rely on
  * H1–H3 hierarchy, which the original theme flattens to one size).
  */
-$base-font-family:     'IBM Plex Mono', ui-monospace, monospace;
-$heading-font-family:  'Inter', system-ui, sans-serif;
+$base-font-family:     'IBM Plex Serif', Georgia, serif;
+$mono-font-family:     'IBM Plex Mono', ui-monospace, monospace;  // menu, code (and .page-parent, .page-meta and .guide-pager in _notion.scss)
+$heading-font-family:  'Inter', system-ui, sans-serif;            // h2-h6
+$title-font-family:    'Apfel Grotezk', 'Inter', sans-serif;      // h1
 $logo-font-family:     'Apfel Grotezk', 'Inter', sans-serif;
 $base-font-size:       14px;
 $mobile-font-size:     13px;
-$base-line-height:     1.6;
+$base-line-height:     1.75;
 $container-width:      90%;
 $container-max-width:  720px;
 
@@ -35,8 +37,8 @@ html { -webkit-text-size-adjust: 100%; font-size: $base-font-size; }
 html[data-font-size="l"] { font-size: 16px; }
 html[data-font-size="xl"] { font-size: 18px; }
 body { background-color: var(--background-color); margin: 0 auto; padding: 0; font-family: $base-font-family; font-size: 1rem; color: var(--text-color); text-align: left; line-height: $base-line-height; }
-h1, h2, h3, h4, h5, h6 { font-family: $heading-font-family; margin: 0; margin-top: 2em; margin-bottom: 0.6em; font-weight: 700; line-height: 1.25; color: var(--text-color); letter-spacing: -0.01em; }
-h1 { font-size: 2em; margin-top: 0.5em; text-transform: lowercase; }
+h1, h2, h3, h4, h5, h6 { font-family: $heading-font-family; margin: 0; margin-top: 2em; margin-bottom: 0.6em; font-weight: 700; line-height: 1.25; color: var(--text-color); letter-spacing: -0.01em; text-transform: lowercase; }
+h1 { font-family: $title-font-family; font-weight: 400; font-size: 2em; margin-top: 0.5em; letter-spacing: 0.05rem; }
 h2 { font-size: 1.55em; }
 h3 { font-size: 1.25em; }
 h4 { font-size: 1.08em; font-weight: 600; }
@@ -62,8 +64,8 @@ hr { border: 0; border-top: var(--border); margin: 25px 0; }
  * Highlight/Markup
  */
 ::selection { background: var(--selection-background); color: var(--selection-text); }
-code { font-family: $base-font-family; font-size: 0.92em; padding: 0.1em 0.35em; background: var(--panel-background); border: var(--soft-border); border-radius: 3px; }
-pre { overflow: auto; font-family: $base-font-family; line-height: 1.7; }
+code { font-family: $mono-font-family; font-size: 0.92em; padding: 0.1em 0.35em; background: var(--panel-background); border: var(--soft-border); border-radius: 3px; }
+pre { overflow: auto; font-family: $mono-font-family; line-height: 1.7; }
 
 /**
  * Lists — console-style "-" bullets as in the original theme
@@ -79,18 +81,22 @@ main ol { padding-left: 2em; }
 /**
  * Header/Navigation
  */
-.menu { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: var(--border); border-bottom: var(--border); padding: 10px 0; margin-bottom: 25px; }
+.menu { font-family: $mono-font-family; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; border-top: var(--border); border-bottom: var(--border); padding: 10px 0; margin-bottom: 25px; }
 .logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text-color); font-family: $logo-font-family; font-weight: 700; font-size: 1.35em; letter-spacing: -0.01em; line-height: 1; }
 .logo img { width: 32px; height: 32px; }
 .logo span {
   // Gradient wordmark in dark mode only; plain text in light mode, where the
   // pale stops don't read against Milk. Values come from _colors.scss.
-  background: var(--wordmark-background);
+  // The gradient is twice as wide as the text and drifts across it in a loop.
+  background: var(--wordmark-background) 0 0 / 200% 100%;
+  animation: wordmark-flow 8s linear infinite;
   -webkit-background-clip: text; background-clip: text;
   -webkit-text-fill-color: var(--wordmark-fill); color: var(--text-color);
   padding-bottom: 0.08em;
 }
 .logo:hover { background: none; color: var(--text-color); }
+@keyframes wordmark-flow { from { background-position: 200% 0; } to { background-position: 0 0; } }
+@media (prefers-reduced-motion: reduce) { .logo span { animation: none; } }
 .menu nav > ul { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; margin: 0; padding: 0; list-style: none; }
 .menu nav > ul > li::before { content: none; }
 .menu nav li { margin: 0; }

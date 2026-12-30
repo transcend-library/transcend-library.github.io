@@ -1,6 +1,6 @@
 // The social preview image for each note (what Discord, Tumblr etc. show with a link).
-// Based on Quartz's default design, with headings styled like the main site's
-// (h1 and h2 in _sass/base.scss). Inter comes from the theme fonts in quartz.config.yaml.
+// Based on Quartz's default design, with headings close to the main site's
+// (h1 and h2 in _sass/base.scss), but all in Inter. It comes from the theme fonts in quartz.config.yaml.
 // Drawn by Satori, which supports only some CSS: https://github.com/vercel/satori#css
 
 const heading = { fontFamily: "Inter", fontWeight: 700, lineHeight: 1.25, letterSpacing: "-0.01em" }

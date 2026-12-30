@@ -6,7 +6,7 @@ order: 10
 nav_group: 3
 date: 2022-11-17
 last_modified_at: 2026-10-05
-cover: "/assets/notion/self-managing-transfeminine-hrt/IMG_2871.jpg"
+cover: "/assets/by-article/self-managing-transfeminine-hrt/IMG_2871.jpg"
 cover_position: "13%"
 ---
 

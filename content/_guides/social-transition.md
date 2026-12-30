@@ -25,7 +25,7 @@ Suggest edits in #library-suggestions and reach out to a librarian for changes i
 <div class="callout-icon" aria-hidden="true">🖊️</div>
 <div class="callout-body" markdown="1">
 
-**Table of contents**
+<u><strong>Table of contents</strong></u>
 
 <nav class="toc" aria-label="Contents" markdown="1">
 
@@ -55,41 +55,43 @@ Suggest edits in #library-suggestions and reach out to a librarian for changes i
 </div>
 </aside>
 
-Socially transitioning can be a fairly daunting task - and complicated. You might always have been known as ~~`deadname`~~ all your life, and changing it can take many, many reminders; if you choose not to change your name, it might take multiple reminders before people will begin referring to you with the pronouns you identify most strongly with.
+Socially transitioning can be a fairly daunting task — and complicated. You might always have been known as ~~`deadname`~~ all your life, and changing it can take many, many reminders; if you choose not to change your name, it might take multiple reminders before people will begin referring to you with the pronouns you identify most strongly with.
 
 These changes can also largely be legal in nature. You can change your name (and after a lengthy process that involves surgery, your gender marker) in Singapore as a Singaporean.
 
-If you hold another nationality and am a permanent resident, and if your country recognises gender self-ID, changing your gender marker might be a simpler process.
+If you hold another nationality and are a permanent resident, and if your country recognises gender self-ID, changing your gender marker might be a simpler process.
 
-Socially transitioning at work or in school however may also require dealing with administrative hassle - HR at work, for instance, or teachers in school. Some institutions may continue to insist upon honourifics and pronouns that match your legal gender, however - this may not be something you can change, and you may have to continue to live with it.
+Socially transitioning at work or in school may also require dealing with administrative hassle — HR at work, for instance, or teachers in school. 
+
+Some institutions may continue to insist upon honorifics and pronouns that match your legal gender — this may not be something you can change, and you may have to continue to live with it.
 
 ### Legally changing your name
 {: #legally-changing-your-name}
 
-<figure class="image"><a href="/assets/notion/social-transition/Kimi-no-Na-wa.jpg"><img src="/assets/notion/social-transition/Kimi-no-Na-wa.jpg" alt="" width="480" loading="lazy"></a></figure>
+<figure class="image"><a href="/assets/by-article/social-transition/Kimi-no-Na-wa.jpg"><img src="/assets/by-article/social-transition/Kimi-no-Na-wa.jpg" alt="" width="480" loading="lazy"></a></figure>
 
-A deed poll is a common way people in this country indicate a change in their name or identity. Many people - cis and trans - do this often with life events (marriage and divorce come to mind). Some even change their names in an attempt to turn their life’s fortunes around.
+A deed poll is a common way people in this country indicate a change in their name or identity. Many people — cis and trans — do this often with life events (marriage and divorce come to mind). Some even change their names in an attempt to turn their life’s fortunes around.
 
-You should pick a name that is comfortable for you, and that you should be somewhat sure that this is the name you want to go by. You’d have to go through the same process again if you change your mind in the future.
+You should pick a name that is comfortable for you, and you should be somewhat sure that this is the name you want to go by. You’d have to go through the same process again if you change your mind in the future.
 
-A deed poll should not cost more than \$60 - lawyers often charge a flat rate of \$50 with or without GST. Bring your own fancy paper, if you want to!
+A deed poll should not cost more than \$60 — lawyers often charge a flat rate of \$50 with or without GST. Bring your own fancy paper, if you want to!
 
-It goes without saying that you don’t need to be on HRT or go on surgery before changing your name with a deed poll. But you should feel safe enough to do so; physical correspondence (letters, packets) for banking services that you’ve signed up after your name change will come with your legal name. You can still address packages (from Shopee, Lazada) under your previous name if you live with family that isn’t accepting, and name changes do not happen automatically with most services (more below).
+It goes without saying that you don’t need to be on HRT or undergo surgery before changing your name with a deed poll. But you should feel safe enough to do so; physical correspondence (letters, packets) for banking services that you’ve signed up for after your name change will come with your legal name. You can still address packages (from Shopee, Lazada) under your previous name if you live with family that isn’t accepting, and name changes do not happen automatically with most services (more below).
 
 #### If you’re above 21
 {: #if-youre-above-21}
 
-Make an appointment at the lawyer and you’ll be asked to provide information, like a scanned version of your current IC. If you have a Chinese or Tamil name and wish to include them in your IC, you’ll have to provide this to the lawyer.
+Make an appointment at the lawyer and you’ll be asked to provide information, like a scanned version of your current IC. If you have a Chinese or Tamil name and wish to include it in your IC, you’ll have to provide this to the lawyer.
 
 #### If you’re under 21
 {: #if-youre-under-21}
 
-You’ll need both parents to approve of the name change. This means that your parents will be required to bring their IC, and you’ll have to bring your original birth certificates (or certificates of citizenships) and original NRICs.
+You’ll need both parents to approve of the name change. This means that your parents will be required to bring their IC, and you’ll have to bring your original birth certificates (or certificates of citizenship) and original NRICs.
 
-Exceptions to the both parents rule would apply if:
+Exceptions to the both-parents rule would apply if:
 
-- Both of your parents are divorced and if the consenting parent has full custody of you; if so, they would need to provide the divorce certificate and a Order of Court empowering them to unilaterally change your particulars
-- If one of your parents have passed on. You’ll have to furnish a death certificate in this case.
+- Your parents are divorced and the consenting parent has full custody of you; if so, they would need to provide the divorce certificate and an Order of Court empowering them to unilaterally change your particulars
+- One of your parents has passed on. You’ll have to furnish a death certificate in this case.
 
 <details class="toggle" open>
 <summary><h4 id="deed-poll-lawyers">List of lawyers where you can do your deed poll</h4></summary>
@@ -101,7 +103,7 @@ Technically, any lawyer can do a deed poll for you; it’s just a simple documen
 <tr><td><strong>Name</strong></td><td><strong>Notes</strong></td></tr>
 <tr><td>Suang Wijaya<br>Eugene Thuraisingam LLP<br><a href="https://thuraisingam.com/our-team/suang-wijaya">Website</a></td><td>Will largely gender you properly and is trans-friendly</td></tr>
 <tr><td>L’Avocat Law<br><a href="https://www.lavocatlaw.com/services/deed-poll-change-of-name">Website</a></td><td></td></tr>
-<tr><td>IRB Law<br><a href="https://irblaw.com.sg/practice-areas/deed-poll/">Website</a></td><td>Might not have a good understanding on ICA regulations</td></tr>
+<tr><td>IRB Law<br><a href="https://irblaw.com.sg/practice-areas/deed-poll/">Website</a></td><td>Might not have a good understanding of ICA regulations</td></tr>
 <tr><td>Bonsai Law<br><a href="https://www.bonsailaw.com.sg/practice-areas/personal-legal-procedures/deed-polls">Website</a></td><td></td></tr>
 </table></div>
 
@@ -118,7 +120,7 @@ You’ll need to apply to update your particulars using the ICA [e-Service](http
 - The deed poll in question
 - A recent, passport-sized photo.
 
-  If you are transitioning towards the gender you’re more comfortable with, it’s recommended that you present a passport-sized photo presenting as that gender, so it doesn’t look like there is a mismatch. Having a recent, passport-sized photo would help in applications to update your other documents, like your driver’s license or passport. Check [the ICA photo guidelines](https://www.ica.gov.sg/photo-guidelines) for more details.
+  If you are transitioning towards the gender you’re more comfortable with, it’s recommended that you present a passport-sized photo presenting as that gender, so it doesn’t look like there is a mismatch. Having a recent, passport-sized photo would help in applications to update your other documents, like your driver’s licence or passport. Check [the ICA photo guidelines](https://www.ica.gov.sg/photo-guidelines) for more details.
 
   <aside class="callout callout-purple">
   <div class="callout-icon" aria-hidden="true">🚪</div>
@@ -135,24 +137,24 @@ You’ll need to pay an additional \$60 fee (by credit/debit or PayNow) as a pro
 
 It takes about 1-2 weeks for ICA to approve your application; officially they say 3 days. It’s advised that you check the portal to see if it’s approved, as they may not send a notification promptly.
 
-After your application is complete, it’ll take another week to collect your IC. ICA only begins to properly update your information once you have collected your IC - this process can take hours or up to a day; updates on Singpass and Singpass-dependent databases can take up to 3-5 days after.
+After your application is complete, it’ll take another week to collect your IC. ICA only begins to properly update your information once you have collected your IC — this process can take hours or up to a day; updates on Singpass and Singpass-dependent databases can take up to 3-5 days after.
 
-You can apply for a new passport and IC at the same time via the ICA portal. This will cost $70 and $60 dollars respectively.
+You can apply for a new passport and IC at the same time via the ICA portal. This will cost $70 and $60 respectively.
 
 If you want to update your driver’s licence, however, you’ll have to go direct to the Traffic Police Headquarters to replace your licence. Bring a physical copy of your passport-sized photo to do so; this will cost \$25.
 
 #### Updating other information (bank accounts, insurance, etc)
 {: #updating-other-information}
 
-As most banks use information listed with SingPass and SingPass’ MyInfo database - changing your name with your bank may be simpler procedure (with the big local banks, DBS and OCBC) through your internet banking app.
+As most banks use information listed with Singpass and Singpass’ Myinfo database, changing your name with your bank may be a simpler procedure (with the big local banks, DBS and OCBC) through your internet banking app.
 
 You’ll have to physically go to the bank in order for them to issue you new credit/debit or ATM cards under your new name, however.
 
-Do note that if you live with family (that may not be accepting) that any *update will roll over to physical correspondence* like letters. This doesn’t happen automatically until you update the bank, however.
+Do note that if you live with family (that may not be accepting), any *update will roll over to physical correspondence* like letters. This doesn’t happen automatically until you update the bank, however.
 
 Some insurers may require you to submit your deed poll; check with your insurance agent for more details.
 
-Updating information with your hospital, however, may be simpler - present your new NRIC to the nurse on the date of your next appointment.
+Updating information with your hospital, however, may be simpler — present your new NRIC to the nurse on the date of your next appointment.
 
 ### Legally changing your gender marker
 {: #legally-changing-your-gender-marker}
@@ -162,9 +164,9 @@ Changing your gender marker might be a long process depending on your nationalit
 #### Requirements as a Singaporean
 {: #requirements-as-a-singaporean}
 
-To legally change your gender marker as a Singaporean, you’ll need to first get surgery. This is a process that can take years, and includes very heavy costs - often out of pocket. Insurers will not cover transition-related surgery, as they’re often deemed as elective.
+To legally change your gender marker as a Singaporean, you’ll need to first get surgery. This is a process that can take years, and includes very heavy costs — often out of pocket. Insurers will not cover transition-related surgery, as it’s often deemed as elective.
 
-In general, the requirement to get a gender-affirming surgery is to be on HRT for at least 1 year. We’ll have a guide towards getting a referral for gender-affirming surgery soon - you can ask your questions on Transcend if you have any!
+In general, the requirement to get a gender-affirming surgery is to be on HRT for at least 1 year. We’ll have a guide towards getting a referral for gender-affirming surgery soon — you can ask your questions on Transcend if you have any!
 
 *Medical requirements*
 
@@ -181,7 +183,7 @@ This is complete bullshit and we’re hoping that ICA changes this at some point
 <tr><td><u>For people assigned female at birth<br><br></u>A complete hysterectomy<br>A metoidioplasty or phalloplasty (on top of top surgery)</td><td><u>For people assigned male at birth<br><br></u>A vaginoplasty</td></tr>
 </table></div>
 
-As Ask Jamie says - you’ll need a Singapore-registered specialist in plastic surgery, gynaecology, urology or endocrinologist who will sign the medical examination report. Some may examine you, other might just sign based off the letter that you’ve obtained from your surgeon.
+As Ask Jamie says — you’ll need a Singapore-registered specialist in plastic surgery, gynaecology, urology or endocrinology who will sign the medical examination report. Some may examine you, others might just sign based off the letter that you’ve obtained from your surgeon.
 
 It is likely that you have to specify the doctor you will want to see when you obtain a referral; doing so will mean that unlike a referral to a hospital department you may have to pay private rates. Alternatively, if you’re in the public health system for gender-affirming care, you can simply request for a referral to a specialist who will sign the ICA medical examination report.
 
@@ -193,7 +195,7 @@ ICA’s Ask Jamie had this very good guide about how you can change your marker 
 <div class="callout-icon" aria-hidden="true">📃</div>
 <div class="callout-body" markdown="1">
 
-You are required to furnish the relevant supporting documents including a medical examination report, duly completed by a Singapore-registered specialist in plastic surgery, gynaecology, urology or endocrinology, certifying that you have completed a sex reassignment surgery from male to female or vice versa. <br><br>~~Please bring along the following documents to our office and obtain a queue ticket for ‘IC – Replacement’ for the replacement:~~ [This is erroneous; you can now submit your medical examination report on the ICA [e-Service](https://www.ica.gov.sg/documents/ic/update_particulars). Just click on EDIT next to your gender, and you’ll be prompted to upload the medical examination form. Click [here for the Transcend Library guide](https://drive.google.com/file/d/1dkPkCPxNgPaaZ14Tum3V-BU-0qcRn2fC/view?usp=sharing) to the updated e-Service.\]<br><br>a) A recent, coloured, passport-size photograph (35mm x 45mm) taken against a white background with matt finish;<br>b) Current identity card;<br>c) Current passport;<br>d) IC replacement fee (\$60 for change of particulars);<br>e) Completed [medical examination report](https://drive.google.com/file/d/1tzarVzLHdr4TyJ_43_nP3o2FJFIgLjh3/view?usp=share_link)   [Transcend Library copy last obtained {% include relative-time.html date="2023-04-07" prefix="on " %}];<br>f) Deed Poll for change of name, if any;<br>g) Supporting documents for any other change in particulars or address once the sex on your NRIC has changed. If you have an existing passport, you will be required to renew your passport to reflect the change to avoid any inconvenience caused when travelling.<br><br>Upon the collection of your new IC, you can submit an application for a new passport at the prevailing fee of \$70.
+You are required to furnish the relevant supporting documents including a medical examination report, duly completed by a Singapore-registered specialist in plastic surgery, gynaecology, urology or endocrinology, certifying that you have completed a sex reassignment surgery from male to female or vice versa. <br><br>~~Please bring along the following documents to our office and obtain a queue ticket for ‘IC — Replacement’ for the replacement:~~ [This is erroneous; you can now submit your medical examination report on the ICA [e-Service](https://www.ica.gov.sg/documents/ic/update_particulars). Just click on EDIT next to your gender, and you’ll be prompted to upload the medical examination form. Click [here for the Transcend Library guide](https://drive.google.com/file/d/1dkPkCPxNgPaaZ14Tum3V-BU-0qcRn2fC/view?usp=sharing) to the updated e-Service.\]<br><br>a) A recent, coloured, passport-size photograph (35mm x 45mm) taken against a white background with matt finish;<br>b) Current identity card;<br>c) Current passport;<br>d) IC replacement fee (\$60 for change of particulars);<br>e) Completed [medical examination report](https://drive.google.com/file/d/1tzarVzLHdr4TyJ_43_nP3o2FJFIgLjh3/view?usp=share_link)   [Transcend Library copy last obtained {% include relative-time.html date="2023-04-07" prefix="on " %}];<br>f) Deed Poll for change of name, if any;<br>g) Supporting documents for any other change in particulars or address once the sex on your NRIC has changed. If you have an existing passport, you will be required to renew your passport to reflect the change to avoid any inconvenience caused when travelling.<br><br>Upon the collection of your new IC, you can submit an application for a new passport at the prevailing fee of \$70.
 
 </div>
 </aside>
@@ -217,7 +219,9 @@ You are required to furnish the relevant supporting documents including a medica
 #### As a non-Singaporean
 {: #as-a-non-singaporean}
 
-You may have to check with authorities in your country if you can change your marker there. Some countries [may require similar processes](https://apnews.com/article/transgender-sterilization-e2cd525389eb17bf5201fa0fcbabdbf3) like ours, while others may have policies that differ by state or region. Either way, as your documents (your work permit, or PR) often follow your primary document - i.e. your passport. You can then legally marry someone who is legally the other gender.
+You may have to check with authorities in your country if you can change your marker there. Some countries [may require similar processes](https://apnews.com/article/transgender-sterilization-e2cd525389eb17bf5201fa0fcbabdbf3) like ours, while others may have policies that differ by state or region. Either way, your documents (your work permit, or PR) often follow your primary document — i.e. your passport. 
+
+When you change your gender in your home country, you can legally marry someone who is legally the other gender.
 
 ### Socially transitioning at work
 {: #socially-transitioning-at-work}
@@ -228,45 +232,45 @@ If your workplace has a good queer-friendly policy, it may be possible to transi
 
 If you’re seeking to change your name and appearance and you feel that your current workplace will not allow this, it might be good for you to seek another job.
 
-Socially transitioning at your workplace might not be necessary until a year or two into your transition - that is largely when changes begin to show.
+Socially transitioning at your workplace might not be necessary until a year or two into your transition — that is largely when changes begin to show.
 
 #### Workplace safety
 {: #workplace-safety}
 
-Queer-friendly policies are largely just that - policy. Remember that you are not beholden to your employer (unless you actually are with a scholarship).
+Queer-friendly policies are largely just that — policy. Remember that you are not beholden to your employer (unless you actually are with a scholarship).
 
-It’s entirely possible that in some fields - like programming, software engineering, media and the arts, as well as academia and research - people are largely more welcoming towards us. It might be good to inform one or two people who are largely “safe” first, to see how the environment is like.
+It’s entirely possible that in some fields — like programming, software engineering, media and the arts, as well as academia and research — people are largely more welcoming towards us. It might be good to inform one or two people who are largely “safe” first, to see what the environment is like.
 
 In sectors like public education, it may however be difficult for you to transition. It might be good to consider a new job in your sector (in private education, if you were trained as a teacher, for instance).
 
 #### Transitioning at work
 {: #transitioning-at-work}
 
-Set a timeline for you to transition at work, if you can do so. Depending on your particular career path, you may have to update socials, keep LinkedIn updated, or update a portfolio page. You may also have to update systems and software, and keep from them from being broken.
+Set a timeline for you to transition at work, if you can do so. Depending on your particular career path, you may have to update socials, keep LinkedIn updated, or update a portfolio page. You may also have to update systems and software, and keep them from being broken.
 
 If you’re transfeminine, you may also have to update HR on your reservist obligations and PES status.
 
-If you need a draft template for coming out - here’s a rough sketch (that you can duplicate on Notion):
+If you need a draft template for coming out — here’s a rough sketch (that you can download as a spreadsheet):
 
-→ [Draft template for social transition in the workplace](https://app.notion.com/p/Draft-template-for-social-transition-in-the-workplace-6b48b0f3f91a49e6aa8434aaec1c0e8d)
+→ [Draft template for social transition in the workplace](/assets/social-transition-workplace-template.xlsx)
 
 #### Looking for a new job
 {: #looking-for-a-new-job}
 
-Generally - the guide here is that if you are able to - only out yourself at the end of the job search if you have to. If you present well and are comfortably seen as the gender you’re most comfortable with \[but are not legally the gender you are\], it might not be necessary to inform HR until you are at a later stage of your job interview.
+Generally — the guide here is that if you are able to — only out yourself at the end of the job search if you have to. If you present well and are comfortably seen as the gender you’re most comfortable with \[but are not legally the gender you are\], it might not be necessary to inform HR until you are at a later stage of your job interview.
 
 If you’ve just graduated and are looking for a new job, you may consider doing one of several things:
 
-- <u><em>Using your new name on your CV or resume.</em></u> Employers do not need to see your legal name on your CV or resume, and so it is not necessary for you to have your legal name on it. You can explain that you are trans and have a different legal name at the end of the process. *You do not need to have a photo of you enclosed in your CV or resume.* This applies for your portfolio (if you have one).
-- <u><em>Using your new name on your LinkedIn and other professional profiles</em></u>*.* Same as previous - you do not need your legal name until you have to present your identification.
+- <u><em>Using your new name on your CV or resume.</em></u> Employers do not need to see your legal name on your CV or resume, and so it is not necessary for you to have your legal name on it. You can explain that you are trans and have a different legal name at the end of the process. *You do not need to have a photo of you enclosed in your CV or resume.* This applies to your portfolio (if you have one).
+- <u><em>Using your new name on your LinkedIn and other professional profiles</em></u>*.* Same as previous — you do not need your legal name until you have to present your identification.
 
 Some part-time jobs in retail will accept your chosen name if it differs from your legal name! Feel free to ask (they might have no choice anyway, given the current job market).
 
 *When do you tell HR you’re trans?*
 
-Ideally, the best time to inform HR is when they are sure that they want you to be in this position. In a sense - if you’re the best candidate for the role - would it matter if you’re cis or trans? If it does matter to them - it would probably be unsafe for you to take on this role.
+Ideally, the best time to inform HR is when they are sure that they want you to be in this position. In a sense — if you’re the best candidate for the role — would it matter if you’re cis or trans? If it does matter to them — it would probably be unsafe for you to take on this role.
 
-You could also opt to inform a recruiter at the start of the job interview process - largely because it might be a good way to gauge if the company is trans-friendly. Some do tell recruiters at the start of the process because they’re in the middle of transitioning, and may lean towards a presentation that is of their birth gender. Ultimately, it’s a sense of safety; your time is also precious, too, and transphobic employers are ultimately not worth your time. *You hold a lot of power as a worker; don’t forget that!*
+You could also opt to inform a recruiter at the start of the job interview process — largely because it might be a good way to gauge if the company is trans-friendly. Some do tell recruiters at the start of the process because they’re in the middle of transitioning, and may lean towards a presentation that is of their birth gender. Ultimately, it’s a sense of safety; your time is also precious, and transphobic employers are ultimately not worth your time. *You hold a lot of power as a worker; don’t forget that!*
 
 If your university degree (or latest qualification) is in your previous name or birth name, you may have to include your deed poll when you send HR your degree or degree transcript.
 
@@ -285,7 +289,7 @@ At ITE colleges, in order to sport long hair (or deviate from the official schoo
 {: #changing-your-name-at-poly-or-university}
 
 <aside class="callout callout-purple">
-<div class="callout-icon" aria-hidden="true"><img src="/assets/notion/social-transition/847531501603258471.png" alt=""></div>
+<div class="callout-icon" aria-hidden="true"><img src="/assets/by-article/social-transition/847531501603258471.png" alt=""></div>
 <div class="callout-body" markdown="1">
 
 It is largely advised for you to complete your legal name change *before* you graduate, as <u>name changes are not allowed after you graduate</u>, even with a deed poll.
@@ -293,48 +297,48 @@ It is largely advised for you to complete your legal name change *before* you gr
 </div>
 </aside>
 
-Some polytechnics (like SP, NP or RP) may allow you to change your name on your polytechnic diploma - even after graduation, if you have had a legal name change. Be sure to ask or email your school administration to ask what the procedure for a reprint of your diploma or academic transcript is.
+Some polytechnics (like SP, NP or RP) may allow you to change your name on your polytechnic diploma — even after graduation, if you have had a legal name change. Be sure to email your school administration to ask what the procedure for a reprint of your diploma or academic transcript is.
 
 *For universities*
 
 <div class="table-wrap"><table>
-<tr><td>Nanyang Technological University</td><td>To change your name before you graduate, you’ll need to submit your deed poll and new IC to OneStop. Wait for the system (NTULearn and Outlook) to update to your new name, and apply for a new matriculation card. Collect your new matric card at OneStop. <br><br>We do not have relevant information of whether you could change your legal gender (they should be able to reflect the update, and your legal gender isn’t reflected on your transcript anyway)<br><br>You are not allowed to change your name in your academic transcript or university degree after graduation.<br><br>You will be able to change your name in correspondence if you email the officer in charge of alumni in your school, but until your legal gender is updated you cannot update your honorific in physical correspondence (even if you’re employed with them). To unsubscribe from the HEY! alumni magazine, send your previous name and address to hey@ntu.edu.sg.</td></tr>
-<tr><td>National University of Singapore</td><td>NUS has a new option for <em>preferred name, </em>which you can simply just change from myEdurec. The preferred name will update automatically in most major systems, like your Outlook or Canvas account. <br><br>This however doesn’t update your legal name - and hence, the name that will be displayed on your academic transcript, official correspondence or degree. To do so, you’ll have to go to <a href="https://myportal.nus.edu.sg/studentportal/eservices/all/myedurec.html">myEduRec</a>, where there is a user guide. NUS requires that your name should be the same as your NRIC or passport. <br><br>You are not allowed to change your name in your academic transcript or university degree after graduation.</td></tr>
-<tr><td>Singapore Management University</td><td>After you have your deed poll and new IC, contact the Office of Registrar at registrar@smu.edu.sg for updates to your name. <br><br>If you have done your deed poll before matriculation, update your new name via the <a href="https://eservices.smu.edu.sg/psp/ps/?cmd=login">Applicant’s Self Service</a> portal. <br><br>Email your new official documents - like new NRIC/Passport and deed poll to the registrar together with a selfie of you holding your new official documents. <br><br>Apply for a new student card via <a href="https://app.notion.com/p/Changing-company-credit-cards-8e10e7ae982948e982aeb0b5fd98b374">this link</a> (to the SMU Oasis portal), collect your card and have the card encoded at the Security Command Center. <br><br>You are not allowed to change your name in your academic transcript or university degree after graduation.</td></tr>
-<tr><td>Singapore University of Social Sciences / SIMGlobal</td><td><em>This portion is incomplete - please let a librarian know if you have relevant information!</em></td></tr>
+<tr><td>Nanyang Technological University</td><td>To change your name before you graduate, you’ll need to submit your deed poll and new IC to OneStop. Wait for the system (NTULearn and Outlook) to update to your new name, and apply for a new matriculation card. Collect your new matric card at OneStop. <br><br>We do not have relevant information on whether you could change your legal gender (they should be able to reflect the update, and your legal gender isn’t reflected on your transcript anyway).<br><br>You are not allowed to change your name in your academic transcript or university degree after graduation.<br><br>You will be able to change your name in correspondence if you email the officer in charge of alumni in your school, but until your legal gender is updated you cannot update your honorific in physical correspondence (even if you’re employed with them). To unsubscribe from the HEY! alumni magazine, send your previous name and address to hey@ntu.edu.sg.</td></tr>
+<tr><td>National University of Singapore</td><td>NUS has a new option for <em>preferred name, </em>which you can simply just change from myEduRec. The preferred name will update automatically in most major systems, like your Outlook or Canvas account. <br><br>This however doesn’t update your legal name — and hence, the name that will be displayed on your academic transcript, official correspondence or degree. To do so, you’ll have to go to <a href="https://myportal.nus.edu.sg/studentportal/eservices/all/myedurec.html">myEduRec</a>, where there is a user guide. NUS requires that your name should be the same as your NRIC or passport. <br><br>You are not allowed to change your name in your academic transcript or university degree after graduation.</td></tr>
+<tr><td>Singapore Management University</td><td>After you have your deed poll and new IC, contact the Office of Registrar at registrar@smu.edu.sg for updates to your name. <br><br>If you have done your deed poll before matriculation, update your new name via the <a href="https://eservices.smu.edu.sg/psp/ps/?cmd=login">Applicant’s Self Service</a> portal. <br><br>Email your new official documents — like new NRIC/passport and deed poll — to the registrar together with a selfie of you holding your new official documents. <br><br>Apply for a new student card via <a href="https://app.notion.com/p/Changing-company-credit-cards-8e10e7ae982948e982aeb0b5fd98b374">this link</a> (to the SMU Oasis portal), collect your card and have the card encoded at the Security Command Center. <br><br>You are not allowed to change your name in your academic transcript or university degree after graduation.</td></tr>
+<tr><td>Singapore University of Social Sciences / SIMGlobal</td><td><em>This portion is incomplete — please let a librarian know if you have relevant information!</em></td></tr>
 </table></div>
 
 #### Changing your name with a pre-university or junior college
 {: #changing-your-name-at-pre-university-or-jc}
 
-Your name will be updated automatically after you collect your IC (when your Singpass updates) in the MOE system, but you’ll have to send your deed poll and NRIC to your teacher-in-charge as there will be other admin work to be done - you’ll have to have your name changed in the Cockpit system if you have exams that you need to register for.
+Your name will be updated automatically after you collect your IC (when your Singpass updates) in the MOE system, but you’ll have to send your deed poll and NRIC to your teacher-in-charge as there will be other admin work to be done — you’ll have to have your name changed in the Cockpit system if you have exams that you need to register for.
 
-Retroactive name changes - if you’ve already sat for an exam, for example, or if you’ve already had a certificate for your PSLE, N or O-Levels - will not be granted.
+Retroactive name changes — if you’ve already sat for an exam, for example, or if you’ve already had a certificate for your PSLE, N or O-Levels — will not be granted.
 
 ### Socially transitioning in life
 {: #socially-transitioning-in-life}
 
 The hard part about changing your name is telling everyone about it. Depending on how you feel about being known as your previous name, how many friends you’d like to tell, or how you want people to know, you may choose to deal with this in different ways.
 
-You can opt to compartmentalise information - if your current name is something that doesn’t resemble your current deadname at all, it might be good to build new social media accounts and networks. \[This might not work, if, say, you depend on them for work.\]
+You can opt to compartmentalise information — if your current name is something that doesn’t resemble your current deadname at all, it might be good to build new social media accounts and networks. \[This might not work, if, say, you depend on them for work.\]
 
 It goes without saying that you don’t need to be on HRT or even legally change your name before socially transitioning; a change of name is just that, a change! Transcend is usually a good space for you to try out new identities and new names.
 
 #### Dealing with pre-transition photos on social media networks
 {: #pre-transition-photos}
 
-It might be helpful for you to delete all instances of pre-transition photos on social media networks. If you would like to store them, a good place would be on a hard disk or thumb drive, or your phone (as long as you have appropriate privacy instances).
+It might be helpful for you to delete all instances of pre-transition photos on social media networks. If you would like to store them, a good place would be on a hard disk or thumb drive, or your phone (as long as you have appropriate privacy settings).
 
 This is to largely prevent people from immediately outing you or knowing outside of your control. (It gets scarily easy to find previous photos of yourself, especially if your younger self was more loose with social media privacy.)
 
 Most social media instances will have a function to download the information you have put up and to delete them from servers in total.
 
-Note that you *must* do the above - if you wish to - before you formally announce your transition and come out in public.
+Note that you *must* do the above — if you wish to — before you formally announce your transition and come out in public.
 
 #### Social media hygiene
 {: #social-media-hygiene}
 
-This is the second most tedious thing here - trying to figure out who you’re comfortable with coming out to.
+This is the second most tedious thing here — trying to figure out who you’re comfortable with coming out to.
 
 A basic rule of thumb is to <u>block anyone you do not want to come out to</u>. Optionally, you can disconnect (softblock or unfriend) <u>people who don’t need to know</u>. Most times, however, people won’t actually notice the change, and will generally keep to themselves if they do see it.
 
@@ -342,12 +346,12 @@ On Facebook, [blocking someone](https://www.facebook.com/help/1000976436606344) 
 
 On Instagram, [blocking someone](https://help.instagram.com/426700567389543) (and the profiles they create) means that they will not be able to see your profile, bio, posts, and stories while they are logged into their account. 
 
-On Twitter, [blocking someone](https://help.twitter.com/en/using-twitter/blocking-and-unblocking-accounts) means they will still be able to see your posts, but will not be able to interact. Although blocking someone will stop you from being recommended to them, if a third party whom they do follow replies, retweets or quotes you, they might chance into seeing your profile.
+On Twitter, [blocking someone](https://help.twitter.com/en/using-twitter/blocking-and-unblocking-accounts) means they will still be able to see your posts, but will not be able to interact. Although blocking someone will stop you from being recommended to them, if a third party whom they do follow replies, retweets or quotes you, they might chance upon your profile.
 
 On TikTok, [blocking someone](https://support.tiktok.com/en/using-tiktok/followers-and-following/blocking-the-users) will mean that you are no longer visible to that person and that they will not be able to message you.
 
 On LinkedIn, [blocking someone](https://www.linkedin.com/help/linkedin/answer/a1380117/block-a-member-overview?lang=en) will mean that you won’t be able to access their profile and they will not be able to message you.
 
-On Telegram - blocking someone will mean that they will still be able to access your contact, but not your profile photo. They can no longer message you. They can still access your profile if they have your Telegram user handle.
+On Telegram — blocking someone will mean that they will still be able to access your contact, but not your profile photo. They can no longer message you. They can still access your profile if they have your Telegram user handle.
 
-On Whatsapp, [blocking someone](https://www.businessinsider.com/guides/tech/what-happens-when-you-block-someone-on-whatsapp) means that you can no longer receive messages or calls from them, and they cannot see your profile picture updates.
+On WhatsApp, [blocking someone](https://www.businessinsider.com/guides/tech/what-happens-when-you-block-someone-on-whatsapp) means that you can no longer receive messages or calls from them, and they cannot see your profile picture updates.

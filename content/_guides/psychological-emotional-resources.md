@@ -22,10 +22,10 @@ Suggest edits in #library-suggestions and reach out to a librarian for changes i
 </aside>
 
 <aside class="callout callout-pink">
-<div class="callout-icon" aria-hidden="true"><img src="/assets/notion/psychological-emotional-resources/756559688098906190.gif" alt=""></div>
+<div class="callout-icon" aria-hidden="true"><img src="/assets/by-article/psychological-emotional-resources/756559688098906190.gif" alt=""></div>
 <div class="callout-body" markdown="1">
 
-<u>Table of contents</u>
+<u><strong>Table of contents</strong></u>
 
 <nav class="toc" aria-label="Contents" markdown="1">
 
@@ -47,29 +47,33 @@ Suggest edits in #library-suggestions and reach out to a librarian for changes i
 ### Introduction
 {: #introduction}
 
-The nature of our identities and the way systems are structured, as well as the interpersonal nature surrounding our identities and the metaphysical nature of our selves means that psychological and emotional support is important and something we will interact with - if not briefly, then for a sustained manner.
+Our identities and how they interact with the systems around us — and the metaphysical nature of our selves — mean that often, psychological and emotional support is important.
 
-Trans people get psychological care for various reasons: to figure themselves out; to gain support for their transition; to access medical transition itself. Still, knowing where to go is so difficult; most doctors don’t really know what to do; specialty doctors are few and far between and may be prohibitively costly if you are only seeking clarity for aspects of your identity or need long-term therapy with regards to aspects of your life, like trauma.
+You might find yourself adrift after discovering yourself, on a long and winding path. You will need support along that long and winding path. You may find yourself in need of professional help, and you might wonder how that affects the way medical professionals evaluate you for access to gender-affirming care. 
 
-The document here assumes that you’re seeking assistance largely for gender-related issues, though related conditions and issues tied to our gender mean that we end up seeking psychological assistance for other diagnoses, like ADHD, OCD, autism and others.
+Trans people get psychological care for various reasons: to figure themselves out; to gain support for their transition; to access medical transition itself. 
 
-Seeking help for your gender dysphoria might be the first step in investigating and understanding more of other conditions that may be present in you; most hospital systems will allow you to seek psychological help and will not withhold gender-affirming HRT when you do so. (Exceptions apply, like when the use of testosterone may interfere with antidepressants like selective serotonin reuptake inhibitors - SSRIs.)
+Still, knowing where to go is so difficult; most doctors don’t really know what to do; specialty doctors are few and far between and may be prohibitively costly if you are only seeking clarity for aspects of your identity or need long-term therapy with regards to aspects of your life, like trauma.
+
+The document here assumes that you’re seeking assistance largely for gender-related issues, though related conditions and issues tied to our gender mean that we end up seeking psychological assistance for other diagnoses, like ADHD, OCD, OSDD, autism and others.
+
+Seeking help for your gender dysphoria might be the first step in investigating and understanding more of other conditions that may be present in you; most hospital systems will allow you to seek psychological help and will not withhold gender-affirming HRT when you do so. (Exceptions apply, like when the use of testosterone may interfere with antidepressants like selective serotonin reuptake inhibitors — SSRIs.)
 
 #### Psychiatry, psychology, counselling and psychotherapy
 {: #types-of-care}
 
-The casual person often refers to psychological medicine as a monolith, when there are fairly strict boundaries between psychiatrists, psychologists, counsellors and psychotherapists, and each have a different role in psychological medicine and psychological care. To recap, from [the guide to gender-affirming healthcare]({{site.baseurl}}/guide/gender-affirming-healthcare/#psychological-medicine):
+The casual person often refers to psychological medicine as a monolith, when there are fairly strict boundaries between psychiatrists, psychologists, counsellors and psychotherapists, and each has a different role in psychological medicine and psychological care. To recap, from [the guide to gender-affirming healthcare]({{site.baseurl}}/guide/gender-affirming-healthcare/#psychological-medicine):
 
 <aside class="callout callout-purple">
 <div class="callout-icon" aria-hidden="true">🗒️</div>
 <div class="callout-body" markdown="1">
 
-*What’s the difference between a psychiatrist, a psychologist and a counsellor or psychotherapist?*<br><br>**A psychiatrist:** <br>- helps with diagnosing conditions like gender dysphoria, ADHD and depression<br>- prescribes treatment like medication and therapy<br>- does not provide therapy or counselling but refers you to the rest - psychologists, psychotherapists and counsellors<br><br>**A psychologist**<br>- helps with psychotherapy, like cognitive behavioural therapy and talking therapy<br>- some psychologists - like clinical psychologists - can conduct assessments and diagnose. A psychologist’s diagnosis for gender dysphoria may not be accepted, however.<br>- uses a medical framework to assess you (as opposed to a person-centric approach in counselling)<br>- psychologists cannot provide medications<br><br>**A counsellor**<br>- helps with your personal goals and takes a more person-centered approach (as opposed to a more medical framework in psychology)<br>- clarifies issues, explores options and helps you tackle problems and develop strategies<br>- cannot prescribe medication or assess you for mental health conditions <br><br>**A psychotherapist**<br>- can be an umbrella term for a psychologist or counsellor; some psychotherapists are certified psychologists and counsellors<br>- helps with a mastery of self (self-awareness) and leads you to self-improvement
+*What’s the difference between a psychiatrist, a psychologist and a counsellor or psychotherapist?*<br><br>**A psychiatrist:** <br>- helps with diagnosing conditions like gender dysphoria, ADHD and depression<br>- prescribes treatment like medication and therapy<br>- does not provide therapy or counselling but refers you to the rest — psychologists, psychotherapists and counsellors<br><br>**A psychologist**<br>- helps with psychotherapy, like cognitive behavioural therapy and talking therapy<br>- some psychologists — like clinical psychologists — can conduct assessments and diagnose. A psychologist’s diagnosis for gender dysphoria may not be accepted, however.<br>- uses a medical framework to assess you (as opposed to a person-centric approach in counselling)<br>- psychologists cannot provide medications<br><br>**A counsellor**<br>- helps with your personal goals and takes a more person-centered approach (as opposed to a more medical framework in psychology)<br>- clarifies issues, explores options and helps you tackle problems and develop strategies<br>- cannot prescribe medication or assess you for mental health conditions <br><br>**A psychotherapist**<br>- can be an umbrella term for a psychologist or counsellor; some psychotherapists are certified psychologists and counsellors<br>- helps with a mastery of self (self-awareness) and leads you to self-improvement
 
 </div>
 </aside>
 
-It’s likely that you’ll encounter all four of these at some point of your transition and your life path if you have some access to them. Most trans people will certainly have to access psychiatric care at some point, given how the pathway to gender-affirming care is structured.
+It’s likely that you’ll encounter all four of these at some point in your transition and your life path if you have some access to them. Most trans people will certainly have to access psychiatric care at some point, given how the pathway to gender-affirming care is structured.
 
 #### The type of support you need
 {: #the-type-of-support-you-need}
@@ -79,7 +83,7 @@ In general, when determining the type of professional support, consider what you
 - Is there a particular end goal I have in mind when I seek psychological support? (A diagnosis of the problems I am experiencing, an understanding of my gender and who I am, or emotional support? Help in explaining what I am experiencing with someone I love?)
 - Am I able to access this support on a regular basis? (This could be an issue of time, money as well as other issues)
 
-Not everything that is available will be a magical solution for yourself; many times you will still have to put in work towards healing and working towards a better version of you. In short - psychological medicine isn’t a one-stop solution for all your problems.
+Not everything that is available will be a magical solution for yourself; many times you will still have to put in work towards healing and working towards a better version of you. In short — psychological medicine isn’t a one-stop solution for all your problems.
 
 Having a partner or loved one meet with a psychiatrist or therapist might help in allowing them to understand what you have been going through as well, especially if you are younger and need financial support over HRT and other related treatments. This, however, might not be something that will help entirely; there is a chance that they might still be unable to accept, or that acceptance will take a longer time to happen.
 
@@ -111,7 +115,7 @@ It is possible to get psychological care from other hospitals and to be assessed
 
 It is also generally possible for you to see a psychologist at some polyclinics, or be referred to an IMH psychologist or psychiatrist.
 
-If you want to be assessed for certain mental health conditions in public healthcare - do note that these will inadvertently show up on records. Having depression on your medical records can significantly affect private insurance applications in Singapore, resulting in coverage exclusions, premium loadings (higher costs), or outright application rejections.
+If you want to be assessed for certain mental health conditions in public healthcare — do note that these will inadvertently show up on records. Having depression on your medical records can significantly affect private insurance applications in Singapore, resulting in coverage exclusions, premium loadings (higher costs), or outright application rejections.
 
 Your employer should not have access to any of them. If you can afford it and want to be assessed for a certain condition (like autism or ADHD) and do not want it to be formally placed on the record, then it may be better to seek out private practice.
 
@@ -127,7 +131,7 @@ There are also other benefits to private healthcare, especially in urgent situat
 #### List of private psychiatrists that you can seek
 {: #private-psychiatrists}
 
-A list of private psychiatrists (from the version 1 guide) can be found below. This list is incomplete - if you have contacts for private psychiatrists who are gender-affirming, please reach out to us on #library-suggestions!
+A list of private psychiatrists (from the version 1 guide) can be found below. This list is incomplete — if you have contacts for private psychiatrists who are gender-affirming, please reach out to us on #library-suggestions!
 
 Note that some of these private psychiatrists may be able to help you get through requirements for assessment with regards to gender dysphoria in the public healthcare system. For more, go to the [gender-affirming healthcare guide]({{site.baseurl}}/guide/gender-affirming-healthcare/#private-psychological-assessments).
 
@@ -137,7 +141,7 @@ Note that some of these private psychiatrists may be able to help you get throug
 ### Counselling and psychotherapy
 {: #counselling-and-psychotherapy}
 
-In seeking assistance for wider issues related to gender, a counsellor or psychotherapist would be highly recommended; while we largely interact with psychiatrists for assistance with regards to our medical transition, the day-to-day nature of social transition and how we can deal with others’ perceptions means that it may be costly to repeatedly see a psychiatrist to seek support with regards to gender.
+In seeking assistance for wider issues related to gender, a counsellor or psychotherapist would be highly recommended; while we largely interact with psychiatrists for assistance with regards to our medical transition, the day-to-day nature of social transition and how we can deal with others’ perceptions mean that counsellors are more suited for day-to-day support.
 
 The inherent nature of gender also means that it will take time, rather than expert help, to determine and decide for yourself who you would want to be. A doctor can tell you that you have gender dysphoria, but it may be difficult for you to determine how you want to present, whether it is safe for you to present in a certain way, and what you want to be referred to without some degree of self-exploration and understanding of self.
 
@@ -147,7 +151,7 @@ Seeking counselling and psychotherapy will also help with dealing with some aspe
 {: #best-practices-for-counselling}
 
 <aside class="callout callout-blue">
-<div class="callout-icon" aria-hidden="true"><img src="/assets/notion/psychological-emotional-resources/ralpoint.png" alt=""></div>
+<div class="callout-icon" aria-hidden="true"><img src="/assets/by-article/psychological-emotional-resources/ralpoint.png" alt=""></div>
 <div class="callout-body" markdown="1">
 
 The following section is written from the Pleiadesfolk’s (Ralsei's) perspective.
@@ -157,16 +161,16 @@ The following section is written from the Pleiadesfolk’s (Ralsei's) perspectiv
 
 Seeking a counsellor or psychotherapist may be difficult, and you may find yourself in a bind, at times. Each therapist will have a different approach to therapy, and some approaches may not be as useful to yourself as others. Some strategies I have felt worked for counselling and psychotherapy sessions include:
 
-- *Being honest*. This means you should be open; therapists are trained not to judge you for your actions, and if you feel that there are some emotions - like shame - tied towards how you feel about a certain want or desire - being honest will allow a therapist to help you unravel and separate that desire from your own shame, or control that desire itself. Most of the therapists listed here can be trusted especially on gender issues.
-- *Journal* - You don’t have to keep a diary around, but keep notes of what was discussed and what you have concluded at the end of each session. This helps - it makes what was talked about or discussed concrete, and you can refer back to it at every session.
-- *Understand that no matter is too small* - if it affects you, it affects you. No matter is too small; you may be witnessing the start of a war (like me) and still be affected by someone misgendering you or the stress of people asking you about your name.
-- *Understand that your therapist needs boundaries* - maintain a professional counsellor-patient relationship. Most therapists will have an agreement that you will sign before embarking on sessions. Take note of the boundaries listed down there, as well as the policies on patient confidentiality they will have; you may be allowed to email them in between sessions to seek guidance or just assistance.
-- *Know when your therapist is not right for you* - sometimes you just don’t vibe well. My previous psychotherapist did not have a good understanding of gender, and thus I had to decide to change my therapist, because he was not helpful at that moment. Cost may be an issue - if you work well with your current therapist and still want to continue, you could opt to see the therapist less.
+- *Being honest*. This means you should be open; therapists are trained not to judge you for your actions, and if you feel that there are some emotions — like shame — tied to how you feel about a certain want or desire, being honest will allow a therapist to help you unravel and separate that desire from your own shame, or control that desire itself. Most of the therapists listed here can be trusted especially on gender issues.
+- *Journal* — You don’t have to keep a diary around, but keep notes of what was discussed and what you have concluded at the end of each session. This helps — it makes what was talked about or discussed concrete, and you can refer back to it at every session.
+- *Understand that no matter is too small* — if it affects you, it affects you. No matter is too small; you may be witnessing the start of a war (like me) and still be affected by someone misgendering you or the stress of people asking you about your name.
+- *Understand that your therapist needs boundaries* — maintain a professional counsellor-patient relationship. Most therapists will have an agreement that you will sign before embarking on sessions. Take note of the boundaries listed down there, as well as the policies on patient confidentiality they will have; you may be allowed to email them in between sessions to seek guidance or just assistance.
+- *Know when your therapist is not right for you* — sometimes you just don’t vibe well. My previous psychotherapist did not have a good understanding of gender, and thus I had to decide to change my therapist, because he was not helpful at that moment. Cost may be an issue — if you work well with your current therapist and still want to continue, you could opt to see the therapist less.
 
 #### List of providers for counselling and psychotherapy
 {: #counselling-providers}
 
-A list of providers for counselling and psychotherapy (from the version 1 guide) can be found below. This list is incomplete - if you have contacts for counsellors or psychotherapists who are gender-affirming, please reach out to us on #library-suggestions!
+A list of providers for counselling and psychotherapy (from the version 1 guide) can be found below. This list is incomplete — if you have contacts for counsellors or psychotherapists who are gender-affirming, please reach out to us on #library-suggestions!
 
 <p class="db-title"><strong>List of providers for psychological support</strong></p>
 {% include mental-health.html list="providers" %}

@@ -6,7 +6,7 @@ order: 2
 nav_group: 1
 date: 2022-11-17
 last_modified_at: 2026-10-05
-cover: "/assets/notion/transfeminine-hrt/IMG_4171.jpg"
+cover: "/assets/by-article/transfeminine-hrt/IMG_4171.jpg"
 cover_position: "50%"
 ---
 
@@ -21,7 +21,7 @@ Suggest edits in #library-suggestions and reach out to a librarian for changes i
 </aside>
 
 <aside class="callout callout-pink">
-<div class="callout-icon" aria-hidden="true"><img src="/assets/notion/transfeminine-hrt/ralseicook.png" alt=""></div>
+<div class="callout-icon" aria-hidden="true"><img src="/assets/by-article/transfeminine-hrt/ralseicook.png" alt=""></div>
 <div class="callout-body" markdown="1">
 
 Most of this article is adapted from the /HRTGen/ image (stored on Google Drive [here](https://drive.google.com/file/d/1EOm8sl17EuBqu5MzE03TE4YCrYGQmw0f/view?usp=sharing)) and [Transfeminine Science](http://transfemscience.org). They have a much more detailed version of things - this is just a localised version. We’ll link to the relevant sites at the end if you’d like a more in-depth view.

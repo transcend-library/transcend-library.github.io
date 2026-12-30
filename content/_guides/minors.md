@@ -9,7 +9,7 @@ order: 1.5
 nav_group: 1
 date: 2022-11-17
 last_modified_at: 2026-10-05
-cover: "/assets/img/below-21-cover.png"
+cover: "/assets/by-article/minors/below-21-cover.png"
 cover_position: "70%"
 ---
 
@@ -23,20 +23,27 @@ Suggest edits in #library-suggestions and reach out to a librarian for changes i
 </div>
 </aside>
 
-Gender affirming care for minors has been incredibly difficult in this country — and will continue to be, with Circular 44/2026 banning HRT for those under 18 and significantly narrowing the route to get HRT for those between 18 and 21.
+Gender-affirming care for minors has been incredibly difficult in this country — and will continue to be, with Circular 44/2026 banning HRT for those under 18 and significantly narrowing the route to get HRT for those between 18 and 21.
 
 A young trans person aged between 18 and 20 will now have to go through a new Treatment Review Panel, which will consist of at least four professionals — a psychiatrist, an endocrinologist, a counsellor (or social worker), and an additional non-treating medical specialist — after getting consent from both their parents and guardians. 
 
 Trans youth below 18 are effectively banned from puberty blockers, hormone replacement therapy or surgical intervention. There is no workaround in the private sector, as the Circular applies to everyone in the medical sector. 
 
-<nav class="toc" aria-label="Contents" markdown="1">
+<aside class="callout callout-pink">
+<div class="callout-icon" aria-hidden="true">🏳️‍⚧️</div>
+<div class="callout-body" markdown="1">
 
-**Table of contents**
+<u><strong>Table of contents</strong></u>
+
+<nav class="toc" aria-label="Contents" markdown="1">
 
 * Contents
 {:toc}
 
 </nav>
+
+</div>
+</aside>
 
 ## At a glance
 {: #h-minors-at-a-glance}
@@ -45,11 +52,13 @@ Trans youth below 18 are effectively banned from puberty blockers, hormone repla
 |---|---|---|---|---|
 | **Before puberty** | Yes | No | No | No |
 | **Puberty to 17** | Yes | No | No | No |
-| **18 to 20** | Yes | No | After TRP approval with parents' consent | After TRP approval with parents consent |
+| **18 to 20** | Yes | No | After TRP approval with parents' consent | After TRP approval with parents' consent |
 
-<br>**Puberty blockers are not recommended at any age.** The Ministry of Health have cited studies claiming that there are not enough high-quality evidence on their safety or effectiveness, and puberty blockers are mostly useless when you're 18.  
+<br>**Puberty blockers have been [effectively banned](https://www.moh.gov.sg/newsroom/prescription-of-puberty-blockers-to-individuals-experiencing-gender-dysphoria/) by the Ministry of Health.** The Ministry of Health has cited studies claiming that there is not enough high-quality evidence on their safety or effectiveness, and puberty blockers are mostly useless when you're 18. 
 
-For most, the guidelines expect you to only be able to make decisions or consent only after you're 21 — as that's the legal age of majority in Singapore. 
+(This [contravenes](https://www.jom.media/uncertainty-trans-youth-parents-clinicians-report-anxiety-amidst-new-moh-guidelines/) Endocrine Society and WPATH Standards of Care 8's guidelines on puberty blockers, and is largely aligned with NHS England's position on the drug. And honestly, it's a little ridiculous. [Puberty](https://jamanetwork.com/journals/jamapediatrics/fullarticle/2825195) [suppression](https://www.nejm.org/doi/10.1056/NEJMoa2206297) [has had mostly](https://jahonline.org/retrieve/pii/S1054139X20304535?__cf_chl_tk=Cgc-KNBTu98YSYinqdRUghN-KTnnCpUVaYaf-jTuOhKBnuYANZxOuejmOj24hTwgA1kOQFICR4RuYPrBLViNZPMiaBrvt3Zed29Jrwvsq1nRvpSwIIEJKHzY9ZAKVoW_iBMLzEjXSjz2PBqhGMaoH5l4kUIqcT4BWg) [positive effects](https://academic.oup.com/jsm/article-abstract/12/11/2206/6980064?redirectedFrom=fulltext&login=false).)
+
+For most, the guidelines expect you to be able to make decisions or consent only after you're 21 — as that's the legal age of majority in Singapore. 
 
 <aside class="callout callout-blue">
 <div class="callout-icon" aria-hidden="true">⚠️</div>
@@ -59,31 +68,31 @@ For most, the guidelines expect you to only be able to make decisions or consent
 
 Self-managed HRT refers to taking hormones without a prescription or doctor supervision.
 
-You should understand the various risks that you will undertake with self-managed HRT. There are several risks that you may undertake: 
+You should understand the various risks that you will undertake with self-managed HRT: 
 
 - *Legal.* The import of prescription medication without a prescription is in breach of customs law. 
 
-- *Safe medication* — this means having a reputable source, understanding dosage rates, and how much you're supposed to take. More does not always mean better; more might mean that you may gain unwanted effects to your liver, kidneys and your heart, all of which need to be monitored. This will mean costly blood tests that, if you're under 18, may be impossible to order without alerting your parents. 
+- *Safe medication* — this means having a reputable source, understanding dosage rates, and how much you're supposed to take. More does not always mean better; more might mean that you may gain unwanted effects on your liver, kidneys and your heart, all of which need to be monitored. This will mean costly blood tests that, if you're under 18, may be impossible to order without alerting your parents. 
 
 	This also means understanding how HRT affects factors like fertility, as well as decisions that you may want to make in the future. You will not be able to bank gametes at your age.
 
-	Sources of E and T can be contaminated and suspicious, even if you get it from a trusted source, and testing can be costly and impossible.
+	Sources of E and T can be contaminated and suspicious, even if you get them from a trusted source, and testing can be costly and impossible.
   
-- *Safe transition* - this also means having a plan with regard to the social aspects of your transition. What happens if parents or your school finds out? What happens if you fall sick, and medical professionals discover a disparity in terms of your hormone levels in a blood test? What do you say then in circumstances like that?
+- *Safe transition* — this also means having a plan with regard to the social aspects of your transition. What happens if your parents or school find out? What happens if you fall sick, and medical professionals discover a disparity in terms of your hormone levels in a blood test? What do you say then in circumstances like that?
 
-	You'll be putting yourself on a knife's edge without a plan in case things go horribly wrong. You'll also face potential disruptions in supply - *this will almost certainly happen for many reasons, including financial, familial and social*.
+	You'll be putting yourself on a knife's edge without a plan in case things go horribly wrong. You'll also face potential disruptions in supply — *this will almost certainly happen for many reasons, including financial, familial and social*.
   
-- *Psychological and emotional risks* - you will need people around you who can answer questions about what you're feeling.
+- *Psychological and emotional risks* — you will need people around you who can answer questions about what you're feeling.
 
-	If you're merely questioning, you need someone who can work you through the effects of HRT, because you may experience very different effects if your brain isn’t primed to work on E or T (depending on the sex hormone you’re taking for your transition. Effects of depersonalisation or derealisation may appear, and you may experience some level of dysphoria that comes with introducing another sex hormone to your system if it isn't right for you \[this also occurs if you end up on a wrong dose\]. *It is not recommended for you to take HRT if you are below 18 and are merely questioning.* 
+	If you're merely questioning, you need someone who can walk you through the effects of HRT, because you may experience very different effects if your brain isn’t primed to work on E or T (depending on the sex hormone you’re taking for your transition). Effects of depersonalisation or derealisation may appear, and you may experience some level of dysphoria that comes with introducing another sex hormone to your system if it isn't right for you \[this also occurs if you end up on a wrong dose\]. *It is not recommended for you to take HRT if you are below 18 and are merely questioning.* 
 
 	The community can help, but a professional will be better equipped.
 
-- *Family risks* - you are probably dependent on your parents for shelter and financial support. If you live in a home that is not welcoming or approving, you may end up facing familial violence. 
+- *Family risks* — you are probably dependent on your parents for shelter and financial support. If you live in a home that is not welcoming or approving, you may end up facing familial violence. 
 
-The number of people taking HRT and regretting it is low but not zero. You may have seen people talk about detransitioners. While they're absolutely valid and it is and absolutely valid thing to decide to be or to present as your birth gender at the end of your gender journey, the notion that you may be experiencing some permanent change will be psychologically heavy, especially if you aren't prepared or are not well-informed.
+The number of people taking HRT and regretting it is low but not zero. You may have seen people talk about detransitioners. While they're absolutely valid and it is an absolutely valid thing to decide to be or to present as your birth gender at the end of your gender journey, the notion that you may be experiencing some permanent change will be psychologically heavy, especially if you aren't prepared or are not well-informed.
 
-You'll also need that same support when for some reason you run out of supply, or worse, if your supply is discovered and your family decides to grill you upon their source. What will you say? It’s likely they will not allow you to take it if they are not supportive, by which time you’ll experience hormonal flux that will cause, amongst other things, thoughts of self-harm and suicide. 
+You'll also need that same support when for some reason you run out of supply, or worse, if your supply is discovered and your family decides to grill you about its source. What will you say? It’s likely they will not allow you to take it if they are not supportive, by which time you’ll experience hormonal flux that will cause, amongst other things, thoughts of self-harm and suicide. 
 
 A professional (like a counsellor) would be more equipped to help you handle the psychological effects, but you will not have good access to one outside of an educational institution until you're 18. A school counsellor will have good reason to consider this self-harm and break confidentiality to your parents if you tell them about this.
 
@@ -111,7 +120,7 @@ It should be noted that even though these are what the guidelines say you can ex
 ## What is the Treatment Review Panel?
 {: #h-minors-trp}
 
-The Treatment Review Panel (RTRP is a panel of professionals who decide, by consensus, whether hormones or surgery should be part of your treatment plan. At minimum, it will include:
+The Treatment Review Panel (TRP) is a panel of professionals who decide, by consensus, whether hormones or surgery should be part of your treatment plan. At minimum, it will include:
 
 - your psychiatrist;
 - the psychologists, counsellors or social workers involved in your care;
@@ -119,7 +128,7 @@ The Treatment Review Panel (RTRP is a panel of professionals who decide, by cons
 - a surgeon, if surgery is being considered; and
 - one more specialist who isn't involved in your treatment.
 
-If you'll need an adult endocrinologist, one will be on the panel. (In some clusters, an adult endo may see you if you're between 18 to 20 either way.)
+If you'll need an adult endocrinologist, one will be on the panel. (In some clusters, an adult endo may see you if you're between 18 and 20 either way.)
 
 **You and both parents should be invited into the meeting with the TRP.** If HRT is agreed upon, your endocrinologist or paediatrician will inform you of it; if surgery is agreed upon, your surgeon will inform you of that. 
 
@@ -151,13 +160,13 @@ Things to know about the TRP:
 
 Starting the assessment for the treatment review panel involves getting referrals for specialist outpatient clinics (SOC). This usually begins at a polyclinic, or can begin if you are at, say, the IMH Child Guidance Clinic or seeing a psychiatrist at a public hospital.
 
-| Catchment areas ([*what are catchment areas?*](guide/gender-affirming-healthcare/catchment-areas/)) | Between 18 to 20 years old | Below 18 years old |
+| Catchment areas ([*what are catchment areas?*]({{site.baseurl}}/guide/gender-affirming-healthcare/catchment-areas/)) | Between 18 and 20 years old | Below 18 years old |
 |---|---|---|---|---|
 | **NHG Health** | IMH SOC | IMH SOC |
 | **NUHS** | NUH Psychological Medicine | NUH Psychological Medicine |
 | **SingHealth** | CGH Psychiatric Medicine SOC, SGH Psychiatric Medicine SOC, SKH Psychiatric Medicine SOC | KKH Adolescent Medicine SOC |
 
-<br>The SOCs are where your assessments are expected to begin. None of the TRP pathways have been set up yet (as of writing {% include relative-time.html date="2026-10-05" prefix="on " %}). so this guide will focus on what will be expected. 
+<br>The SOCs are where your assessments are expected to begin. None of the TRP pathways have been set up yet (as of writing {% include relative-time.html date="2026-10-05" prefix="on " %}), so this guide will focus on what will be expected. 
 
 ### Getting assessed
 {: #getting-assessed}
@@ -174,9 +183,9 @@ You should expect to talk about:
 
 *Both of your parents will be interviewed.* They will be asked about what they've observed, their views on gender, and how decisions are usually made in your family. If your parents disagree with each other, the team will do a further family assessment before reaching a diagnosis or making recommendations. 
 
-The team will also check for other conditions that can overlap with gender dysphoria or affect how it's understood, such as autism, depression, anxiety, PTSD, eating disorders or body dysmorphia. Any other condition should be treated too. You may be also asked to fill in questionnaires.
+The team will also check for other conditions that can overlap with gender dysphoria or affect how it's understood, such as autism, depression, anxiety, PTSD, eating disorders or body dysmorphia. Any other condition should be treated too. You may also be asked to fill in questionnaires.
 
-Understand that medical professionals generally see cisness as the default. If you prepare beforehand as to how to answer some questions, they may see this as evidence of influence — that you may have been guided towards how to answer questions, and that you may have been told as to what to do. 
+Understand that medical professionals generally see cisness as the default. If you prepare beforehand as to how to answer some questions, they may see this as evidence of influence — that you may have been guided towards how to answer questions, and that you may have been told what to do. 
 
 Psychiatrists may also quiz you on your non-binary gender identity if you are non-binary. They may not understand what non-binary gender identities are. 
 
@@ -212,7 +221,7 @@ Hormones or surgery can only be offered if **all** of these conditions are met:
 3. A **Treatment Review Panel (TRP)** has agreed.
 4. **You and your parents** have given signed, informed consent.
 
-"Clear evidence of benefit or harm reduction" is not a fixed criteria. You will be assessed individually, with your wellbeing and safety as the primary consideration. 
+"Clear evidence of benefit or harm reduction" is not a fixed criterion. You will be assessed individually, with your wellbeing and safety as the primary consideration. 
 
 #### Consent from your parents
 {: #h-minors-consent}
@@ -239,37 +248,37 @@ Signed informed consent is needed from **you and your parents** before any treat
 
 Surgery is also exceptional between 18 and 20 and needs the TRP's agreement after a thorough assessment. Before surgery:
 
-- you'll generally need **at least 12 months of HRT prescribed and monitored by your attending doctor**. Hormones you got yourself, or prescribed elsewhere will not count towards this;
+- you'll generally need **at least 12 months of HRT prescribed and monitored by your attending doctor**. Hormones you got yourself, or that were prescribed elsewhere, will not count towards this;
 - you'll generally need to have **lived as your gender for at least 12 months**;
 - **sex reassignment surgery** (removal of reproductive organs and genital surgery) also needs a review by a **Clinical Ethics Committee**;
 - you, your parents (and any future spouse) should be referred for **counselling on reproductive options**, and you should be offered **financial counselling**. 
 
 The guidelines warn that cheaper surgery overseas may come with too little counselling and a higher risk of complications or regret.
 
-It's fairly unlikely, if you're between 18 to 20, for you to get surgery scheduled before you turn 21. Even if, say, you begin your assessment right on your 18th birthday, you'll still need to have had at least 12 months of HRT prescribed before you are eligible for surgery — i.e. you'll only be eligible when you turn 20, and from there you only have another 12 months before you turn 21 and can be assessed for surgery through the adult route. 
+It's fairly unlikely, if you're between 18 and 20, for you to get surgery scheduled before you turn 21. Even if, say, you begin your assessment right on your 18th birthday, you'll still need to have had at least 12 months of HRT prescribed before you are eligible for surgery — i.e. you'll only be eligible when you turn 20, and from there you only have another 12 months before you turn 21 and can be assessed for surgery through the adult route. 
 
 ### What you can do in the meanwhile
 {: #what-you-can-do-in-the-meanwhile}
 
-Psychological care and support for gender dysphoria will be difficult without parental permission or approval. Some services have a lower age limit - TransBefrienders’ befriending support service begins at 16.
+Psychological care and support for gender dysphoria will be difficult without parental permission or approval. Some services have a lower age limit — TransBefrienders’ befriending support service begins at 16.
 
-If your parents can afford it and are open to them, you can perhaps ask to go to a LGBTQ-affirming counselling and therapy service, which we will list on the [psychological and emotional resource guide]({{site.baseurl}}/guide/psychological-emotional-resources/#counselling-providers). Functionally, having one parent consent should be enough, though some other places will have stricter rules on consent.
+If your parents can afford it and are open to it, you can perhaps ask to go to an LGBTQ-affirming counselling and therapy service, which we will list on the [psychological and emotional resource guide]({{site.baseurl}}/guide/psychological-emotional-resources/#counselling-providers). Functionally, having one parent consent should be enough, though some other places will have stricter rules on consent.
 
-#### Coming out to parents - I’ll Walk With You
+#### Coming out to parents — I’ll Walk With You
 {: #coming-out-to-parents}
 
-*I’ll Walk With You* is a pretty comprehensive resource guide for parents of transgender children that is available in all four of Singapore’s official languages - Malay, English, Chinese and Tamil. It’s available in PDF form here: [https://www.congregaytion.com/ill-walk-with-you](https://www.congregaytion.com/ill-walk-with-you)
+*I’ll Walk With You* is a pretty comprehensive resource guide for parents of transgender children that is available in all four of Singapore’s official languages — Malay, English, Chinese and Tamil. It’s available in PDF form here: [https://www.congregaytion.com/ill-walk-with-you](https://www.congregaytion.com/ill-walk-with-you)
 
-Support from parents is a key part of obtaining gender-affirming care when you are between 18 and 21. It's important to note that there are support *for* parents out there, including with *My Family Matters*, a safe space for parents of queer and trans children to speak with others, run by TransgenderSG and Oogachaga. Follow [TransSG's Instagram](https://www.instagram.com/transgendersg) for more details.
+Support from parents is a key part of obtaining gender-affirming care when you are between 18 and 21. It's important to note that there is support *for* parents out there, including with *My Family Matters*, a safe space for parents of queer and trans children to speak with others, run by TransgenderSG and Oogachaga. Follow [TransSG's Instagram](https://www.instagram.com/transgendersg) for more details.
 
 #### Navigating the school counselling systems
 {: #school-counselling}
 
 The Ministry of Education counselling system lacks homogeneity overall, and it is not possible to guarantee that you will not be outed by your school counsellor or teacher if you opt to confide in them.
 
-The rules and code of ethics and behavioural conduct by the Association of Psychotherapists and Counsellors of Singapore and the Singapore Association for Counselling state the confidentiality is *part of the foundation of trust between a client and a counsellor*. Confidentiality may only be broken when it is in a client’s interest; i.e. if a client were to express thoughts of self-harm and suicide.
+The rules and code of ethics and behavioural conduct by the Association of Psychotherapists and Counsellors of Singapore and the Singapore Association for Counselling state that confidentiality is *part of the foundation of trust between a client and a counsellor*. Confidentiality may only be broken when it is in a client’s interest; i.e. if a client were to express thoughts of self-harm and suicide.
 
-Still, rules pertaining to disclosure with sexuality and gender remains something that depends by individual counsellors and their beliefs; they may talk about it with teachers, too, who are in turn <u><strong>not obligated to maintain confidentiality</strong></u>**.** 
+Still, rules pertaining to disclosure with sexuality and gender remain something that depends on individual counsellors and their beliefs; they may talk about it with teachers, too, who are in turn <u><strong>not obligated to maintain confidentiality</strong></u>**.** 
 
 We do not advise talking to school counsellors about queer issues — many, many, many of us have had negative experiences with them. 
 

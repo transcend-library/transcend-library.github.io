@@ -21,7 +21,7 @@ Suggest edits in #library-suggestions and reach out to a librarian for changes i
 </aside>
 
 <aside class="callout callout-pink">
-<div class="callout-icon" aria-hidden="true"><img src="/assets/notion/psychological-emotional-resources/756559688098906190.gif" alt=""></div>
+<div class="callout-icon" aria-hidden="true"><img src="/assets/by-article/psychological-emotional-resources/756559688098906190.gif" alt=""></div>
 <div class="callout-body" markdown="1">
 
 <u>Table of contents</u>
@@ -142,7 +142,7 @@ Seeking counselling and psychotherapy will also help with dealing with some aspe
 {: #h-7d6ab0a4-1239-41fe-95f7-bfc34eb42daa}
 
 <aside class="callout callout-blue">
-<div class="callout-icon" aria-hidden="true"><img src="/assets/notion/psychological-emotional-resources/ralpoint.png" alt=""></div>
+<div class="callout-icon" aria-hidden="true"><img src="/assets/by-article/psychological-emotional-resources/ralpoint.png" alt=""></div>
 <div class="callout-body" markdown="1">
 
 The following section is written from Ralsei’s perspective - reach out to them for more details on Transcend!
