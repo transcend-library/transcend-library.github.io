@@ -43,11 +43,10 @@ We generally recommend diyhrt.info as a trusted, actively maintained, and prefer
 
 <nav class="toc" aria-label="Contents" markdown="1">
 
-- [What is HRT?](#what-is-hrt)
-  - [What does it do?](#what-does-it-do)
+- [HRT 101](#what-is-hrt)
+- [A note on safe transition](#safe-transition)
 - [Accessing prescribed and self-administered HRT](#accessing-hrt)
-  - [Prescribed HRT](#prescribed-hrt)
-  - [Self-administered HRT](#self-administered-hrt)
+  - [Homebrewed vs pharmaceutical grade](#homebrewed-vs-pharmaceutical-grade)
 - [What forms of estradiol are there?](#forms-of-estradiol)
   - [Side effects and risks of HRT](#side-effects)
   - [Pills](#pills)
@@ -79,7 +78,6 @@ We generally recommend diyhrt.info as a trusted, actively maintained, and prefer
   - [Estrogen](#sourcing-estrogen)
   - [Antiandrogens](#sourcing-anti-androgens)
   - [Progesterone](#progesterone)
-- [Safe transition](#safe-transition)
 - [Frequently asked questions](#faq)
   - [Why are the recommended estradiol levels so low?](#faq-low-dosages)
   - [How can I know my T levels without a blood test?](#faq-knowing-t-levels)
@@ -111,6 +109,17 @@ Although generally estradiol levels for cis women can vary significantly from ti
 In this guide, you will see the terms **estradiol** and **estrogen** used interchangeably. Estradiol is the main human female sex hormone, and is a type of estrogen. Humans also produce other types of estrogens, but these estrogens are very weak in strength compared to estradiol and not relevant for trans hormone replacement therapy. 
 
 If you're not familiar with transfeminine HRT, [we have more here on our guide.](/guide/transfeminine-hrt/)
+
+## a note on safe transition
+{: #safe-transition}
+
+If you’re just starting out and you have access to a polyclinic or a gender clinic, we heavily recommend that you begin on the route of getting to a gender clinic as soon as you can. This is because the most reliable way to maintain and ensure supply for HRT is to go to a hospital or GP. 
+
+You should check out [the guide to gender-affirming care]({{site.baseurl}}/guide/gender-affirming-healthcare/) in this case.
+
+Have a plan with regard to the social aspects of your transition, and understand these plans with regard to your school or workplace. Make plans to speak with the people closest to you that you’re certain will understand, and seek help on Transcend if you need.
+
+**As with all transition-related processes, it is important to understand that you should make a plan should the people around you be unable to accept you or who you are.** Have plans of safety in mind. Trans health and trans social care can be and IS overstretched. You may not be able to access trans social care in the worst case scenarios.
 
 ## Accessing prescribed and self-administered HRT
 {: #accessing-hrt}
@@ -920,18 +929,6 @@ DashPCT requires a Wise account (used for international transfers) for purchases
 In some Malaysian pharmacies, progesterone (under the brand name Utrogestan) is available over the counter for $33 a box (which can last anywhere from 1 to 3 months based on dosage).
 
 You can also buy it from Favskinhouse, which can be shipped in fake boxes (for example, my box was cut up and shipped in a pill bottle).
-
-## Safe transition
-{: #safe-transition}
-
-If you’re just starting out and you have access to a polyclinic or a gender clinic, we heavily recommend that you begin on the route of getting to a gender clinic as soon as you can. This is because the most reliable way to maintain and ensure supply for HRT is to go to a hospital or GP. 
-
-You should check out [the guide to gender-affirming care]({{site.baseurl}}/guide/gender-affirming-healthcare/) in this case.
-
-Have a plan with regard to the social aspects of your transition, and understand these plans with regard to your school or workplace. Make plans to speak with the people closest to you that you’re certain will understand, and seek help on Transcend if you need.
-
-**As with all transition-related processes, it is important to understand that you should make a plan should the people around you be unable to accept you or who you are.** Have plans of safety in mind. Trans health and trans social care can be and IS overstretched. You may not be able to access trans social care in the worst case scenarios.
-
 ## Frequently Asked Questions
 {: #faq}
 
@@ -947,7 +944,14 @@ There’s no clinical evidence that higher estradiol levels result in better bre
 <article class="db-card" markdown="1">
 <h3 class="db-card-title" id="faq-knowing-t-levels">What’s the best way of knowing my T levels if I can’t get a blood test done?</h3>
 
-CW: NSFW mentions of genitals
+<aside class="callout callout-pink">
+<div class="callout-icon" aria-hidden="true">⚠️</div>
+<div class="callout-body" markdown="1">
+
+**Content warning:** NSFW mentions of genitals
+
+</div>
+</aside>
 
 Generally, symptoms are not a reliable measure of T suppression, and should not be taken as such.
 
@@ -1014,7 +1018,14 @@ Things you can do to try to reduce irritation:
 <article class="db-card" markdown="1">
 <h3 class="db-card-title" id="faq-weight-cycling">Is weight cycling real/worth it?</h3>
 
-CW: Food, Weight, Eating Disorders.
+<aside class="callout callout-pink">
+<div class="callout-icon" aria-hidden="true">⚠️</div>
+<div class="callout-body" markdown="1">
+
+**Content warning:** Food, weight and eating disorders
+
+</div>
+</aside>
 
 Weight cycling is an idea popular in some transfeminine communities. It is the idea that losing weight if you were a heavier person pre-HRT, or gaining some weight if you were a skinnier person pre-HRT can help in obtaining a more feminine figure/feminine fat distribution and will enhance breast development.
 
