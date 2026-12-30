@@ -489,6 +489,6 @@ article {
   }
   .table-container > table,
   table {
-    margin: 0; // the main site's tables.js makes wide tables fit
+    margin: 0; // wide tables scroll in their own box, as on the main site
   }
 }
