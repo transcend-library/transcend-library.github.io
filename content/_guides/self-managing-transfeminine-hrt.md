@@ -889,6 +889,8 @@ DashPCT requires a Wise account (used for international transfers) for purchases
 
 Stocks for homebrew vendors run out quickly due to the recent rise of bots/webhooks being used to send notifications when restocks are available. You can check out [diyhrt.coffee](https://diyhrt.coffee/) for a live overview of stock availability of these homebrew vendors, and you can also join [their Discord server](https://diyhrt.coffee/discord) to receive pings whenever a restock happens.
 
+More sources, and links for other pharmaceutical resellers and homebrew vendors are available at [valerie.vg](https://valerie.vg/).
+
 <aside class="callout callout-purple">
 <div class="callout-icon" aria-hidden="true">💉</div>
 <div class="callout-body" markdown="1">
@@ -905,8 +907,6 @@ An organisation focused on harm reduction has begun testing samples for their pu
 
 </div>
 </aside>
-
-These sources, and links for other pharmaceutical resellers and homebrew vendors are available at [valerie.vg](https://valerie.vg/).
 
 ### Anti-Androgens
 {: #sourcing-anti-androgens}
@@ -973,6 +973,8 @@ then it is very unlikely that your testosterone levels have changed significantl
 
 - Contrary to popular belief, whiteness in ejaculate is not sperm [\[3\]](https://en.wikipedia.org/wiki/Semen#Human) and its presence does not indicate that you are producing sperm (clear ejaculate does not indicate that you're infertile either — HRT cannot substitute for contraception!). While it is common for it to turn clear when starting HRT, this is not universal and it cannot reliably indicate your testosterone levels.
 
+---
+
 Sources:
 
 1. [Sexual desire changes in transgender individuals upon initiation of hormone treatment](https://pubmed.ncbi.nlm.nih.gov/32008926/) (*Journal of Sexual Medicine*, 2020)
@@ -992,25 +994,25 @@ Symptoms like fever (unrelated to illness), red streaks coming from the injectio
 
 Things you can do to try to reduce irritation:
 
-- Trying a different injection site  
+- *Trying a different injection site*  
   For example: if you get irritation injecting in the abdomen, try injecting in the outer thigh.
 
-- Taking antihistamines  
+- *Taking antihistamines*  
   Third generation antihistamines (such as loratadine, desloratadine and fexofenadine) are less likely to cause side-effects like drowsiness. You may need to experiment with how many days you take them before and after injecting.
 
-- Using topical hydrocortisone  
+- *Using topical hydrocortisone*  
   This should be applied shortly after injecting to prevent irritation.
 
-- Cooling the site  
+- *Cooling the site*  
   This can reduce itchiness. Using an ice pack is a good option.
 
-- Swapping to intramuscular injections  
+- *Swapping to intramuscular injections*  
   IM injections have less potential for irritation overall.
 
-- Trying a vial that does not contain BB (benzyl benzoate)  
+- *Trying a vial that does not contain benzyl benzoate*  
   Some people find that BB (particularly in higher percentages, like 40%) causes them more irritation.
 
-- Trying a vial that uses a different carrier oil  
+- *Trying a vial that uses a different carrier oil*  
   Some people (rarely) develop allergies to the carrier oil used, rather than the other excipients (e.g. preservatives like benzyl benzoate).
 
 </article>
@@ -1032,6 +1034,8 @@ Weight cycling is an idea popular in some transfeminine communities. It is the i
 There’s no strong evidence to suggest that weight cycling works, and many people can develop eating disorders from it.
 
 We strongly advise against weight cycling (especially more extreme forms of weight cycling involving repeatedly gaining and losing significant amounts of weight), not only because multiple scientific studies have documented a variety of severe, detrimental health consequences linked to weight cycling in general, but also because results are often contrary to goals sought after for weight cycling [\[1\]](https://doi.org/10.1016/j.ypmed.2017.12.010) [\[2\]](https://doi.org/10.1111/obr.12222) [\[3\]](https://doi.org/10.3390/metabo14060344).
+
+---
 
 Sources:
 
