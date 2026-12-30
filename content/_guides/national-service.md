@@ -1,14 +1,14 @@
 ---
 layout: guide
-converter: keep   # hand-edited: _tools/notion2jekyll.py will not overwrite this file
-title: "the transfem’s guide to National Service"
-nav_title: "National Service"
+converter: keep
+title: the transfem’s guide to National Service
+nav_title: National Service
 order: 9
 nav_group: 3
 date: 2022-11-17
-last_modified_at: 2026-10-05
-cover: "/assets/by-article/national-service/IMG_3010.jpg"
-cover_position: "50%"
+last_modified_at: 2026-12-30
+cover: /assets/by-article/national-service/IMG_3010.jpg
+cover_position: 50%
 ---
 
 <aside class="callout callout-blue callout-notice">

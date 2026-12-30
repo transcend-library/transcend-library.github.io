@@ -18,6 +18,7 @@ name or images, so this script also:
 """
 
 import base64
+import functools
 import hashlib
 import hmac
 import html
@@ -219,13 +220,7 @@ def rewrite(note, text, by_path, images):
     return WIKI_LINK.sub(wiki_link, MD_LINK.sub(markdown_link, text))
 
 
-def read_notices():
-    """The wording in content/_data/notices.yml, by name."""
-    text = (ROOT / "content/_data/notices.yml").read_text(encoding="utf-8")
-    found = re.findall(r"^(\w+): *>-\n((?:[ \t]+.*\n?)+)", text, re.M)
-    return {name: " ".join(line.strip() for line in body.splitlines()) for name, body in found}
-
-
+@functools.cache
 def read_list(name):
     """One of the lists in content/_data/."""
     path = ROOT / "content/_data" / name
@@ -302,7 +297,7 @@ def long_date(text):
 
 def site_markup(body):
     """Turns the main site's own code (Jekyll) into something Quartz understands."""
-    notices = read_notices()
+    notices = read_list("notices.yml")
 
     def include(match):
         name, options = match.group(1), dict(re.findall(r'(\w+)="([^"]*)"', match.group(2)))

@@ -1,14 +1,14 @@
 ---
 layout: guide
-converter: keep   # hand-edited: _tools/notion2jekyll.py will not overwrite this file
-title: "Transfeminine guide to HRT"
-nav_title: "Transfem HRT"
+converter: keep
+title: Transfeminine guide to HRT
+nav_title: Transfem HRT
 order: 2
 nav_group: 1
 date: 2022-11-17
 last_modified_at: 2026-10-05
-cover: "/assets/by-article/transfeminine-hrt/IMG_4171.jpg"
-cover_position: "50%"
+cover: /assets/by-article/transfeminine-hrt/IMG_4171.jpg
+cover_position: 50%
 ---
 
 <aside class="callout callout-blue callout-notice">
@@ -25,7 +25,7 @@ Suggest edits in #library-suggestions and reach out to a librarian for changes i
 <div class="callout-icon" aria-hidden="true"><img src="/assets/by-article/transfeminine-hrt/ralseicook.png" alt=""></div>
 <div class="callout-body" markdown="1">
 
-Most of this article is adapted from the /HRTGen/ image (stored on Google Drive [here](https://drive.google.com/file/d/1EOm8sl17EuBqu5MzE03TE4YCrYGQmw0f/view?usp=sharing)) and [Transfeminine Science](http://transfemscience.org). They have a much more detailed version of things — this is just a localised version. We’ll link to the relevant sites at the end if you’d like a more in-depth view.
+Most of this article is adapted from the [/HRTGen/ image]({{site.baseurl}}/assets/by-article/transfeminine-hrt/hrtgen-guide.png) and [Transfeminine Science](http://transfemscience.org). They have a much more detailed version of things — this is just a localised version. We’ll link to the relevant sites at the end if you’d like a more in-depth view.
 
 <u><strong>Table of contents</strong></u>
 
@@ -178,4 +178,4 @@ For reference ranges for all laboratory providers in Singapore, take a look at t
 
 [Feminizing hormone therapy](https://en.wikipedia.org/wiki/Feminizing_hormone_therapy#Effects) — Wikipedia
 
-[/HRTGen/](https://cdn.discordapp.com/attachments/1000655083874295819/1021099097018605671/highresowo.png) — contains information on best methods for feminisation
+[/HRTGen/]({{site.baseurl}}/assets/by-article/transfeminine-hrt/hrtgen-guide.png) — contains information on best methods for feminisation

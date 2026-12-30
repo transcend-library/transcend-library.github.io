@@ -6,7 +6,7 @@
  * H1–H3 hierarchy, which the original theme flattens to one size).
  */
 $base-font-family:     'IBM Plex Serif', Georgia, serif;
-$mono-font-family:     'IBM Plex Mono', ui-monospace, monospace;  // menu, code (and .page-parent, .page-meta and .guide-pager in _notion.scss)
+$mono-font-family:     'IBM Plex Mono', ui-monospace, monospace;  // menu, footer, code (and .page-parent, .page-meta and .guide-pager in _notion.scss)
 $heading-font-family:  'Inter', system-ui, sans-serif;            // h2-h6
 $title-font-family:    'Apfel Grotezk', 'Inter', sans-serif;      // h1
 $logo-font-family:     'Apfel Grotezk', 'Inter', sans-serif;
@@ -53,7 +53,7 @@ a:hover { color: var(--hover-text); background-color: var(--hover-background); t
  */
 .container { width: $container-width; max-width: $container-max-width; margin-right: auto; margin-left: auto; }
 p { overflow-wrap: break-word; margin-bottom: 15px; }
-footer { color: var(--muted-color); border-top: var(--border); margin: 40px auto 20px; padding-top: 10px; text-align: right; }
+footer { font-family: $mono-font-family; color: var(--muted-color); border-top: var(--border); margin: 40px auto 20px; padding-top: 10px; text-align: right; }
 header { margin-top: 25px; margin-bottom: 10px; }
 main { min-width: 0; }
 img { max-width: 100%; height: auto; }

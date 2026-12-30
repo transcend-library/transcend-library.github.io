@@ -25,6 +25,7 @@
   --tl-muted: rgba(30, 31, 34, 0.68);
   --tl-border: dashed 1px rgba(30, 31, 34, 0.9);
   --tl-soft-border: 1px solid rgba(30, 31, 34, 0.15);
+  --tl-table-border: 1px dashed #1e1f22;
   --tl-panel: rgba(30, 31, 34, 0.04);
   --tl-light-only: block;
   --tl-dark-only: none;
@@ -35,6 +36,7 @@
   --tl-muted: rgba(251, 249, 245, 0.68);
   --tl-border: dashed 1px rgba(251, 249, 245, 0.85);
   --tl-soft-border: 1px solid rgba(251, 249, 245, 0.18);
+  --tl-table-border: 1px dashed #ffafc7;
   --tl-panel: rgba(251, 249, 245, 0.06);
   --tl-light-only: none;
   --tl-dark-only: block;
@@ -76,6 +78,7 @@ body {
   --link-underline: #FFAFC7;
   --border: var(--tl-border);
   --soft-border: var(--tl-soft-border);
+  --table-border: var(--tl-table-border);
   --panel-background: var(--tl-panel);
   --callout-blue: #74D7EC;
   --callout-pink: #FFAFC7;
@@ -100,7 +103,7 @@ body {
   aside.callout { border-radius: 0; mix-blend-mode: normal; overflow: visible; }
   aside.callout .callout-icon { display: block; color: inherit; }
   aside.callout .callout-body > :first-child { margin-top: 0; }
-  thead tr > th:nth-child(n) { background: var(--panel-background); }
+  thead tr > th:nth-child(n), tbody tr > td:nth-child(n) { background: none; }
   // Obsidian ends a box at its first blank line, leaving it empty. Keep that small.
   aside.callout:not(:has(.callout-body > *)) { padding-top: 4px; padding-bottom: 4px; margin-bottom: 6px; }
 

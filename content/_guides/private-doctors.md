@@ -1,14 +1,14 @@
 ---
 layout: guide
-converter: keep   # hand-edited: _tools/notion2jekyll.py will not overwrite this file
-title: "List of private doctors and general practitioners"
-nav_title: "Private doctors & GPs"
+converter: keep
+title: List of private doctors and general practitioners
+nav_title: Private doctors & GPs
 order: 5
 nav_group: 1
 date: 2024-10-25
-last_modified_at: 2026-10-05
-cover: "https://images.unsplash.com/photo-1443926818681-717d074a57af?ixlib=rb-4.0.3&q=85&fm=jpg&crop=entropy&cs=srgb"
-cover_position: "56%"
+last_modified_at: 2026-12-30
+cover: https://images.unsplash.com/photo-1443926818681-717d074a57af?ixlib=rb-4.0.3&q=85&fm=jpg&crop=entropy&cs=srgb
+cover_position: 56%
 ---
 
 <aside class="callout callout-blue callout-notice">

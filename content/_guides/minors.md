@@ -1,16 +1,16 @@
 ---
 layout: guide
-converter: keep   # hand-edited: _tools/notion2jekyll.py will not overwrite this file
+converter: keep
 permalink: /guide/gender-affirming-healthcare/below-21/
 parent: gender-affirming-healthcare
-title: "Gender-affirming care for those under 21"
-nav_title: "Trans healthcare (below 21)"
+title: Gender-affirming care for those under 21
+nav_title: Trans healthcare (below 21)
 order: 1.5
 nav_group: 1
 date: 2022-11-17
-last_modified_at: 2026-10-05
-cover: "/assets/by-article/minors/below-21-cover.png"
-cover_position: "70%"
+last_modified_at: 2026-12-30
+cover: /assets/by-article/minors/below-21-cover.png
+cover_position: 70%
 ---
 
 <aside class="callout callout-blue callout-notice">
@@ -60,50 +60,7 @@ Trans youth below 18 are effectively banned from puberty blockers, hormone repla
 
 For most, the guidelines expect you to be able to make decisions or consent only after you're 21 — as that's the legal age of majority in Singapore. 
 
-<aside class="callout callout-blue">
-<div class="callout-icon" aria-hidden="true">⚠️</div>
-<div class="callout-body" markdown="1">
-
-**Read this before you start self-managed HRT as a minor.**
-
-Self-managed HRT refers to taking hormones without a prescription or doctor supervision.
-
-You should understand the various risks that you will undertake with self-managed HRT: 
-
-- *Legal.* The import of prescription medication without a prescription is in breach of customs law. 
-
-- *Safe medication* — this means having a reputable source, understanding dosage rates, and how much you're supposed to take. More does not always mean better; more might mean that you may gain unwanted effects on your liver, kidneys and your heart, all of which need to be monitored. This will mean costly blood tests that, if you're under 18, may be impossible to order without alerting your parents. 
-
-	This also means understanding how HRT affects factors like fertility, as well as decisions that you may want to make in the future. You will not be able to bank gametes at your age.
-
-	Sources of E and T can be contaminated and suspicious, even if you get them from a trusted source, and testing can be costly and impossible.
-  
-- *Safe transition* — this also means having a plan with regard to the social aspects of your transition. What happens if your parents or school find out? What happens if you fall sick, and medical professionals discover a disparity in terms of your hormone levels in a blood test? What do you say then in circumstances like that?
-
-	You'll be putting yourself on a knife's edge without a plan in case things go horribly wrong. You'll also face potential disruptions in supply — *this will almost certainly happen for many reasons, including financial, familial and social*.
-  
-- *Psychological and emotional risks* — you will need people around you who can answer questions about what you're feeling.
-
-	If you're merely questioning, you need someone who can walk you through the effects of HRT, because you may experience very different effects if your brain isn’t primed to work on E or T (depending on the sex hormone you’re taking for your transition). Effects of depersonalisation or derealisation may appear, and you may experience some level of dysphoria that comes with introducing another sex hormone to your system if it isn't right for you \[this also occurs if you end up on a wrong dose\]. *It is not recommended for you to take HRT if you are below 18 and are merely questioning.* 
-
-	The community can help, but a professional will be better equipped.
-
-- *Family risks* — you are probably dependent on your parents for shelter and financial support. If you live in a home that is not welcoming or approving, you may end up facing familial violence. 
-
-The number of people taking HRT and regretting it is low but not zero. You may have seen people talk about detransitioners. While they're absolutely valid and it is an absolutely valid thing to decide to be or to present as your birth gender at the end of your gender journey, the notion that you may be experiencing some permanent change will be psychologically heavy, especially if you aren't prepared or are not well-informed.
-
-You'll also need that same support when for some reason you run out of supply, or worse, if your supply is discovered and your family decides to grill you about its source. What will you say? It’s likely they will not allow you to take it if they are not supportive, by which time you’ll experience hormonal flux that will cause, amongst other things, thoughts of self-harm and suicide. 
-
-A professional (like a counsellor) would be more equipped to help you handle the psychological effects, but you will not have good access to one outside of an educational institution until you're 18. A school counsellor will have good reason to consider this self-harm and break confidentiality to your parents if you tell them about this.
-
-There are many risks involved with family, too, given that you may be dependent on them for shelter and financial support. If you live in a home that is not welcoming or approving, you may face familial violence. 
-
-<u>It is important for you to weigh these risks before you begin self-managed HRT.</u>
-
-The guidelines say that if you do inform a doctor that you're taking hormones without a prescription, they should **assess whether you're suitable to be prescribed hormones** and give you medical advice about what you're taking. Contamination and inappropriate dosing regimens can lead to safety risks and serious side effects. 
-
-</div>
-</aside>
+{% include notice.html audience="minors_hrt" %}
 
 ## What you can get at any age
 {: #h-minors-any-age}
@@ -264,10 +221,12 @@ Psychological care and support for gender dysphoria will be difficult without pa
 
 If your parents can afford it and are open to it, you can perhaps ask to go to an LGBTQ-affirming counselling and therapy service, which we will list on the [psychological and emotional resource guide]({{site.baseurl}}/guide/psychological-emotional-resources/#counselling-providers). Functionally, having one parent consent should be enough, though some other places will have stricter rules on consent.
 
-#### Coming out to parents — I’ll Walk With You
+#### Coming out to parents — I’ll Walk With You and Self Advocacy Kit
 {: #coming-out-to-parents}
 
 *I’ll Walk With You* is a pretty comprehensive resource guide for parents of transgender children that is available in all four of Singapore’s official languages — Malay, English, Chinese and Tamil. It’s available in PDF form here: [https://www.congregaytion.com/ill-walk-with-you](https://www.congregaytion.com/ill-walk-with-you)
+
+The Self Advocacy Kit is a guide to help you navigate your next steps (and conversations), on your own terms and comfort - and what to do when things might not go as smoothly. It’s available in PDF form here: https://transgendersg.com/wp-content/uploads/2026/11/Self-Advocacy-Kit2.pdf
 
 Support from parents is a key part of obtaining gender-affirming care when you are between 18 and 21. It's important to note that there is support *for* parents out there, including with *My Family Matters*, a safe space for parents of queer and trans children to speak with others, run by TransgenderSG and Oogachaga. Follow [TransSG's Instagram](https://www.instagram.com/transgendersg) for more details.
 

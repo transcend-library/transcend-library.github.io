@@ -1,14 +1,14 @@
 ---
 layout: guide
-converter: keep   # hand-edited: _tools/notion2jekyll.py will not overwrite this file
-title: "The Transcend guide to social transition"
-nav_title: "Social transition"
+converter: keep
+title: The Transcend guide to social transition
+nav_title: Social transition
 order: 6
 nav_group: 2
 date: 2022-11-17
-last_modified_at: 2026-10-05
-cover: "https://images.unsplash.com/photo-1607533124868-228f4c3de780?ixlib=rb-4.0.3&q=85&fm=jpg&crop=entropy&cs=srgb"
-cover_position: "58%"
+last_modified_at: 2026-12-30
+cover: https://images.unsplash.com/photo-1607533124868-228f4c3de780?ixlib=rb-4.0.3&q=85&fm=jpg&crop=entropy&cs=srgb
+cover_position: 58%
 ---
 
 <aside class="callout callout-blue callout-notice">

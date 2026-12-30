@@ -19,6 +19,7 @@ $purple:     #967BB6;  // non-binary pages + callouts
   --link-color: #{$jungle};
   --border: dashed 1px rgba(30, 31, 34, 0.9);
   --soft-border: 1px solid rgba(30, 31, 34, 0.15);
+  --table-border: 1px dashed #{$jungle};
   --panel-background: rgba(30, 31, 34, 0.04);
   --selection-text: #{$jungle};
   --wordmark-background: none;
@@ -38,6 +39,7 @@ $purple:     #967BB6;  // non-binary pages + callouts
   --link-color: #{$milk};
   --border: dashed 1px rgba(251, 249, 245, 0.85);
   --soft-border: 1px solid rgba(251, 249, 245, 0.18);
+  --table-border: 1px dashed #{$pink};
   --panel-background: rgba(251, 249, 245, 0.06);
   --selection-text: #{$jungle};
   // Wordmark gradient from the logo's own colours (Sky Blue -> Cherry Blossom Pink

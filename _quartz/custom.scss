@@ -23,6 +23,7 @@ $sidebarWidth: 280px;
 :root {
   --tl-border: dashed 1px rgba(30, 31, 34, 0.9);
   --tl-soft-border: 1px solid rgba(30, 31, 34, 0.15);
+  --tl-table-border: 1px dashed #1e1f22;
   --tl-panel: rgba(30, 31, 34, 0.04);
   --tl-muted: rgba(30, 31, 34, 0.68);
   --tl-accent: #ffafc7;
@@ -36,6 +37,7 @@ $sidebarWidth: 280px;
 :root[saved-theme="dark"] {
   --tl-border: dashed 1px rgba(251, 249, 245, 0.85);
   --tl-soft-border: 1px solid rgba(251, 249, 245, 0.18);
+  --tl-table-border: 1px dashed #ffafc7;
   --tl-panel: rgba(251, 249, 245, 0.06);
   --tl-muted: rgba(251, 249, 245, 0.68);
   // Wordmark gradient from the logo's own colours (Sky Blue -> Cherry Blossom Pink and back)
@@ -305,6 +307,7 @@ body {
 
 // "Created with Quartz" credit, at the bottom of the sidebar.
 .site-credit {
+  font-family: var(--codeFont);
   margin-top: auto;
   padding: 2rem 18px 0;
   font-size: 0.7rem;
@@ -458,6 +461,7 @@ article {
   --muted-color: var(--tl-muted);
   --border: var(--tl-border);
   --soft-border: var(--tl-soft-border);
+  --table-border: var(--tl-table-border);
   --panel-background: var(--tl-panel);
   --callout-blue: #74d7ec;
   --callout-pink: #ffafc7;
