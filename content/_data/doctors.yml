@@ -104,6 +104,36 @@ doctors:
       - label: HealthHub listing
         url: https://eservices.healthhub.sg/healthhubng/public/services/directory/clinicDetails/61/173291/FINEST-HEALTH-MEDICAL-CENTRE
 
+  - name: Kingsway Medical
+    type:
+      - General Practitioner
+    provides:
+      - Blood test
+    address: |-
+      Blk 109 Lor 1 Toa Payoh #01-316, Singapore 310109 (Braddell)
+
+      140 Upper Bukit Timah Road, Beauty World Plaza #01-02, Singapore 588176 (Beauty World)
+
+      455 Sengkang West Ave #01-05, Singapore 790455 (Sengkang)
+    notes: |-
+      The doctors are GPs and aren’t specifically trans-informed, but Dr Andrea at the Braddell clinic is trans-friendly.
+
+      Fine if you’re over 18; we’re not sure about under-18s.
+
+      Consult: $23–35, depending on the day and time. You’ll be charged for one even if you only want a blood test.
+      Hormone tests (E2, T, prolactin): about $30 each.
+      Liver (LFT) and renal (RP) panels: about $30 each.
+      Lipid panel and full blood count (FBC): about $20 each.
+
+      The consult and blood test take 10–15 minutes, plus waiting time. Results usually take 1–2 days, and you can ask for them by email.
+
+      You can book on WhatsApp. Appointments are logged in the government’s appointment system, so you may get an SMS about yours. Keep this in mind if you’re under 21 and not out to your parents.
+    links:
+      - label: Website
+        url: https://www.kingswaymedical.sg/
+      - label: WhatsApp (8988 6924)
+        url: https://wa.me/6589886924
+
   - name: Dr Abel Soh, Mt Elizabeth
     type:
       - Endocrinologist (specialist)
@@ -209,6 +239,21 @@ doctors:
     links:
       - label: Website
         url: https://www.memc.com.sg/specialist/dr-poon-shi-hui/
+
+  - name: KLINIK DR.CHEW & EE
+    type:
+      - General Practitioner
+    provides:
+      - Blood test
+    address: |-
+      No. 31, Jalan Indah 13/3, Taman Bukit Indah, 79100 Iskandar Puteri, Johor Darul Ta'zim, Malaysia
+    notes: |-
+      About 154 ringgit for a full blood test and a 20 minute taxi from the border.
+    links:
+      - label: Facebook
+        url: https://www.facebook.com/people/Klinik-Dr-Chew-Ee/61574168997437/
+      - label: Google Maps
+        url: https://share.google/w02qta8M63nI2XwiY
 
 # The colour of each label. A label that isn't here is plain.
 # Choose from: gray, brown, orange, yellow, green, blue, purple, pink, red.
