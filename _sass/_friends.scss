@@ -20,7 +20,7 @@
   .friends-grid, .friend-has-members { grid-template-columns: 1fr; }
 }
 
-.friend-name { display: flex; align-items: center; gap: 0.45em; margin: 0.4em 0 0.2em; font-size: 1.1em; }
+.friend-name { display: flex; align-items: center; gap: 0.45em; margin: 0.4em 0 0.2em; font-size: 1.1em; text-transform: none; }
 .friend-dot { flex: 0 0 auto; width: 0.85em; height: 0.85em; border-radius: 50%; background: var(--section-colour); }
 .friend-url { margin: 0 0 6px; }
 .friend-desc p { margin-bottom: 10px; }

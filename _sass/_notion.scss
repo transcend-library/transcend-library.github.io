@@ -127,9 +127,12 @@ mark { background: rgba(255, 175, 199, 0.55); color: inherit; padding: 0 0.15em;
 mark.highlight-yellow { background: #FFE08A; color: #1E1F22; }  // solid, so text stays readable in dark mode
 
 /* Notion databases rendered as cards (DB_AS_CARDS in the converter) */
+/* IBM Plex Mono text, with titles and labels in Inter (set below and in base.scss) */
+.db-cards, .db-filter { font-family: 'IBM Plex Mono', ui-monospace, monospace; }
 .db-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin: 10px 0 20px; }
 .db-card { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px 14px; border: var(--border); border-top: 4px solid var(--accent); background: var(--background-color); min-width: 0; }
-h3.db-card-title { margin: 0; font-size: 1.08em; }
+h3.db-card-title { margin: 0; font-size: 1.08em; text-transform: none; }   /* usually a name, so keep its capitals */
+.db-cards-topics h3.db-card-title { text-transform: lowercase; }            /* cards about topics: lowercase like other headings */
 .db-card-type .tag { font-weight: 600; }
 .db-card-label { margin: 4px 0 0; font-family: 'Inter', sans-serif; font-weight: 600; font-size: 0.82em; color: var(--muted-color); text-transform: uppercase; letter-spacing: 0.04em; }
 .db-card-tags { line-height: 1.9; }

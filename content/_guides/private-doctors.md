@@ -135,8 +135,8 @@ A few things to keep in mind:
 </article>
 <article class="db-card">
 <h3 class="db-card-title">KLINIK DR.CHEW &amp; EE</h3>
-<div class="db-card-type"><span class="tag tag-default">General Practitioner</span>
-<p class="db-card-label">What they provide</p><div class="db-card-tags"><span class="tag tag-pink">Blood test</span>
+<div class="db-card-type"><span class="tag tag-default">General Practitioner</span></div>
+<p class="db-card-label">What they provide</p><div class="db-card-tags"><span class="tag tag-pink">Blood test</span></div>
 <dl class="db-card-fields"><dt>Clinic Address</dt><dd>No. 31, Jalan Indah 13/3, Taman Bukit Indah, 79100 Iskandar Puteri, Johor Darul Ta'zim, Malaysia</dd><dt>Notes</dt><dd>About 154 ringgit for a full blood test and a 20 minute taxi from the border.</dd></dl>
 <p class="db-card-links"><a href="https://www.facebook.com/people/Klinik-Dr-Chew-Ee/61574168997437/">Facebook</a> <a href="https://share.google/w02qta8M63nI2XwiY">Google Maps</a></p>
 </article>

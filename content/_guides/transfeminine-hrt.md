@@ -131,7 +131,7 @@ These tests include the following:
 
 Here are some tests that you should take, depending on the type of anti-androgen that you are taking:
 
-<div class="db-cards" data-filter="off">
+<div class="db-cards db-cards-topics" data-filter="off">
 <article class="db-card">
 <h3 class="db-card-title">Transfeminine pre-HRT baseline</h3>
 <p style="margin: 0;">You don’t need to get a baseline test, especially if you can’t afford it; hospital tests and clinic tests can always refer to a baseline rate for AMAB people.</p>
