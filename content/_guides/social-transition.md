@@ -122,16 +122,16 @@ You’ll need to apply to update your particulars using the ICA [e-Service](http
 
   If you are transitioning towards the gender you’re more comfortable with, it’s recommended that you present a passport-sized photo presenting as that gender, so it doesn’t look like there is a mismatch. Having a recent, passport-sized photo would help in applications to update your other documents, like your driver’s licence or passport. Check [the ICA photo guidelines](https://www.ica.gov.sg/photo-guidelines) for more details.
 
-  <aside class="callout callout-purple">
-  <div class="callout-icon" aria-hidden="true">🚪</div>
-  <div class="callout-body" markdown="1">
+</div>
 
-  There’s no need to bring your ID out all the time; if you have the Singpass app, you can use your digital NRIC, which doesn’t immediately show your gender marker, and automatically updates the photo based on your passport.
+<aside class="callout callout-purple">
+<div class="callout-icon" aria-hidden="true">🚪</div>
+<div class="callout-body" markdown="1">
 
-  </div>
-  </aside>
+There’s no need to bring your ID out all the time; if you have the Singpass app, you can use your digital NRIC, which doesn’t immediately show your gender marker, and automatically updates the photo based on your passport.
 
 </div>
+</aside>
 
 You’ll need to pay an additional \$60 fee (by credit/debit or PayNow) as a processing fee.
 
@@ -195,7 +195,7 @@ ICA’s Ask Jamie had this very good guide about how you can change your marker 
 <div class="callout-icon" aria-hidden="true">📃</div>
 <div class="callout-body" markdown="1">
 
-You are required to furnish the relevant supporting documents including a medical examination report, duly completed by a Singapore-registered specialist in plastic surgery, gynaecology, urology or endocrinology, certifying that you have completed a sex reassignment surgery from male to female or vice versa. <br><br>~~Please bring along the following documents to our office and obtain a queue ticket for ‘IC — Replacement’ for the replacement:~~ [This is erroneous; you can now submit your medical examination report on the ICA [e-Service](https://www.ica.gov.sg/documents/ic/update_particulars). Just click on EDIT next to your gender, and you’ll be prompted to upload the medical examination form. Click [here for the Transcend Library guide](https://drive.google.com/file/d/1dkPkCPxNgPaaZ14Tum3V-BU-0qcRn2fC/view?usp=sharing) to the updated e-Service.\]<br><br>a) A recent, coloured, passport-size photograph (35mm x 45mm) taken against a white background with matt finish;<br>b) Current identity card;<br>c) Current passport;<br>d) IC replacement fee (\$60 for change of particulars);<br>e) Completed [medical examination report](https://drive.google.com/file/d/1tzarVzLHdr4TyJ_43_nP3o2FJFIgLjh3/view?usp=share_link)   [Transcend Library copy last obtained {% include relative-time.html date="2023-04-07" prefix="on " %}];<br>f) Deed Poll for change of name, if any;<br>g) Supporting documents for any other change in particulars or address once the sex on your NRIC has changed. If you have an existing passport, you will be required to renew your passport to reflect the change to avoid any inconvenience caused when travelling.<br><br>Upon the collection of your new IC, you can submit an application for a new passport at the prevailing fee of \$70.
+You are required to furnish the relevant supporting documents including a medical examination report, duly completed by a Singapore-registered specialist in plastic surgery, gynaecology, urology or endocrinology, certifying that you have completed a sex reassignment surgery from male to female or vice versa. <br><br>~~Please bring along the following documents to our office and obtain a queue ticket for ‘IC — Replacement’ for the replacement:~~ [This is erroneous; you can now submit your medical examination report on the ICA [e-Service](https://www.ica.gov.sg/documents/ic/update_particulars). Just click on EDIT next to your gender, and you’ll be prompted to upload the medical examination form. Click [here for the Transcend Library guide]({{site.baseurl}}/assets/by-article/social-transition/ica-gender-marker-steps.pdf) to the updated e-Service.\]<br><br>a) A recent, coloured, passport-size photograph (35mm x 45mm) taken against a white background with matt finish;<br>b) Current identity card;<br>c) Current passport;<br>d) IC replacement fee (\$60 for change of particulars);<br>e) Completed [medical examination report]({{site.baseurl}}/assets/by-article/social-transition/ica-medical-examination-report.pdf)   [Transcend Library copy last obtained {% include relative-time.html date="2023-04-07" prefix="on " %}];<br>f) Deed Poll for change of name, if any;<br>g) Supporting documents for any other change in particulars or address once the sex on your NRIC has changed. If you have an existing passport, you will be required to renew your passport to reflect the change to avoid any inconvenience caused when travelling.<br><br>Upon the collection of your new IC, you can submit an application for a new passport at the prevailing fee of \$70.
 
 </div>
 </aside>

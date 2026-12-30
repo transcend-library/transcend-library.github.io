@@ -671,7 +671,7 @@ Some people prefer having a slightly higher dose than the lowest possible levels
 ## Blood Testing
 {: #blood-testing}
 
-![](../../assets/by-article/self-managing-transfeminine-hrt/blood%20test.jpg)
+![](../../assets/by-article/self-managing-transfeminine-hrt/blood-test-tubes.webp)
 
 This is the most important portion of *safe* self-management. While it may be possible for you to safely consume estradiol and anti-androgens if you get them from a reputable source, you’ll need some knowledge of your own E and T levels before adjusting your dosage (and knowing the levels that are suitable for you).
 
@@ -811,12 +811,12 @@ IM injection: 1in (25 mm) or 1.5in (38 mm), 21~27G.
 <div class="columns">
 <div class="column" markdown="1">
 
-![](../../assets/by-article/transfeminine-hrt/Pasted%20image%2020261230152055%201.png)
+![](../../assets/by-article/transfeminine-hrt/subcutaneous-injection-sites.png)
 
 </div>
 <div class="column" markdown="1">
 
-![](../../assets/by-article/transfeminine-hrt/Pasted%20image%2020261230152055%202.png)
+![](../../assets/by-article/transfeminine-hrt/intramuscular-injection-sites.png)
 
 </div>
 </div>
