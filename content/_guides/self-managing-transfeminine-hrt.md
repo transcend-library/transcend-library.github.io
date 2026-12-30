@@ -903,7 +903,13 @@ The Ukraine war means that Lena, who had reliably supplied injectable estradiol 
 
 Do your homework before purchase; look at what others have said in their reviews, speak to the community, and read what the supplier says with regard to the source of their raws (the powder formulation that is mixed into a solvent to form an injectable).
 
-An organisation focused on harm reduction has begun testing samples for their purity; you can take a look at [their results](https://transharmreduction.org/hrt-testing). Still, they are largely based in Europe and the UK and may not have tested sources that are closer to home.
+There are organisations focused on harm reduction that have begun collating test results or testing samples from homebrewers for their purity: 
+
+- [transharmreduction.org](https://transharmreduction.org/)
+- [exogenous.fun/results](https://exogenous.fun/results)
+- [Artemis Research Group](https://artemisresearch.cc/public-results)
+
+Still, these groups and people are largely based in Europe and the UK and may not have tested sources that are closer to home.
 
 </div>
 </aside>

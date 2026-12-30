@@ -94,6 +94,26 @@ figure.image a:hover { background: none; }
 .formula math { font-family: 'Latin Modern Math', 'STIX Two Math', 'Cambria Math', math; font-size: 1.35em; margin: 8px 0; }
 .formula p { margin: 0; }
 
+/* Flowcharts built in HTML: boxes and labels are placed on a fixed-size canvas over SVG lines.
+   Narrow screens scroll sideways. .flow-text is the same chart in words, for screen readers. */
+.flowchart { --flow: var(--text-color); position: relative; margin: 0 0 15px; overflow-x: auto; }
+.flowchart:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.flow-canvas { position: relative; width: 692px; height: 764px; margin: 0 auto; font-family: 'Inter', system-ui, sans-serif; line-height: 1.3; }
+.flow-canvas svg { position: absolute; inset: 0; max-width: none; }
+.flow-yes { --flow: light-dark(#1b7a35, #7ddc93); }
+.flow-enlist { --flow: light-dark(#c0263a, #ff8f9c); }
+.flow-rare { --flow: light-dark(#a8500b, #ffb270); }
+.flow-note { --flow: light-dark(#1a6a80, #74D7EC); }
+.flow-line { fill: none; stroke: var(--flow); stroke-width: 2; }
+.flow-dashed { stroke-dasharray: 6 4; }
+.flow-head path { fill: var(--flow); }
+.flow-node, .flow-label { position: absolute; box-sizing: border-box; text-align: center; }
+.flow-node { display: flex; align-items: center; justify-content: center; padding: 4px 8px; border: 2px solid var(--flow); background: var(--background-color); font-size: 13px; }
+.flow-label { color: var(--flow); font-size: 12px; }
+.flow-left { text-align: left; }
+.flow-right { text-align: right; }
+.flow-text { position: absolute; width: 1px; height: 1px; margin: 0; padding: 0; overflow: hidden; clip-path: inset(50%); }
+
 /* Zoom: hover hint on the page, click opens the lightbox (nav.js) */
 img.zoomable { cursor: zoom-in; transition: transform 0.2s ease, box-shadow 0.2s ease; }
 img.zoomable:hover, img.zoomable:focus-visible { transform: scale(1.015); box-shadow: 4px 4px 0 var(--accent); }
