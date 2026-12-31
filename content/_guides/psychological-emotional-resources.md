@@ -2,6 +2,7 @@
 layout: guide
 converter: keep   # hand-edited: _tools/notion2jekyll.py will not overwrite this file
 title: "The psychological and emotional resource guide"
+colour: purple   # pink, blue or purple: the title line, links and guide card
 nav_title: "Psychological and emotional resources"
 order: 7
 nav_group: 2
@@ -27,19 +28,7 @@ Suggest edits in #library-suggestions and reach out to a librarian for changes i
 
 <u><strong>Table of contents</strong></u>
 
-<nav class="toc" aria-label="Contents" markdown="1">
-
-- [Introduction](#introduction)
-  - [Psychiatry, psychology, counselling and psychotherapy](#types-of-care)
-  - [The type of support you need](#the-type-of-support-you-need)
-- [Psychological medicine in public healthcare](#public-healthcare)
-- [Psychological medicine in private healthcare](#private-healthcare)
-  - [List of private psychiatrists that you can seek](#private-psychiatrists)
-- [Counselling and psychotherapy](#counselling-and-psychotherapy)
-  - [Best practices for counselling](#best-practices-for-counselling)
-  - [List of providers for counselling and psychotherapy](#counselling-providers)
-
-</nav>
+<nav class="toc" aria-label="Contents"></nav>
 
 </div>
 </aside>

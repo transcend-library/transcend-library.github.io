@@ -2,6 +2,7 @@
 layout: guide
 converter: keep   # hand-edited: _tools/notion2jekyll.py will not overwrite this file
 title: "the guide to gender-affirming healthcare in Singapore"
+colour: pink   # pink, blue or purple: the title line, links and guide card
 nav_title: "Trans healthcare (21+)"
 order: 1
 nav_group: 1
@@ -29,28 +30,6 @@ Suggest edits in #library-suggestions and reach out to a librarian for changes i
 
 <nav class="toc" aria-label="Contents" markdown="1">
 
-- [Introduction](#introduction)
-- [A summary of the public and private routes to gender-affirming healthcare](#public-and-private-routes)
-  - [The basic process](#the-basic-process)
-    - [Being referred from the polyclinic](#being-referred-from-the-polyclinic)
-  - [Accessing gender-affirming HRT across all known routes](#accessing-hrt)
-    - [The CGH route](#the-cgh-route)
-    - [The NUH route](#the-nuh-route)
-    - [The route from IMH](#the-route-from-imh)
-    - [Other places to get gender-affirming care](#other-places-to-get-gender-affirming-care)
-    - [Private routes](#private-routes)
-- [What gender-affirming healthcare can do for you](#what-healthcare-can-do)
-  - [What the public healthcare system can do in self-reflection and discovery](#self-reflection-and-discovery)
-  - [What the public healthcare system can do in social transition](#social-transition)
-  - [What gender-affirming hormone therapy (or HRT) can do for you](#what-hrt-can-do)
-- [Components of gender-affirming healthcare](#components)
-  - [Endocrinology](#endocrinology)
-    - [What to expect at your first visit with the endocrinologist](#first-endocrinologist-visit)
-  - [Psychological medicine](#psychological-medicine)
-    - [Having a first visit be at a psychiatrist/psychologist](#first-psychiatrist-visit)
-    - [Psychiatry evaluation](#psychiatry-evaluation)
-    - [Psychology evaluation](#psychology-evaluation)
-  - [Private psychological assessments](#private-psychological-assessments)
 - [Gender-affirming care for minors]({{site.baseurl}}/guide/gender-affirming-healthcare/below-21/)
   - [Through the private healthcare route]({{site.baseurl}}/guide/gender-affirming-healthcare/below-21/#getting-assessed)
   - [Through the public healthcare route]({{site.baseurl}}/guide/gender-affirming-healthcare/below-21/#between-18-and-20)
@@ -445,7 +424,7 @@ A private psychological assessment through the private psychiatrists should be u
 It is possible, at some gender-affirming GP clinics, to get HRT. An example of this would be Dr Pereira’s practice at [Pulse Clinic](https://www.pulse-clinic.com.sg/hormone-replacement-therapy-trans).
 
 ## Gender-affirming care for those under 21
-{: #under-21}
+{: #under-21 .no_toc}
 
 This section now has its own page: **[Gender-affirming care for those under 21 →]({{site.baseurl}}/guide/gender-affirming-healthcare/below-21/)**
 

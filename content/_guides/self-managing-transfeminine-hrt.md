@@ -2,6 +2,7 @@
 layout: guide
 converter: keep
 title: A guide to self-managing transfeminine HRT
+colour: pink   # pink, blue or purple: the title line, links and guide card
 nav_title: Self-managing transfem HRT
 order: 10
 nav_group: 3
@@ -41,52 +42,7 @@ We generally recommend diyhrt.info as a trusted, actively maintained, and prefer
 
 <u><strong>Table of contents</strong></u>
 
-<nav class="toc" aria-label="Contents" markdown="1">
-
-- [HRT 101](#what-is-hrt)
-- [A note on safe transition](#safe-transition)
-- [Accessing prescribed and self-administered HRT](#accessing-hrt)
-  - [Homebrewed vs pharmaceutical grade](#homebrewed-vs-pharmaceutical-grade)
-- [What forms of estradiol are there?](#forms-of-estradiol)
-  - [Side effects and risks of HRT](#side-effects)
-  - [Pills](#pills)
-  - [Transdermal (patches, gels, sprays and creams)](#transdermal)
-  - [Injections](#injections)
-  - [Pellets](#pellets)
-- [What are the different types of antiandrogens?](#types-of-antiandrogens)
-  - [Spironolactone](#spironolactone)
-  - [Cyproterone acetate](#cyproterone-acetate)
-  - [Bicalutamide](#bicalutamide)
-  - [GnRH agonists and antagonists](#gnrh)
-  - [Estradiol monotherapy](#estradiol-monotherapy)
-- [Dosing](#dosing)
-  - [Before you start](#dosing-note)
-  - [Estradiol](#dosing-estradiol)
-  - [Antiandrogens](#dosing-anti-androgen)
-  - [Injections (monotherapy)](#dosing-injections)
-- [Blood testing](#blood-testing)
-  - [Getting blood tests](#getting-blood-tests)
-  - [Which tests to get](#which-blood-tests)
-- [How to self-administer injections](#self-administering-injections)
-  - [Needle sizes](#needle-sizes)
-  - [Injection sites](#injection-sites)
-  - [Fixed needles](#fixed-needles)
-  - [Sharps disposal](#sharps-disposal)
-- [Sourcing](#sourcing)
-  - [Before you buy](#sourcing-before)
-  - [When you buy](#sourcing-when)
-  - [Estrogen](#sourcing-estrogen)
-  - [Antiandrogens](#sourcing-anti-androgens)
-  - [Progesterone](#progesterone)
-- [Frequently asked questions](#faq)
-  - [Why are the recommended estradiol levels so low?](#faq-low-dosages)
-  - [How can I know my T levels without a blood test?](#faq-knowing-t-levels)
-  - [What can I do about irritation from injections?](#faq-irritation)
-  - [Is weight cycling worth it?](#faq-weight-cycling)
-  - [Will self-managed HRT affect psychiatrist evaluations?](#faq-psychiatrist)
-  - [Can I experiment while self-managing?](#faq-experimenting)
-
-</nav>
+<nav class="toc" aria-label="Contents"></nav>
 
 </div>
 </aside>
@@ -111,7 +67,7 @@ In this guide, you will see the terms **estradiol** and **estrogen** used interc
 If you're not familiar with transfeminine HRT, [we have more here on our guide.](/guide/transfeminine-hrt/)
 
 ## a note on safe transition
-{: #safe-transition}
+{: #safe-transition data-toc="A note on safe transition"}
 
 If you’re just starting out and you have access to a polyclinic or a gender clinic, we heavily recommend that you begin on the route of getting to a gender clinic as soon as you can. This is because the most reliable way to maintain and ensure supply for HRT is to go to a hospital or GP. 
 
@@ -155,7 +111,7 @@ In some countries, HRT medications are sold over the counter without the need fo
 For most people, **self-administered HRT most commonly entails buying legitimate pharmaceutical-grade medications from foreign companies located in countries that permit the sale of medications internationally.** The idea of bathtub homebrews are a myth! 
 
 #### Homebrewed vs Pharmaceutical Grade?
-{: #homebrewed-vs-pharmaceutical-grade}
+{: #homebrewed-vs-pharmaceutical-grade data-toc="Homebrewed vs pharmaceutical grade"}
 
 **Homebrewed** — Refers to **HRT produced by individuals, by sourcing raw estradiol ester/medication/etc powder and compounding the medication themselves.** They do not synthesize (create from scratch) hormones. While the concept sounds scary, there are some well-respected members of the community that produce high-quality and safe HRT medications. Many homebrew vendors also have third-party testing for their products. However, homebrew will always carry more inherent risk with contamination, customs, or other delays, so keep this in mind. Homebrew vendors may also sometimes experience shipping delays and fulfillment issues.
 
@@ -177,7 +133,7 @@ It’s up to your own risk tolerance as well as personal preference whether to o
 ## What forms of estradiol are there?
 {: #forms-of-estradiol}
 
-<aside class="callout callout-pink" id="side-effects">
+<aside class="callout callout-pink" id="side-effects" data-toc="Side effects and risks of HRT">
 <div class="callout-icon" aria-hidden="true">⚠️</div>
 <div class="callout-body" markdown="1">
 
@@ -219,12 +175,12 @@ The difference in potency is due to differences in molecular weight. The differe
 **Avoid non-bioidentical estrogens** such as CEEs (Conjugated Equine Estrogens, e.g. brand name "Premarin") or Ethinylestradiol (EE). These carry elevated thrombosis (blood clot) risks compared to bioidentical estrogens.
 
 ### Methods of Pill Administration — Oral
-{: #oral}
+{: #oral .no_toc}
 
 Oral intake is simply swallowing your pills. Usually twice per day in ~12 hour intervals. Results in more stable levels versus sublingual/buccal administration.
 
 ### Methods of Pill Administration — Sublingual & Buccal
-{: #sublingual-buccal}
+{: #sublingual-buccal .no_toc}
 
 Sublingual intake refers to placing a tablet under the tongue and letting it dissolve, and buccal intake refers to placing a tablet between your gum and the inside of your cheek to dissolve. These two administration methods are interchangeable and have essentially the same results.
 
@@ -235,7 +191,7 @@ When doing sublingual/buccal administration, try not to swallow your saliva whil
 Although sublingual/buccal administration increases the bioavailability of estradiol in an estrogen pill, **this does not mean sublingual/buccal is better than oral administration (with proper dosing)** — all three administration methods work for feminising HRT. Whether you choose one or the other depends on whether it works for your body, whether the timing for sublingual/buccal administration is too cumbersome for your schedule, etc.
 
 ### Side effects and risks
-{: #side-effects-pills}
+{: #side-effects-pills .no_toc}
 
 Like all forms of estrogen, pills increase your risk of blood clots (thrombosis), including serious conditions such as deep vein thrombosis and pulmonary embolism. The absolute risk is still very low, and is essentially comparable to that of cis women if you take a modest HRT regimen. Higher estradiol levels mean a higher blood clot risk.
 
@@ -257,21 +213,21 @@ For more reading, see "Safety and Tolerability" in Transfeminine Science's [arti
 </article>
 
 <article class="db-card" markdown="1">
-<h2 class="db-card-title" id="transdermal">Transdermal (patches/gels/etc)</h2>
+<h2 class="db-card-title" id="transdermal" data-toc="Transdermal (patches, gels, sprays and creams)">Transdermal (patches/gels/etc)</h2>
 
 ![](../../assets/by-article/self-managing-transfeminine-hrt/patches.jpeg)
 
 Transdermal (estradiol applied to the skin) comes in forms like gels, patches, sprays/solutions, etc. 
 
 ### Patches
-{: #patches}
+{: #patches .no_toc}
 
 **Patches** are typically switched out once to twice a week and are designed to give out a set dose of estradiol every day. Usually applied to the lower stomach or upper buttocks. Note that it may be very difficult and expensive to acquire patches from any self-administered HRT sources.
 
 They usually cost about 24 SGD a month when prescribed, or 286 SGD a year, excluding anti-androgens.
 
 ### Gels
-{: #gels}
+{: #gels .no_toc}
 
 Prescribed **gels** typically come in packets or in a pump that dispenses a set amount each time. Estradiol gels are compounded in an alcohol base to increase absorption. Usually applied to the skin once per day.
 
@@ -280,19 +236,19 @@ Squeeze tube style gels that aren’t properly dosed are **not recommended** due
 If you purchase gels from the grey market, they usually cost about 28 to 50 SGD a month, or 335 to 600 SGD a year.
 
 ### Solutions/Sprays
-{: #solutions-sprays}
+{: #solutions-sprays .no_toc}
 
 **Solutions/Sprays** are usually sold from homebrewers, containing estradiol in an alcohol-based solution that is applied to the skin, usually in a spray-style bottle.
 
 ### Creams
-{: #creams}
+{: #creams .no_toc}
 
 **Estrogen creams** are not very relevant to transfeminine people because of the low absorption rate into the bloodstream and the difficulty of accurate dosing.
 
 Premarin 14g cream is available in Singapore for SGD 55. It's worth noting that as mentioned previously Premarin (conjugated estrogens) is not recommended for HRT due to higher thrombosis (blood clot) risks compared to bioidentical estrogens.
 
 ### Side effects and risks
-{: #side-effects-transdermal}
+{: #side-effects-transdermal .no_toc}
 
 Like all forms of estrogen, transdermal estradiol increases your risk of blood clots (thrombosis), including serious conditions such as deep vein thrombosis and pulmonary embolism. The absolute risk is still very low, and is essentially comparable to that of cis women if you take a modest HRT regimen. Higher estradiol levels mean a higher blood clot risk.
 
@@ -343,7 +299,7 @@ Detailed information on estradiol injection dosing can be found in the [Dosing](
 Valerate is sometimes prescribed by doctors, with cypionate being occasionally prescribed. Cypionate, enanthate and undecylate are most commonly sold by homebrew estrogen sellers.
 
 ### Side effects and risks
-{: #side-effects-injections}
+{: #side-effects-injections .no_toc}
 
 Like all forms of estrogen, injections increase your risk of blood clots (thrombosis), including serious conditions such as deep vein thrombosis and pulmonary embolism. The absolute risk is still very low, and is essentially comparable to that of cis women if you take a modest HRT regimen. Higher estradiol levels mean a higher blood clot risk.
 
@@ -367,7 +323,7 @@ They last about 3-6 months. Most doctors that offer pellets compound them to giv
 As far as we know, one local managed to get an estradiol pellet implant (200mg) which lasts around 8 to 9 months.
 
 ### Side effects and risks
-{: #side-effects-pellets}
+{: #side-effects-pellets .no_toc}
 
 Like all forms of estrogen, pellets increase your risk of blood clots (thrombosis), including serious conditions such as deep vein thrombosis and pulmonary embolism. The absolute risk is still very low, and is essentially comparable to that of cis women if you take a modest HRT regimen. Higher estradiol levels mean a higher blood clot risk.
 
@@ -385,7 +341,7 @@ All of these should be swallowed unless stated otherwise.
 <div class="db-cards db-cards-topics db-cards-single" data-filter="off">
 
 <article class="db-card" markdown="1">
-<h2 class="db-card-title" id="spironolactone">Spironolactone (Spiro)</h2>
+<h2 class="db-card-title" id="spironolactone" data-toc="Spironolactone">Spironolactone (Spiro)</h2>
 
 Spironolactone costs around 12 to 24 SGD a month (144 to 288 SGD a year) when prescribed, and around 8 to 30 SGD a month (96 to 360 SGD a year) when self-administered. In Malaysia, 10 tablets cost about 1.50 SGD.
 
@@ -402,7 +358,7 @@ For spironolactone, twice a day dosing in 12 hour intervals is recommended (e.g.
 If you are currently taking spironolactone, and your total testosterone (T) levels are under ~30ng/dL, you can almost certainly stop taking spiro at that point. The estradiol is doing most of the work of suppressing your T.
 
 ### Side effects and risks
-{: #side-effects-spironolactone}
+{: #side-effects-spironolactone .no_toc}
 
 Spironolactone is usually safe. Common side effects include increased thirst, salt cravings and frequent urination, as it is a diuretic (makes your body get rid of water faster). It is also known to reduce blood pressure, which can make it hard for some people to attain erections.
 
@@ -413,7 +369,7 @@ For the vast majority of people though, hyperkalemia is not a relevant concern u
 </article>
 
 <article class="db-card" markdown="1">
-<h2 class="db-card-title" id="cyproterone-acetate">Cyproterone acetate (Cyproterone, Cypro, CPA)</h2>
+<h2 class="db-card-title" id="cyproterone-acetate" data-toc="Cyproterone acetate">Cyproterone acetate (Cyproterone, Cypro, CPA)</h2>
 
 Cyproterone acetate costs around 3 to 6 SGD a month (36 to 72 SGD a year) when prescribed, and around 4 to 8 SGD a month (48 to 96 SGD a year) when self-administered.
 
@@ -424,7 +380,7 @@ As a quick explainer, the half-life of CPA is typically a few days at most, and 
 Keeping under a certain dosage is important, especially considering that cyproterone is usually sold in dosages 4-8 times that of recommended dosages for transfeminine individuals (get a pill cutter!).
 
 ### Side effects and risks
-{: #side-effects-cyproterone-acetate}
+{: #side-effects-cyproterone-acetate .no_toc}
 
 The risks of cyproterone depend heavily on your dose, and are cumulative (they gradually get higher the longer you stay on it).
 
@@ -437,7 +393,7 @@ Despite the relative safety at these doses, ideally you should still get your pr
 </article>
 
 <article class="db-card" markdown="1">
-<h2 class="db-card-title" id="bicalutamide">Bicalutamide (Bica)</h2>
+<h2 class="db-card-title" id="bicalutamide" data-toc="Bicalutamide">Bicalutamide (Bica)</h2>
 
 Self-administered bicalutamide costs about 21 to 65 SGD a month, or 252 to 780 SGD a year.
 
@@ -448,7 +404,7 @@ People tend to report bica preserving penile function, libido and semen volume b
 This is supported by evidence in men who take bicalutamide for the treatment of prostate cancer. Bica tends to preserve sex drive better in this population versus other antiandrogens, which can probably be extrapolated to trans populations. Some people may see this as an unwanted effect.
 
 ### Side effects and risks
-{: #side-effects-bicalutamide}
+{: #side-effects-bicalutamide .no_toc}
 
 Bicalutamide has essentially no common side effects like those of spiro or cypro, and the absolute risk of any severe outcome is extremely low. The rare but serious risks are:
 
@@ -466,7 +422,7 @@ After a year of normal liver function tests, you can stop taking them. These ris
 </article>
 
 <article class="db-card" markdown="1">
-<h2 class="db-card-title" id="gnrh">GnRH Agonists/Antagonists</h2>
+<h2 class="db-card-title" id="gnrh" data-toc="GnRH agonists and antagonists">GnRH Agonists/Antagonists</h2>
 
 This has effectively been banned from the public and private healthcare system if you are under 18. 
 
@@ -477,7 +433,7 @@ Some of the longest lasting forms are not feasible to buy from self-administered
 A GnRH agonist called [buserelin](https://en.wikipedia.org/wiki/Buserelin) can also be found for self-administered HRT, but its administration method can be quite annoying (sprayed into the nostrils 3 times a day).
 
 ### Side effects and risks
-{: #side-effects-gnrh}
+{: #side-effects-gnrh .no_toc}
 
 **GnRH agonists** (such as buserelin) cause a temporary flareup of testosterone when you start taking them for the first time, if you have already gone through a testosterone puberty. To avoid the effects of this, you can take cyproterone or bicalutamide for the first 3 weeks of use. You can also double the recommended dose of buserelin during the first week (see [Dosing](#dosing)).
 
@@ -486,7 +442,7 @@ A GnRH agonist called [buserelin](https://en.wikipedia.org/wiki/Buserelin) can a
 </article>
 
 <article class="db-card" markdown="1">
-<h2 class="db-card-title" id="estradiol-monotherapy">Estradiol Monotherapy</h2>
+<h2 class="db-card-title" id="estradiol-monotherapy" data-toc="Estradiol monotherapy">Estradiol Monotherapy</h2>
 
 Self-administered estradiol monotherapy costs about 12 to 32 SGD a month, or 120 to 384 SGD a year.
 
@@ -513,53 +469,57 @@ The vast majority of people on a decent estradiol injection monotherapy regimen 
 <center><i>shh... this won't hurt a bit</i></center>
 
 ### Note on HRT Dosing
-{: #dosing-note}
+{: #dosing-note data-toc="Before you start"}
 
 #### If you're on any regimen
+{: .no_toc}
 
 There’s no strong evidence that starting with a low estradiol dose and slowly increasing it is better than starting at a moderate dose. Some anecdotes suggest it may improve breast development or feminization, but these claims lack clinical support. While generally not harmful, lower starting doses may make testosterone suppression more difficult. You can experiment if you choose.
 
 #### For regimens with antiandrogens
+{: .no_toc}
 
 There is usually no reason to start HRT on a lower than standard dose of antiandrogen; you should go directly onto a typical dose of antiandrogen and adjust accordingly if needed.
 
 #### If you're using oral or sublingual/buccal estradiol
+{: .no_toc}
 
 To dose pills accurately, you may need a pill cutter, which you can find on Amazon, Shopee or at most pharmacies. Check your HRT pill type to see how it should be split to match your dose. For example, if you take 2 mg of estradiol three times a day but only have 4 mg pills, you’ll need to cut each pill in half.  
 
 #### Important notes for all
+{: .no_toc}
 
 - Keep some record of your self-managed dosages that you can show to a doctor once you see one. 
 - If you are comparing different forms of estradiol, take a look at dosage equivalence in this [Transfeminine Science article](https://transfemscience.org/articles/e2-equivalent-doses/). Determining your dosages will also help you work out how much supply you need.
 
 ### Estradiol Dosing
-{: #dosing-estradiol}
+{: #dosing-estradiol data-toc="Estradiol"}
 
 <div class="db-cards db-cards-topics db-cards-single db-cards-grid" data-filter="off">
 
 <article class="db-card" markdown="1">
-<h4 class="db-card-title" id="dosing-oral">Oral</h4>
+<h4 class="db-card-title no_toc" id="dosing-oral">Oral</h4>
 
 **2~3x 2mg tablets daily** (estradiol hemihydrate or estradiol valerate). To be taken with anti-androgen.
 
 </article>
 
 <article class="db-card" markdown="1">
-<h4 class="db-card-title" id="dosing-patches">Patches</h4>
+<h4 class="db-card-title no_toc" id="dosing-patches">Patches</h4>
 
 **100mcg or 200mcg patches changed twice weekly.** To be taken with anti-androgen.
 
 </article>
 
 <article class="db-card" markdown="1">
-<h4 class="db-card-title" id="dosing-gel">Gel</h4>
+<h4 class="db-card-title no_toc" id="dosing-gel">Gel</h4>
 
 **1x 4mg daily.** To be taken with anti-androgen.
 
 </article>
 
 <article class="db-card db-card-wide" markdown="1">
-<h4 class="db-card-title" id="dosing-sublingual">Sublingual/buccal</h4>
+<h4 class="db-card-title no_toc" id="dosing-sublingual">Sublingual/buccal</h4>
 
 **3x 1mg tablets daily** (or 1mg half cut from 2mg tablet, estradiol hemihydrate or estradiol valerate).
 
@@ -572,12 +532,12 @@ Due to the short half-life of the sublingual/buccal administration method, spaci
 </div>
 
 ### Anti-androgen Dosing
-{: #dosing-anti-androgen}
+{: #dosing-anti-androgen data-toc="Antiandrogens"}
 
 <div class="db-cards db-cards-topics db-cards-single db-cards-grid" data-filter="off">
 
 <article class="db-card" markdown="1">
-<h4 class="db-card-title" id="dosing-cyproterone">Cyproterone acetate</h4>
+<h4 class="db-card-title no_toc" id="dosing-cyproterone">Cyproterone acetate</h4>
 
 **1x 12.5mg** (1 quarter cut from a 50mg tablet) **every 2 days,**  
 alternatively, **1x 25mg** (1 quarter cut from a 100mg tablet) **every 4 days.**
@@ -585,7 +545,7 @@ alternatively, **1x 25mg** (1 quarter cut from a 100mg tablet) **every 4 days.**
 </article>
 
 <article class="db-card" markdown="1">
-<h4 class="db-card-title" id="dosing-bicalutamide">Bicalutamide</h4>
+<h4 class="db-card-title no_toc" id="dosing-bicalutamide">Bicalutamide</h4>
 
 **1x 25mg or 50mg daily**.  
 For those with high T levels, a higher dose of bicalutamide e.g. 100mg daily is advisable.
@@ -595,7 +555,7 @@ For those with high T levels, a higher dose of bicalutamide e.g. 100mg daily is 
 </div>
 
 ### Monotherapy Injections Dosing
-{: #dosing-injections}
+{: #dosing-injections data-toc="Injections (monotherapy)"}
 
 The following dosages will additionally have an injection volume appended, assuming the 40mg/mL vial concentration most commonly found in grey market sources. If your vial happens to be 20mg/mL (as with some local private healthcare sources), multiply the injection volume by 2.
 
@@ -616,7 +576,7 @@ Generally you can find injection volume from dose and concentration using this f
 <div class="db-cards db-cards-topics db-cards-single db-cards-grid" data-filter="off">
 
 <article class="db-card" markdown="1">
-<h4 class="db-card-title" id="dosing-ev">Estradiol Valerate (EV)</h4>
+<h4 class="db-card-title no_toc" id="dosing-ev">Estradiol Valerate (EV)</h4>
 
 The recommended dosage is  **4mg** (0.1mL for 40mg/mL) **every 5 days**,  
 alternatively **5mg every week** (7 days).
@@ -624,7 +584,7 @@ alternatively **5mg every week** (7 days).
 </article>
 
 <article class="db-card" markdown="1">
-<h4 class="db-card-title" id="dosing-een">Estradiol Enanthate (EEn)</h4>
+<h4 class="db-card-title no_toc" id="dosing-een">Estradiol Enanthate (EEn)</h4>
 
 The recommended dosage is  **4mg** (0.1mL for 40mg/mL) **every 7 days**,  
 alternatively **7mg** (0.175mL, ~0.18mL for 40mg/mL) **every 10 days**.
@@ -632,14 +592,14 @@ alternatively **7mg** (0.175mL, ~0.18mL for 40mg/mL) **every 10 days**.
 </article>
 
 <article class="db-card" markdown="1">
-<h4 class="db-card-title" id="dosing-ec">Estradiol Cypionate (EC)</h4>
+<h4 class="db-card-title no_toc" id="dosing-ec">Estradiol Cypionate (EC)</h4>
 
 The recommended dosage is **4mg** (0.1mL for 40mg/mL) **every 7 days**.
 
 </article>
 
 <article class="db-card db-card-wide" markdown="1">
-<h4 class="db-card-title" id="dosing-eun">Estradiol Undecylate (EUn)</h4>
+<h4 class="db-card-title no_toc" id="dosing-eun">Estradiol Undecylate (EUn)</h4>
 
 Because estradiol undecylate takes longer to accumulate in the body, it's recommended to take an initial loading dose (first dose only) double the standard dose to reach stable levels more quickly. For example, if your intended dose is 8mg every 14 days, your initial loading dose may be 16mg.
 
@@ -669,7 +629,7 @@ Ideally you should be aiming for the lowest possible estradiol levels (that are 
 Some people prefer having a slightly higher dose than the lowest possible levels.
 
 ## Blood Testing
-{: #blood-testing}
+{: #blood-testing data-toc="Blood testing"}
 
 ![](../../assets/by-article/self-managing-transfeminine-hrt/blood-test-tubes.webp)
 
@@ -708,7 +668,7 @@ Here's a quick list of the necessary/optional blood tests for each HRT regimen:
 <div class="db-cards db-cards-topics db-cards-single db-cards-grid" data-filter="off">
 
 <article class="db-card" markdown="1">
-<h3 class="db-card-title" id="blood-tests-monotherapy">Estradiol monotherapy (including injections, pills, etc.)</h3>
+<h3 class="db-card-title no_toc" id="blood-tests-monotherapy">Estradiol monotherapy (including injections, pills, etc.)</h3>
 
 **Critical every time:** E2, T
 
@@ -719,7 +679,7 @@ Here's a quick list of the necessary/optional blood tests for each HRT regimen:
 </article>
 
 <article class="db-card" markdown="1">
-<h3 class="db-card-title" id="blood-tests-cyproterone">Estradiol + cyproterone acetate</h3>
+<h3 class="db-card-title no_toc" id="blood-tests-cyproterone">Estradiol + cyproterone acetate</h3>
 
 **Critical every time:** E2, T, PRL (prolactin)
 
@@ -730,7 +690,7 @@ Here's a quick list of the necessary/optional blood tests for each HRT regimen:
 </article>
 
 <article class="db-card" markdown="1">
-<h3 class="db-card-title" id="blood-tests-spironolactone">Estradiol + spironolactone</h3>
+<h3 class="db-card-title no_toc" id="blood-tests-spironolactone">Estradiol + spironolactone</h3>
 
 **Critical every time:** E2, T, (for those with preexisting kidney or electrolyte balance issues) potassium
 
@@ -741,7 +701,7 @@ Here's a quick list of the necessary/optional blood tests for each HRT regimen:
 </article>
 
 <article class="db-card db-card-wide" markdown="1">
-<h3 class="db-card-title" id="blood-tests-bicalutamide">Estradiol + bicalutamide</h3>
+<h3 class="db-card-title no_toc" id="blood-tests-bicalutamide">Estradiol + bicalutamide</h3>
 
 **Critical every time:** E2, T, LFT (aka AST + ALT)
 
@@ -752,7 +712,7 @@ It is vital to test LFTs one month and three months into this regimen, and addit
 </article>
 
 <article class="db-card db-card-wide" markdown="1">
-<h3 class="db-card-title" id="blood-tests-hair-loss">Hair loss despite HRT</h3>
+<h3 class="db-card-title no_toc" id="blood-tests-hair-loss">Hair loss despite HRT</h3>
 
 **From most to least useful:** T, E2, FBC, T4, TSH, iron, vitamin B12, folate, HIV 1 & 2 antibodies, DHT, cortisol, fasting glucose or A1C
 
@@ -765,7 +725,7 @@ Here are the levels to aim for in your results:
 <div class="db-cards db-cards-topics db-cards-single db-cards-grid" data-filter="off">
 
 <article class="db-card" markdown="1">
-<h3 class="db-card-title" id="blood-levels-e2">E2 (estradiol)</h3>
+<h3 class="db-card-title no_toc" id="blood-levels-e2">E2 (estradiol)</h3>
 
 For E2, trough should be above around 370pmol/L.
 
@@ -774,7 +734,7 @@ There is no additional benefit beyond this point — you will not feminise bette
 </article>
 
 <article class="db-card" markdown="1">
-<h3 class="db-card-title" id="blood-levels-t">T (total testosterone)</h3>
+<h3 class="db-card-title no_toc" id="blood-levels-t">T (total testosterone)</h3>
 
 For T, trough should be below 1.7nmol/L. Particularly low T levels beyond this point are not of concern.
 
@@ -790,7 +750,7 @@ There are two methods for an E injection, subcutaneous injection (subq) — into
 Generally, subq injections allow for thinner, shorter needles to be used (this includes allowing the use of fixed-needle syringes, such as insulin syringes), while IM injections require thicker, longer needles to be used.
 
 ### Needle Sizes
-{: #needle-sizes}
+{: #needle-sizes data-toc="Needle sizes"}
 
 The thinness/thickness of a needle is represented using needle gauge, whereby the bigger the number, the thinner the needle (e.g. a 27G needle is thicker than a 29G needle).
 
@@ -824,7 +784,7 @@ IM injection: 1in (25 mm) or 1.5in (38 mm), 21~27G.
 If you prefer following a tutorial video, you can find those for both subq and IM injections in Plume's [guide to self-injecting hormones](https://support.getplume.co/support/solutions/articles/72000544742-all-about-injections).
 
 ### re: Fixed Needles
-{: #fixed-needles}
+{: #fixed-needles data-toc="Fixed needles"}
 
 Besides the separated syringes and needles (luer lock or luer slip) that can be found in local pharmacies, there are also fixed needles available which have the advantage of making the injection process less complicated.
 
@@ -842,7 +802,7 @@ More details available in this infographic:
 Using detachable needles (i.e. separated syringes and needles) can be helpful for those taking a formulation with a thicker carrier oil e.g. castor for the purposes of making drawing the solution faster (though for reference, with 27G it takes around 1 minute to at most 2 minutes (rough estimates) to draw a dose from castor oil). 23G or thinner needles are recommended to minimise risk of vial coring.
 
 ### Sharps Disposal
-{: #sharps-disposal}
+{: #sharps-disposal data-toc="Sharps disposal"}
 
 Dispose of your syringes and needles in a dedicated sharps container. You can buy sharps bins online, or if you prefer, a hard plastic container such as a used detergent bottle (so long as it is thick-walled and puncture-proof) can be used. Once your sharps container is full, you can take it to the pharmacy to have it disposed of safely.
 
@@ -872,7 +832,7 @@ Ensure that you are personally safe and able to pay for and receive the package.
 Most sources will have a discreet way of packaging your delivery. Some places do opt for the flamboyant packaging route (like Otokonoko) but those are often niche and will have an option for discreet packaging.
 
 ### Estrogen Medications
-{: #sourcing-estrogen}
+{: #sourcing-estrogen data-toc="Estrogen"}
 
 In person, you can buy Progynova (estradiol valerate 2mg) tablets and gel from JB mall pharmacies (e.g. Curing Pharmacy and Watsons). Due to local laws, they are only allowed to sell you 3 months’ worth of medication per visit, but you can go to multiple pharmacies during your trip (at your own risk with customs).
 
@@ -915,7 +875,7 @@ Still, these groups and people are largely based in Europe and the UK and may no
 </aside>
 
 ### Anti-Androgens
-{: #sourcing-anti-androgens}
+{: #sourcing-anti-androgens data-toc="Antiandrogens"}
 
 You can get spironolactone in Malaysian pharmacies.
 
@@ -936,19 +896,19 @@ In some Malaysian pharmacies, progesterone (under the brand name Utrogestan) is 
 
 You can also buy it from Favskinhouse, which can be shipped in fake boxes (for example, my box was cut up and shipped in a pill bottle).
 ## Frequently Asked Questions
-{: #faq}
+{: #faq data-toc="Frequently asked questions"}
 
 <div class="db-cards db-cards-topics db-cards-single" data-filter="off">
 
 <article class="db-card" markdown="1">
-<h3 class="db-card-title" id="faq-low-dosages">Why do you recommend such low estradiol dosages/levels?</h3>
+<h3 class="db-card-title" id="faq-low-dosages" data-toc="Why are the recommended estradiol levels so low?">Why do you recommend such low estradiol dosages/levels?</h3>
 
 There’s no clinical evidence that higher estradiol levels result in better breast development/feminization or a quicker transition. The main factor that determines how quickly breast growth or feminization occurs is adequate suppression of testosterone.
 
 </article>
 
 <article class="db-card" markdown="1">
-<h3 class="db-card-title" id="faq-knowing-t-levels">What’s the best way of knowing my T levels if I can’t get a blood test done?</h3>
+<h3 class="db-card-title" id="faq-knowing-t-levels" data-toc="How can I know my T levels without a blood test?">What’s the best way of knowing my T levels if I can’t get a blood test done?</h3>
 
 <aside class="callout callout-pink">
 <div class="callout-icon" aria-hidden="true">⚠️</div>
@@ -990,7 +950,7 @@ Sources:
 </article>
 
 <article class="db-card" markdown="1">
-<h3 class="db-card-title" id="faq-irritation">I have irritation from my subcutaneous injections. What can I do?</h3>
+<h3 class="db-card-title" id="faq-irritation" data-toc="What can I do about irritation from injections?">I have irritation from my subcutaneous injections. What can I do?</h3>
 
 Irritation from subcutaneous injections is common. This can look like a bump, redness, minor swelling, and the site being warm or itchy. For some people these symptoms can last for several weeks. There are ways to reduce this or prevent it from happening.
 
@@ -1024,7 +984,7 @@ Things you can do to try to reduce irritation:
 </article>
 
 <article class="db-card" markdown="1">
-<h3 class="db-card-title" id="faq-weight-cycling">Is weight cycling real/worth it?</h3>
+<h3 class="db-card-title" id="faq-weight-cycling" data-toc="Is weight cycling worth it?">Is weight cycling real/worth it?</h3>
 
 <aside class="callout callout-pink">
 <div class="callout-icon" aria-hidden="true">⚠️</div>
@@ -1052,7 +1012,7 @@ Sources:
 </article>
 
 <article class="db-card" markdown="1">
-<h3 class="db-card-title" id="faq-psychiatrist">Will self-managed HRT affect your psychiatrist evaluations?</h3>
+<h3 class="db-card-title" id="faq-psychiatrist" data-toc="Will self-managed HRT affect psychiatrist evaluations?">Will self-managed HRT affect your psychiatrist evaluations?</h3>
 
 There is no evidence that self-managed HRT will affect your chances of being formally diagnosed with gender dysphoria. To some extent, if you are feeling comfort in transitioning, the psychiatrist can see this as definitive proof that you do indeed have GD.
 
@@ -1063,7 +1023,7 @@ This isn’t to say that if you don’t take self-managed HRT you won’t be dia
 </article>
 
 <article class="db-card" markdown="1">
-<h3 class="db-card-title" id="faq-experimenting">Can I experiment while self-managing HRT?</h3>
+<h3 class="db-card-title" id="faq-experimenting" data-toc="Can I experiment while self-managing?">Can I experiment while self-managing HRT?</h3>
 
 Irreversible changes to your body will not happen until more than 3 months into taking HRT, so experimentation is partly possible. Do understand, however, that you may experience some hormonal flux if you stop from a fairly high dose. This may lead to some adverse effects, like thoughts of self-harm and lethargy, amongst others.
 

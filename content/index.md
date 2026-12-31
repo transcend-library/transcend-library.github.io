@@ -1,6 +1,7 @@
 ---
 layout: page
 permalink: /
+colour: pink   # pink, blue or purple: links and highlights
 ---
 
 {% include home-cover.html %}

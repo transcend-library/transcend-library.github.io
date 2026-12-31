@@ -2,6 +2,7 @@
 layout: guide
 converter: keep
 title: Transfeminine guide to HRT
+colour: pink   # pink, blue or purple: the title line, links and guide card
 nav_title: Transfem HRT
 order: 2
 nav_group: 1
@@ -29,15 +30,7 @@ Most of this article is adapted from the [/HRTGen/ image]({{site.baseurl}}/asset
 
 <u><strong>Table of contents</strong></u>
 
-<nav class="toc" aria-label="Contents" markdown="1">
-
-- [An introduction to female hormones](#an-introduction-to-female-hormones)
-  - [Obtaining and administering estrogen, progesterone and anti-androgens in Singapore](#obtaining-hormones)
-  - [Expected changes from transfeminine hormone therapy](#expected-changes)
-  - [Lab tests](#lab-tests)
-  - [Useful links](#useful-links)
-
-</nav>
+<nav class="toc" aria-label="Contents"></nav>
 
 </div>
 </aside>

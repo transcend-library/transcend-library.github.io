@@ -3,6 +3,7 @@ layout: guide
 converter: keep   # hand-edited: _tools/notion2jekyll.py will not overwrite this file
 permalink: /about/
 title: "A note from the librarians"
+colour: pink   # pink, blue or purple: links and highlights
 nav_title: "About"
 order: 0
 cover: "/assets/by-article/about/about-cover.webp"

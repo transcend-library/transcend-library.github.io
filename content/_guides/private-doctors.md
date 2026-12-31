@@ -2,6 +2,7 @@
 layout: guide
 converter: keep
 title: List of private doctors and general practitioners
+colour: purple   # pink, blue or purple: the title line, links and guide card
 nav_title: Private doctors & GPs
 order: 5
 nav_group: 1

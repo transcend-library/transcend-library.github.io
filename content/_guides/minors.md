@@ -4,6 +4,7 @@ converter: keep
 permalink: /guide/gender-affirming-healthcare/below-21/
 parent: gender-affirming-healthcare
 title: Gender-affirming care for those under 21
+colour: pink   # pink, blue or purple: the title line, links and guide card
 nav_title: Trans healthcare (below 21)
 order: 1.5
 nav_group: 1
@@ -35,12 +36,7 @@ Trans youth below 18 are effectively banned from puberty blockers, hormone repla
 
 <u><strong>Table of contents</strong></u>
 
-<nav class="toc" aria-label="Contents" markdown="1">
-
-* Contents
-{:toc}
-
-</nav>
+<nav class="toc" aria-label="Contents"></nav>
 
 </div>
 </aside>

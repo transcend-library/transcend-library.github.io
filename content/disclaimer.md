@@ -1,5 +1,6 @@
 ---
 title: Disclaimer
+colour: pink   # pink, blue or purple: links and highlights
 layout: page
 permalink: /disclaimer/
 ---

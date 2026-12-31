@@ -85,16 +85,24 @@ main ol { padding-left: 2em; }
 .logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text-color); font-family: $logo-font-family; font-weight: 700; font-size: 1.35em; letter-spacing: -0.01em; line-height: 1; }
 .logo img { width: 32px; height: 32px; }
 .logo span {
-  // Gradient wordmark in dark mode only; plain text in light mode, where the
-  // pale stops don't read against Milk. Values come from _colors.scss.
+  // Gradient wordmark in dark mode; plain text in light mode, where the pale stops
+  // don't read against Milk, until hover puts it on a black pill. Values come from _colors.scss.
   // The gradient is twice as wide as the text and drifts across it in a loop.
   background: var(--wordmark-background) 0 0 / 200% 100%;
   animation: wordmark-flow 8s linear infinite;
   -webkit-background-clip: text; background-clip: text;
   -webkit-text-fill-color: var(--wordmark-fill); color: var(--text-color);
   padding-bottom: 0.08em;
+  position: relative;
+  // The pill, drawn outside the text so nothing moves (z-index puts it behind the gradient)
+  &::before { content: ""; position: absolute; z-index: -1; inset: -5px -7px; border-radius: 999px; }
 }
+.logo { isolation: isolate; }
 .logo:hover { background: none; color: var(--text-color); }
+.logo:hover, .logo:focus-visible {
+  --wordmark-background: #{$wordmark-gradient}; --wordmark-fill: transparent;
+  span::before { background: var(--wordmark-pill); }
+}
 @keyframes wordmark-flow { from { background-position: 200% 0; } to { background-position: 0 0; } }
 @media (prefers-reduced-motion: reduce) { .logo span { animation: none; } }
 .menu nav > ul { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; margin: 0; padding: 0; list-style: none; }

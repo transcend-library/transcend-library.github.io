@@ -2,6 +2,7 @@
 layout: guide
 converter: keep   # hand-edited: _tools/notion2jekyll.py will not overwrite this file
 title: "A gender-affirming guide to haircuts in Singapore"
+colour: purple   # pink, blue or purple: the title line, links and guide card
 nav_title: "Haircuts"
 order: 8
 nav_group: 2
@@ -29,18 +30,7 @@ This guide is maintained by the Transcend Library. For updates and suggestions, 
 
 <u><strong>Table of contents</strong></u>
 
-<nav class="toc" aria-label="Contents" markdown="1">
-
-- [Have a view of what you might want](#have-a-view-of-what-you-might-want)
-- [Keep your hair as long as you can (if you want to)](#keep-your-hair-long)
-- [Ask for, and understand, hair care tips](#ask-for-and-understand-hair-care-tips)
-- [Get hair accessories if you’re keeping your hair long](#hair-accessories)
-- [Bring wet wipes in exceptionally humid weather](#bring-wet-wipes)
-- [Places to recommend](#recommended-places)
-- [Places to NOT recommend](#places-to-avoid)
-- [Additional links](#additional-links)
-
-</nav>
+<nav class="toc" aria-label="Contents"></nav>
 
 </div>
 </aside>
@@ -52,7 +42,7 @@ These things technically *also apply* to everyone (cis or trans) to be honest, a
 The stylists recommended here are more conscious of how you want to look gender-wise, and can be trusted to give you something that’s truly gender-affirming, but it might help to follow these steps:
 
 #### 1) Have a view of what you might want!
-{: #have-a-view-of-what-you-might-want}
+{: #have-a-view-of-what-you-might-want data-toc="Have a view of what you might want"}
 
 This is the most important step, and it means having a mood board. Here’s an example of a Pinterest board you can use: [https://pin.it/1QLIvgm](https://pin.it/1QLIvgm)
 
@@ -75,7 +65,7 @@ This does one of two things:
 </div>
 
 #### 2) Keep your hair as long as you can (if you want to)
-{: #keep-your-hair-long}
+{: #keep-your-hair-long data-toc="Keep your hair as long as you can (if you want to)"}
 
 This means giving the stylist enough material to work with, especially if you want a style that is slightly longer than what your birth gender would usually have.
 
@@ -84,7 +74,7 @@ If you can’t do that for long, try to just simply push it off for as long as p
 A simple and effective tip, assuming you’re relatively independent and not in school or National Service, is to say you don’t have the time to cut your hair.
 
 #### 3) Ask for, and understand, hair care tips
-{: #ask-for-and-understand-hair-care-tips}
+{: #ask-for-and-understand-hair-care-tips data-toc="Ask for, and understand, hair care tips"}
 
 Most experienced stylists will have some understanding of how you should care for your hair. Some may recommend blow-drying, others might recommend towel drying, but these things are dependent on how your hair is personally.
 
@@ -93,7 +83,7 @@ You don’t need to purchase the products they recommend (for Dolly’s — she 
 Shampooing is important in our humid weather. Purchase shampoos that do not contain sulphates as sulphates can strip your hair of its natural oils. You can opt to condition your hair occasionally and shampoo daily, though if you leave the house and sweat often, shampooing daily is advised.
 
 #### 4) Get hair accessories if you’re keeping your hair long
-{: #hair-accessories}
+{: #hair-accessories data-toc="Get hair accessories if you’re keeping your hair long"}
 
 <figure class="image"><a href="/assets/by-article/haircuts/Screenshot_2022-08-01_at_02.44.43.png"><img src="/assets/by-article/haircuts/Screenshot_2022-08-01_at_02.44.43.png" alt="" width="1144" loading="lazy"></a></figure>
 
@@ -111,14 +101,14 @@ If you want a ponytail, a hair tie will do; don’t use a rubber band because th
 </aside>
 
 #### 5) Bring wet wipes in exceptionally humid weather (which is… just our weather)
-{: #bring-wet-wipes}
+{: #bring-wet-wipes data-toc="Bring wet wipes in exceptionally humid weather"}
 
 If you’re used to those \$12 cut and blow-dry spaces, you might have had the awkward experience of having a blow-dry machine brush across your face, walk out into the humid weather, brush your hair or touch your face and find tiny hairs that they’ve not managed to clean!
 
 A \$50 cut and wash at Kimage and you might find the same problem. Just bring a wet wipe in exceptionally humid weather you can use to clean your face with after, and bring a spare mask.
 
 #### With that said, here’s some places to recommend:
-{: #recommended-places}
+{: #recommended-places data-toc="Places to recommend"}
 
 <u>For the girls</u>
 
@@ -140,7 +130,7 @@ There’s been a lot of varied experiences when it comes to trying to get a more
 </table></div>
 
 #### Here’s some places to NOT recommend:
-{: #places-to-avoid}
+{: #places-to-avoid data-toc="Places to NOT recommend"}
 
 <div class="table-wrap"><table>
 <tr><td><em>Jean Yip</em><br><br>In general, just <strong>AVOID THE WHOLE CHAIN</strong>. The quality of their haircuts is poor. In particular, there’s been at least one report of a stylist at Nex just straight up ruining a trans girl’s haircut and saying how they wish she was a boy. There have also been many accounts of hard selling with predatory actions.</td></tr>

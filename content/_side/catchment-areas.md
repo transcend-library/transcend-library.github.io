@@ -4,6 +4,7 @@ converter: keep   # hand-edited: _tools/notion2jekyll.py will not overwrite this
 permalink: /guide/gender-affirming-healthcare/catchment-areas/
 parent: gender-affirming-healthcare
 title: "What are catchment areas?"
+colour: pink   # pink, blue or purple: the title line, links and guide card
 nav_title: "What are catchment areas?"
 order: 0
 ---

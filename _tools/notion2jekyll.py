@@ -26,14 +26,14 @@ SOURCES = ROOT / "_sources"  # Notion export zips
 CONTENT = ROOT / "content"   # editable site content (pages, _guides, _data)
 SYNC = ROOT / "_tools" / "notion-sync"  # Notion versions of locked pages (see stage())
 
-# Notion page id -> (output, slug, short nav title, order[, label])
-# `label` picks a colour theme for the page (see _sass/_colors.scss).
+# Notion page id -> (output, slug, short nav title, order[, colour])
+# `colour` is pink (the default), blue or purple (see _sass/_colors.scss).
 PAGES = {
     # group 1: medical transition
     "8ac130903cbd47e6bf39ee35f45e330b": ("guide", "gender-affirming-healthcare", "Gender-affirming healthcare", 1),
     "00af3e86cb544f908b52a30623e19a07": ("guide", "transfeminine-hrt", "Transfem HRT", 2),
-    "cb6a57ec1b6e40bea1a43427b2c9b4b9": ("guide", "transmasculine-hrt", "Transmasc HRT", 3, "transmasculine"),
-    "b1a395e460a54e63b730da30d23cca9d": ("guide", "non-binary-transition", "Non-binary transition", 4, "non-binary"),
+    "cb6a57ec1b6e40bea1a43427b2c9b4b9": ("guide", "transmasculine-hrt", "Transmasc HRT", 3, "blue"),
+    "b1a395e460a54e63b730da30d23cca9d": ("guide", "non-binary-transition", "Non-binary transition", 4, "purple"),
     "12a30fc11df480eb92ebf83a29f0e573": ("guide", "private-doctors", "Private doctors & GPs", 5),
     # group 2: social & wellbeing
     "c15ecfd42ecb4436afd0d11e836d665f": ("guide", "social-transition", "Social transition", 6),
@@ -221,7 +221,7 @@ class Converter:
     def __init__(self, pid, html_path):
         self.pid = pid
         self.kind, self.slug, self.nav_title, self.order, *rest = PAGES[pid]
-        self.label = rest[0] if rest else None
+        self.colour = rest[0] if rest else "pink"
         self.callout_count = 0
         self.cover_alt = None
         self.cross_seen = Counter()
@@ -581,14 +581,8 @@ class Converter:
                 f'<div class="callout-body" markdown="1">\n\n{inner}\n\n</div>\n</aside>')
 
     def toc(self, nav):
-        lines = ['<nav class="toc" aria-label="Contents" markdown="1">', ""]
-        for item in nav.find_all("div", class_="table_of_contents-item"):
-            lvl = next(int(c.rsplit("-", 1)[1]) for c in item["class"] if c.startswith("table_of_contents-indent-"))
-            a = item.find("a")
-            text = self.MD_ESC.sub(r"\\\1", a.get_text().strip())
-            lines.append("  " * lvl + f"- [{text}](#h-{a['href'][1:]})")
-        lines += ["", "</nav>"]
-        return "\n".join(lines)
+        # The list itself is built from the headings by _plugins/toc.rb
+        return '<nav class="toc" aria-label="Contents"></nav>'
 
     def table(self, tbl):
         rows = []
@@ -759,8 +753,7 @@ class Converter:
         group = next((i + 1 for i, g in enumerate(NAV_GROUPS) if self.slug in g), None)
         if group:
             fm["nav_group"] = group
-        if self.label:
-            fm["label"] = self.label
+        fm["colour"] = self.colour
         if self.kind == "guide":
             fm["date"] = GUIDE_PUBLISHED_OVERRIDES.get(self.slug, GUIDE_PUBLISHED)
             fm["last_modified_at"] = GUIDE_UPDATED_OVERRIDES.get(self.slug, GUIDE_UPDATED)

@@ -4,9 +4,9 @@ converter: keep   # hand-edited: _tools/notion2jekyll.py will not overwrite this
 permalink: /guide/turn-me-into-a-non-binary-person/start/
 parent: turn-me-into-a-non-binary-person
 title: "Turn me into a non-binary person!"
+colour: purple   # pink, blue or purple: the title line, links and guide card
 nav_title: "Turn me into a non-binary person!"
 order: 0
-label: "non-binary"
 cover: "https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?ixlib=rb-4.0.3&q=80&fm=jpg&crop=entropy&cs=tinysrgb"
 cover_position: "50%"
 ---

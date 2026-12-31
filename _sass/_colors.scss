@@ -11,6 +11,10 @@ $pale-blue:  #B8E8F1;  // gradient only
 $pale-pink:  #FDD4DE;  // gradient only
 $purple:     #967BB6;  // non-binary pages + callouts
 
+// Wordmark gradient from the logo's own colours (Sky Blue -> Cherry Blossom Pink
+// and back, so it loops smoothly; animated in base.scss)
+$wordmark-gradient: linear-gradient(90deg, $blue, $pale-blue, $pale-pink, $pink, $pale-pink, $pale-blue, $blue);
+
 @mixin light() {
   --base-color: #{$jungle};
   --background-color: #{$milk};
@@ -23,6 +27,7 @@ $purple:     #967BB6;  // non-binary pages + callouts
   --panel-background: rgba(30, 31, 34, 0.04);
   --selection-text: #{$jungle};
   --wordmark-background: none;
+  --wordmark-pill: #{$jungle};  // behind the wordmark on hover
   --wordmark-fill: currentColor;
   --moon-blend: screen;  // home cover: pale daytime moon
   --light-only: block;   // .light-only / .dark-only images (e.g. logos)
@@ -42,10 +47,9 @@ $purple:     #967BB6;  // non-binary pages + callouts
   --table-border: 1px dashed #{$pink};
   --panel-background: rgba(251, 249, 245, 0.06);
   --selection-text: #{$jungle};
-  // Wordmark gradient from the logo's own colours (Sky Blue -> Cherry Blossom Pink
-  // and back, so it loops smoothly; animated in base.scss)
-  --wordmark-background: linear-gradient(90deg, #{$blue}, #{$pale-blue}, #{$pale-pink}, #{$pink}, #{$pale-pink}, #{$pale-blue}, #{$blue});
+  --wordmark-background: #{$wordmark-gradient};
   --wordmark-fill: transparent;
+  --wordmark-pill: transparent;
   --moon-blend: normal;
   --light-only: none;
   --dark-only: block;
@@ -53,7 +57,7 @@ $purple:     #967BB6;  // non-binary pages + callouts
   color-scheme: dark;
 }
 
-// Accent set: pink by default; pages with a `label` swap it.
+// Accent set: pink by default; pages choose theirs with `colour`.
 @mixin accent($c) {
   --accent: #{$c};
   --link-underline: #{$c};
@@ -75,6 +79,7 @@ $purple:     #967BB6;  // non-binary pages + callouts
 }
 :root[data-theme="dark"] { @include dark(); }
 
-// Page labels (front matter `label:`)
-.label-transmasculine { @include accent($blue); }
-.label-non-binary { @include accent($purple); }
+// Page colours (front matter `colour:`), used by the page itself and its guide card
+.colour-pink { @include accent($pink); }
+.colour-blue { @include accent($blue); }
+.colour-purple { @include accent($purple); }

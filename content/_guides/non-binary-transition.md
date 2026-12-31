@@ -2,10 +2,10 @@
 layout: guide
 converter: keep   # hand-edited: _tools/notion2jekyll.py will not overwrite this file
 title: "Non-binary transition guide"
+colour: purple   # pink, blue or purple: the title line, links and guide card
 nav_title: "Non-binary transition"
 order: 4
 nav_group: 1
-label: "non-binary"
 date: 2022-11-17
 last_modified_at: 2026-10-05
 cover: "https://images.unsplash.com/photo-1568254183919-78a4f43a2877?ixlib=rb-4.0.3&q=80&fm=jpg&crop=entropy&cs=tinysrgb"
@@ -28,21 +28,7 @@ Suggest edits in #library-suggestions and reach out to a librarian for changes i
 
 <u><strong>Table of contents</strong></u>
 
-<nav class="toc" aria-label="Contents" markdown="1">
-
-- [Introduction to non-binary medical transition](#introduction)
-- [Understanding what you want from a non-binary transition](#understanding-what-you-want)
-- [AFAB non-binary transition](#afab-non-binary-transition)
-  - [Microdosing testosterone](#microdosing-testosterone)
-  - [Top surgery](#top-surgery)
-- [AMAB non-binary transition](#amab-non-binary-transition)
-  - [Low dose E and anti-androgen therapy](#low-dose-e-and-anti-androgen-therapy)
-  - [A selective estrogen receptor modulator, low dose of E and an anti-androgen](#serm-low-dose-e-and-anti-androgen)
-- [Binding safely](#binding-safely)
-  - [Types of binders](#types-of-binders)
-- [Useful links](#useful-links)
-
-</nav>
+<nav class="toc" aria-label="Contents"></nav>
 
 </div>
 </aside>

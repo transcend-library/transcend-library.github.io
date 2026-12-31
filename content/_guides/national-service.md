@@ -2,6 +2,7 @@
 layout: guide
 converter: keep
 title: the transfem’s guide to National Service
+colour: pink   # pink, blue or purple: the title line, links and guide card
 nav_title: National Service
 order: 9
 nav_group: 3
@@ -35,29 +36,7 @@ This document is also largely compiled from experiences in the SAF, and may not 
 
 <u><strong>Table of contents</strong></u>
 
-<nav class="toc" aria-label="Contents" markdown="1">
-
-- [Flowchart from pre-enlistee to exemption](#tldr)
-- [A glossary](#a-glossary)
-  - [Common terms](#common-terms)
-  - [PES Grades and what they mean](#pes-grades-and-what-they-mean)
-  - [On PES requirements](#on-pes-requirements)
-  - [Other notes](#other-notes)
-- [For pre-enlistees](#for-pre-enlistees)
-  - [I received the registration letter… What now?](#registration-letter)
-  - [Regarding the first medical checkup](#first-medical-checkup)
-  - [Regarding subsequent review(s) at IMH or CMPB’s Medical Classification Centre](#second-review)
-- [Between the pre-enlistee stage and enlistment](#before-enlistment)
-- [Regarding PES D/Temporary Deferment](#pes-d)
-  - [Pursuing Further Studies on PES D](#further-studies-on-pes-d)
-- [For people currently in service](#for-people-currently-in-service)
-  - [(2026+) Permanent/Temporary Excuses](#excuses)
-  - [Regarding 11B](#regarding-11b)
-  - [Getting exempted](#getting-exempted)
-- [For people who have ORDed](#for-people-who-have-orded)
-- [Useful links](#useful-links)
-
-</nav>
+<nav class="toc" aria-label="Contents"></nav>
 
 </div>
 </aside>
@@ -69,7 +48,7 @@ No worries! Depending on what the system is like, who you meet and how you prese
 Meaning, it’s not that simple.
 
 <details class="toggle" open>
-<summary><h2 id="tldr">goddammit here's a flowchart</h2></summary>
+<summary><h2 id="tldr" data-toc="Flowchart from pre-enlistee to exemption">goddammit here's a flowchart</h2></summary>
 <div markdown="1">
 
 <figure class="flowchart" role="group" aria-label="Flowchart: from pre-enlistee to ORD or exemption" tabindex="0">
@@ -97,7 +76,7 @@ Meaning, it’s not that simple.
 <path class="flow-line flow-enlist flow-dashed" d="M148,687C148.1,683.9 148.8,674.3 148.8,668.2C148.8,662 148.1,653 148,650" marker-end="url(#flow-arrowflow-enlist)"/>
 </svg>
 <div class="flow-node" style="left:2px;top:33px;width:155px;height:70px">Pre-enlistee → medical checkup at CMPB</div>
-<div class="flow-node" style="left:294px;top:37px;width:164px;height:62px">IMH psych checkup with Dr. Robin Goh</div>
+<div class="flow-node" style="left:294px;top:37px;width:164px;height:62px">IMH psych checkup</div>
 <div class="flow-node flow-rare" style="left:294px;top:137px;width:164px;height:70px">CMPB psych checkup (likely higher standards)</div>
 <div class="flow-node flow-enlist" style="left:2px;top:211px;width:155px;height:46px">Enlist</div>
 <div class="flow-node" style="left:294px;top:277px;width:164px;height:70px">PES D (pending status, at least 6 months, likely 2 years)</div>
@@ -202,7 +181,7 @@ Anecdotal evidence points to this being a subjective evaluation (i.e. the one ye
 
 The best proof appears to be a psychiatrist’s memo. It does not matter where you got it — CGH, NUH, IMH or private, as long as it states that you have been doing HRT. Other forms of proof also include spent medication (empty Estrofem wheels), the E packaging itself or blood tests.
 
-- We cannot endorse DIY HRT, but you may refer to [this message](https://discord.com/channels/407556692822327298/423459988007026700/1532222480117272759) to obtain blood tests
+- We cannot endorse DIY HRT, but you may refer to [this message](https://discord.com/channels/407556692822327298/423459988007026700/1532222480117272759) or the [list of private doctors](https://transcend-library.github.io/guide/private-doctors/) to obtain blood tests
 
 </div>
 
@@ -246,7 +225,7 @@ Do note that you can stack other stuff to increase your chance of exemption, but
 
 - *Beyond this, anecdotally, two PES E conditions would likely constitute a PES F.*
 
-In addition, we don’t endorse DIY HRT, but you may refer to [this message](https://discord.com/channels/407556692822327298/423459988007026700/1532222480117272759) for blood tests.
+In addition, we don’t endorse DIY HRT, but you may refer to [this message](https://discord.com/channels/407556692822327298/423459988007026700/1532222480117272759) or the [list of private doctors](https://transcend-library.github.io/guide/private-doctors/) for blood tests.
 
 </div>
 </details>

@@ -2,10 +2,10 @@
 layout: guide
 converter: keep   # hand-edited: _tools/notion2jekyll.py will not overwrite this file
 title: "Transmasculine guide to HRT"
+colour: blue   # pink, blue or purple: the title line, links and guide card
 nav_title: "Transmasc HRT"
 order: 3
 nav_group: 1
-label: "transmasculine"
 date: 2022-11-17
 last_modified_at: 2026-10-05
 cover: "https://images.unsplash.com/photo-1547825407-2d060104b7f8?ixlib=rb-4.0.3&q=80&fm=jpg&crop=entropy&cs=tinysrgb"
@@ -30,16 +30,7 @@ Most of this article is adapted from [Hudson’s FTM Resource Guide](http://www.
 
 <u><strong>Table of contents</strong></u>
 
-<nav class="toc" aria-label="Contents" markdown="1">
-
-- [An introduction to testosterone](#an-introduction-to-testosterone)
-- [T and its various forms](#t-and-its-various-forms)
-- [Expected changes from T](#expected-changes)
-- [Permanent and reversible changes](#permanent-and-reversible-changes)
-- [Lab tests](#lab-tests)
-- [Useful links](#useful-links)
-
-</nav>
+<nav class="toc" aria-label="Contents"></nav>
 
 </div>
 </aside>

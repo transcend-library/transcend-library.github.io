@@ -2,6 +2,7 @@
 layout: guide
 converter: keep
 title: The Transcend guide to social transition
+colour: purple   # pink, blue or purple: the title line, links and guide card
 nav_title: Social transition
 order: 6
 nav_group: 2
@@ -27,30 +28,7 @@ Suggest edits in #library-suggestions and reach out to a librarian for changes i
 
 <u><strong>Table of contents</strong></u>
 
-<nav class="toc" aria-label="Contents" markdown="1">
-
-- [Legally changing your name](#legally-changing-your-name)
-  - [If you’re above 21](#if-youre-above-21)
-  - [If you’re under 21](#if-youre-under-21)
-  - [List of lawyers where you can do your deed poll](#deed-poll-lawyers)
-  - [After you’ve done your deed poll](#after-youve-done-your-deed-poll)
-  - [Updating other information (bank accounts, insurance, etc)](#updating-other-information)
-- [Legally changing your gender marker](#legally-changing-your-gender-marker)
-  - [Requirements as a Singaporean](#requirements-as-a-singaporean)
-  - [List of doctors who will sign the ICA medical examination report](#ica-report-doctors)
-  - [As a non-Singaporean](#as-a-non-singaporean)
-- [Socially transitioning at work](#socially-transitioning-at-work)
-  - [Workplace safety](#workplace-safety)
-  - [Transitioning at work](#transitioning-at-work)
-  - [Looking for a new job](#looking-for-a-new-job)
-- [Socially transitioning in school](#socially-transitioning-in-school)
-  - [Changing your name on your polytechnic, university degree and university correspondence](#changing-your-name-at-poly-or-university)
-  - [Changing your name with a pre-university or junior college](#changing-your-name-at-pre-university-or-jc)
-- [Socially transitioning in life](#socially-transitioning-in-life)
-  - [Dealing with pre-transition photos on social media networks](#pre-transition-photos)
-  - [Social media hygiene](#social-media-hygiene)
-
-</nav>
+<nav class="toc" aria-label="Contents"></nav>
 
 </div>
 </aside>
