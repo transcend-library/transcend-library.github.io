@@ -69,7 +69,7 @@ No worries! Depending on what the system is like, who you meet and how you prese
 Meaning, it’s not that simple.
 
 <details class="toggle" open>
-<summary><h2 id="tldr">flowchart from pre-enlistee to exemption</h2></summary>
+<summary><h2 id="tldr">goddammit here's a flowchart</h2></summary>
 <div markdown="1">
 
 <figure class="flowchart" role="group" aria-label="Flowchart: from pre-enlistee to ORD or exemption" tabindex="0">
