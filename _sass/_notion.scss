@@ -66,12 +66,13 @@ th { font-weight: 600; }
 .tag-blue, .tag-purple, .tag-gray { background: rgba(116, 215, 236, 0.4); }
 .tag-yellow { background: rgba(255, 220, 120, 0.4); }
 
-/* Toggles */
-details.toggle { margin: 0 0 15px; }
+/* Toggles, boxed with the nav bar's dashed line. 12px sides leave just enough room for a flowchart (692px) */
+details.toggle { margin: 0 0 15px; padding: 8px 12px; border: var(--border); }
 details.toggle > summary { cursor: pointer; }
 details.toggle > summary > h2, details.toggle > summary > h3,
 details.toggle > summary > h4, details.toggle > summary > h5 { display: inline; }
-details.toggle > div { padding-left: 1.2em; margin-top: 0.6em; }
+details.toggle > div { margin-top: 0.6em; }
+details.toggle > div > :last-child:not(.flowchart) { margin-bottom: 4px; }
 
 /* Indented child blocks */
 .indented { padding-left: 1.6em; }
@@ -96,19 +97,25 @@ figure.image a:hover { background: none; }
 
 /* Flowcharts built in HTML: boxes and labels are placed on a fixed-size canvas over SVG lines.
    Narrow screens scroll sideways. .flow-text is the same chart in words, for screen readers. */
-.flowchart { --flow: var(--text-color); position: relative; margin: 0 0 15px; overflow-x: auto; }
+.flowchart { --flow: var(--text-color); position: relative; margin: 30px 0; overflow-x: auto; }
 .flowchart:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.flow-canvas { position: relative; width: 692px; height: 764px; margin: 0 auto; font-family: 'Inter', system-ui, sans-serif; line-height: 1.3; }
+.flow-canvas { position: relative; width: 692px; height: 767px; margin: 0 auto; font-family: 'Coming Soon', 'Inter', system-ui, sans-serif; line-height: 1.3; letter-spacing: 0.4px; }
 .flow-canvas svg { position: absolute; inset: 0; max-width: none; }
 .flow-yes { --flow: light-dark(#1b7a35, #7ddc93); }
 .flow-enlist { --flow: light-dark(#c0263a, #ff8f9c); }
 .flow-rare { --flow: light-dark(#a8500b, #ffb270); }
 .flow-note { --flow: light-dark(#1a6a80, #74D7EC); }
-.flow-line { fill: none; stroke: var(--flow); stroke-width: 2; }
+.flow-line { fill: none; stroke: var(--flow); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .flow-dashed { stroke-dasharray: 6 4; }
-.flow-head path { fill: var(--flow); }
+.flow-head { overflow: visible; }
+.flow-head path { fill: none; stroke: var(--flow); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .flow-node, .flow-label { position: absolute; box-sizing: border-box; text-align: center; }
-.flow-node { display: flex; align-items: center; justify-content: center; padding: 4px 8px; border: 2px solid var(--flow); background: var(--background-color); font-size: 13px; }
+.flow-node { display: flex; align-items: center; justify-content: center; padding: 7px 5px; border: 2px solid var(--flow); background: var(--background-color); font-size: 13px; }
+/* Hand-drawn box edges (the uneven border-radius from handdrawn.css), in three variations.
+   The wavy lines are drawn that way in the page's SVG. */
+.flow-node { border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px; }
+.flow-node:nth-of-type(3n+2) { border-radius: 15px 225px 15px 255px / 225px 15px 255px 15px; }
+.flow-node:nth-of-type(3n) { border-radius: 225px 15px 255px 15px / 15px 255px 15px 225px; }
 .flow-label { color: var(--flow); font-size: 12px; }
 .flow-left { text-align: left; }
 .flow-right { text-align: right; }

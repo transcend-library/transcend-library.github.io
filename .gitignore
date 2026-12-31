@@ -53,4 +53,7 @@ __pycache__/
 
 # Tools for building the notes admin page
 /_livesync/node_modules/
+
+# Tools for building the Obsidian plugin
+/_obsidian/library-databases/node_modules/
 _discohook/

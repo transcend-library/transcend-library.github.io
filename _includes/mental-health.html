@@ -7,7 +7,8 @@
 {%- assign provides_label = 'What else can they provide?' -%}
 {%- if include.list == 'psychiatrists' %}{% assign provides_label = 'What can they provide?' %}{% endif -%}
 <div class="db-cards">
-{%- for p in site.data.mental-health[include.list] %}
+{%- assign people = site.data.mental-health[include.list] | sort_natural: "name" -%}
+{%- for p in people %}
 <article class="db-card">
 <h3 class="db-card-title">{{ p.name | escape }}</h3>
 {%- if p.role %}

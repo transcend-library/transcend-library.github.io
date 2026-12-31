@@ -5,7 +5,8 @@
 {%- endcomment -%}
 {%- assign colours = site.data.doctors.colours -%}
 <div class="db-cards">
-{%- for d in site.data.doctors.doctors %}
+{%- assign doctors = site.data.doctors.doctors | sort_natural: "name" -%}
+{%- for d in doctors %}
 <article class="db-card">
 <h3 class="db-card-title">{{ d.name | escape }}</h3>
 {%- if d.type %}

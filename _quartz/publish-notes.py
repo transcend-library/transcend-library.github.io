@@ -235,6 +235,11 @@ def read_list(name):
     return json.loads(result.stdout)
 
 
+def by_name(entry):
+    """Sorts lists as the main site does (sort_natural in _includes/)."""
+    return str(entry["name"]).lower()
+
+
 def card_links(entry):
     links = " ".join(f'<a href="{html.escape(link["url"])}">{html.escape(link.get("label") or "Website")}</a>'
                      for link in entry.get("links") or [])
@@ -252,7 +257,7 @@ def mental_health_cards(name):
     provides = "What can they provide?" if name == "psychiatrists" else "What else can they provide?"
     labels = (("prices", "Prices and costs"), ("provides", provides), ("remarks", "Remarks"))
     cards = []
-    for entry in read_list("mental-health.yml")[name]:
+    for entry in sorted(read_list("mental-health.yml")[name], key=by_name):
         card = f'<article class="db-card">\n<h3 class="db-card-title">{html.escape(str(entry["name"]))}</h3>\n'
         if entry.get("role"):
             card += f'<div class="db-card-type"><span class="db-card-role">{html.escape(entry["role"])}</span></div>\n'
@@ -272,7 +277,7 @@ def doctor_cards():
     tags = lambda names: "".join(
         f'<span class="tag tag-{text(colours.get(name, "default"))}">{text(name)}</span>' for name in names)
     cards = []
-    for doctor in data["doctors"]:
+    for doctor in sorted(data["doctors"], key=by_name):
         card = f'<article class="db-card">\n<h3 class="db-card-title">{text(doctor["name"])}</h3>\n'
         if doctor.get("type"):
             card += f'<div class="db-card-type">{tags(doctor["type"])}</div>\n'

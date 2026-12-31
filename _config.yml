@@ -63,5 +63,6 @@ exclude:
   - THEME-LICENSE.txt
   - README.md
   - vendor
+  - assets/library-databases   # Obsidian plugin; it's in assets/ so that it syncs to editors
   - notes        # Obsidian vault, built separately (see _quartz/publish-notes.py)
   - _quartz      # Quartz config and build script for notes/

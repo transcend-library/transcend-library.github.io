@@ -1,0 +1,13 @@
+{
+  "name": "library-databases",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=cjs --target=es2020 --external:obsidian --legal-comments=eof --outfile=../../assets/library-databases/main.js",
+    "test": "node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.0",
+    "yaml": "2.8.1"
+  }
+}

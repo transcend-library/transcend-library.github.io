@@ -1,0 +1,9 @@
+{
+  "id": "library-databases",
+  "name": "Library Databases",
+  "version": "1.2.0",
+  "minAppVersion": "1.7.2",
+  "description": "Forms for adding to and editing the Transcend Library's lists, such as private doctors and helplines.",
+  "author": "Transcend Library",
+  "isDesktopOnly": false
+}

@@ -3,7 +3,8 @@
 <section class="friends-section friends-{{ s.colour | default: 'pink' }}">
   <h2>{{ s.section }}</h2>
   <div class="friends-grid">
-    {%- for o in s.orgs -%}
+    {%- assign orgs = s.orgs | sort_natural: "name" -%}
+    {%- for o in orgs -%}
     {%- assign host = o.url | remove_first: 'https://' | remove_first: 'http://' | remove_first: 'www.' | split: '/' | first -%}
     <article class="friend{% if o.wide %} friend-wide{% endif %}{% if o.members %} friend-has-members{% endif %}">
       <div class="friend-main">
