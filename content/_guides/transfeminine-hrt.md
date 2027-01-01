@@ -2,12 +2,12 @@
 layout: guide
 converter: keep
 title: Transfeminine guide to HRT
-colour: pink   # pink, blue or purple: the title line, links and guide card
+colour: pink
 nav_title: Transfem HRT
 order: 2
 nav_group: 1
 date: 2022-11-17
-last_modified_at: 2026-10-05
+last_modified_at: 2027-01-01
 cover: /assets/by-article/transfeminine-hrt/IMG_4171.jpg
 cover_position: 50%
 ---
@@ -26,7 +26,7 @@ Suggest edits in #library-suggestions and reach out to a librarian for changes i
 <div class="callout-icon" aria-hidden="true"><img src="/assets/by-article/transfeminine-hrt/ralseicook.png" alt=""></div>
 <div class="callout-body" markdown="1">
 
-Most of this article is adapted from the [/HRTGen/ image]({{site.baseurl}}/assets/by-article/transfeminine-hrt/hrtgen-guide.png) and [Transfeminine Science](http://transfemscience.org). They have a much more detailed version of things — this is just a localised version. We’ll link to the relevant sites at the end if you’d like a more in-depth view.
+Most of this article is adapted from the [/HRTGen/ image]({{site.baseurl}}/assets/by-article/transfeminine-hrt/hrtgen-guide.png) and [Transfeminine Science](http://transfemscience.org). They have a much more detailed version of things — this is just a localised version. We also recommend checking out [The DIY HRT Directory](https://diyhrt.info/transfem/intro/).
 
 <u><strong>Table of contents</strong></u>
 
@@ -41,6 +41,8 @@ Most of this article is adapted from the [/HRTGen/ image]({{site.baseurl}}/asset
 Estrogen is the chief sex hormone used in transfeminine hormone therapy. A person’s hormonal profile is dependent on the gonads they were born with; natal males have testes while natal females have ovaries.
 
 As most of us on transfeminine hormone therapy have testes, the ideal goal of hormone therapy is to decrease the effects of testosterone (T) and dihydrotestosterone (DHT) so the feminizing effects of estrogen occur.
+
+Although generally estradiol levels for cis women can vary significantly from time to time, for the purposes of fHRT the guideline is generally above around 370pmol/L estradiol (E2) and below 1.7nmol/L testosterone (T). This is mainly to promote feminisation. In order to achieve these target levels, estrogen medication and anti-androgens are used.
 
 The major estrogen in the body is estradiol (E2, or E) and the main progestogen is progesterone (P4, or P). Both of them are responsible for and determine the body’s secondary sex characteristics. Estrogens cause feminization, which includes breast development, a softening of the skin, a feminine pattern of fat distribution, a widening of the hips, and other physical changes.
 
@@ -67,7 +69,8 @@ Many of the available routes — with the exception of injectables — are avail
 <tr><td>AA</td><td>Casodex</td><td>Bicalutamide</td><td>Oral</td></tr>
 <tr><td>AA</td><td>Aldactone</td><td>Spironolactone</td><td>Oral</td></tr>
 <tr><td>AA</td><td>Spirolon (25mg)</td><td>Spironolactone (Spiro)</td><td>Oral</td></tr>
-<tr><td>P</td><td></td><td>Oral micronised progesterone</td><td>Oral</td></tr>
+<tr><td>P</td><td>Utrogestan</td><td>Oral micronised progesterone</td><td>Oral</td></tr>
+<tr><td>P</td><td>Endogest</td><td>Oral micronised progesterone</td><td>Oral</td></tr>
 </table></div>
 
 If you self-manage your HRT, it may be possible to obtain other forms of estrogen, anti-androgen and progesterone, such as injectable estradiol valerate and estradiol enanthate.
@@ -166,6 +169,8 @@ For reference ranges for all laboratory providers in Singapore, take a look at t
 
 #### Useful links
 {: #useful-links}
+
+We recommend checking out [diyhrt.info](https://diyhrt.info/transfem/intro/)! This is a protip brought to you by Marisa & iamveryfat (2027)
 
 [An Introduction to Hormone Therapy for Transfeminine People](https://transfemscience.org/articles/transfem-intro/) — Transfeminine Science
 

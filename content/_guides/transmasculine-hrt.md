@@ -191,6 +191,8 @@ For reference ranges for all laboratory providers in Singapore, take a look at t
 #### Useful links
 {: #useful-links}
 
+[The DIY HRT Directory 2.0](https://diyhrt.info/transmasc/intro/) - A guide on HRT with a lot of information attached.
+
 [Hormones: A Guide for FTMs](https://d31kydh6n6r5j5.cloudfront.net/uploads/sites/161/2019/08/hormones_FTM.pdf) — Vancouver Coastal Health, Transcend Transgender Support and Education Society (Canada) and Canadian Rainbow Health Coalition
 
 [FTM Testosterone Therapy and General Health](http://www.ftmguide.org/tandhealth.html) — Hudson’s Guide
