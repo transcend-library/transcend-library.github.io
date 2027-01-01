@@ -176,4 +176,3 @@ We recommend checking out [diyhrt.info](https://diyhrt.info/transfem/intro/)! Th
 
 [Feminizing hormone therapy](https://en.wikipedia.org/wiki/Feminizing_hormone_therapy#Effects) — Wikipedia
 
-[/HRTGen/]({{site.baseurl}}/assets/by-article/transfeminine-hrt/hrtgen-guide.png) — contains information on best methods for feminisation
