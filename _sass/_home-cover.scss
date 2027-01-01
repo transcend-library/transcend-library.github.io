@@ -12,7 +12,7 @@
 
 .home-cover {
   position: relative;
-  height: 240px;
+  aspect-ratio: 2160 / 1080;   // same shape as the skyline artwork
   margin: 0 0 1.2em;
   overflow: hidden;
   border: var(--border);
@@ -20,12 +20,11 @@
   background-clip: padding-box;   // keep the fill out from under the dashed border
   isolation: isolate;
 }
-@media (max-width: 500px) { .home-cover { height: 180px; } }
 
 /* Sky gradients: two layers so the theme switch can fade between them */
 .home-cover-sky { position: absolute; inset: 0; transition: opacity 0.8s ease; }
 .home-cover-day {
-  background: linear-gradient($blue 0%, $pale-blue 42%, $pale-pink 74%, $pink 100%);
+  background: linear-gradient($blue 0%, $pale-blue 37%, $pale-pink 68%, $pink 95%);
 }
 .home-cover-night {
   opacity: var(--night);
@@ -145,11 +144,13 @@
   to   { transform: translateX(calc(100% + var(--w))); }
 }
 
-/* Skyline: day / night artwork (assets/img/skyline-*.svg, 2160 × 720).
-   Drawn at 3:1; on narrower covers the sides are cropped and the centre kept. */
+/* Skyline: day / night artwork (assets/img/skyline-*.svg, 2160 × 1080).
+   The cover has the same 2:1 shape, so the full width shows at every size. The
+   art sits 10% low for more sky; its bottom 10% is cropped by the cover. */
 .home-cover-skyline {
   position: absolute;
-  inset: 0;
+  top: 10%;
+  left: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
