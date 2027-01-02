@@ -263,7 +263,10 @@ At the same blood estradiol level, transdermal estradiol carries a lower risk of
 
 Self-administered injections cost about 7 to 10 SGD a month, or 80 to 120 SGD a year, excluding injection supplies. Injection supplies cost about 5 SGD a month, or 60 SGD a year.
 
-Injection supplies can usually be found in Singapore pharmacies  — like your Watsons or Guardian or [Pharmex Healthcare](https://www.medicalsupplies.com.sg/) — for about 40c-90c for a fixed-needle syringe. They also have detachable syringes and needles on sale. Please remember to buy disinfectants as well to wipe down the top of your vial and your body before use.
+Injection supplies can usually be found in Singapore pharmacies  — like your Watsons or Guardian or [Pharmex Healthcare](https://www.medicalsupplies.com.sg/) — for about 40c-90c for a fixed-needle syringe. They also have detachable syringes and needles on sale. Please remember to buy 70% isopropyl alcohol swabs (do not improvise!) as well to wipe down the top of your vial before use. 
+
+You can use another alcohol swab for your injection site, but this is not strictly necessary.*
+\* 1. [https://iris.who.int/server/api/core/bitstreams/1faa6f13-8266-4482-9ebd-3cf0d0fe4c51/content](https://iris.who.int/server/api/core/bitstreams/1faa6f13-8266-4482-9ebd-3cf0d0fe4c51/content "https://iris.who.int/server/api/core/bitstreams/1faa6f13-8266-4482-9ebd-3cf0d0fe4c51/content") (pg.19)
 
 Estradiol is usually made in an esterified form so it stays in the body longer. Injecting plain (un-esterified) estradiol would cause it to break down very quickly, which is why all injectable estradiol is esterified. (The same is done to testosterone, for men.) After injection, the body slowly converts the ester back into regular estradiol over time, allowing the estradiol to stay in the body for longer.
 
@@ -303,7 +306,7 @@ Valerate is sometimes prescribed by doctors, with cypionate being occasionally p
 
 Like all forms of estrogen, injections increase your risk of blood clots (thrombosis), including serious conditions such as deep vein thrombosis and pulmonary embolism. The absolute risk is still very low, and is essentially comparable to that of cis women if you take a modest HRT regimen. Higher estradiol levels mean a higher blood clot risk.
 
-At the same blood estradiol level, injections carry a lower risk of blood clots than oral estradiol, as they aren’t processed by the liver first. However, injections typically produce higher blood estradiol levels, so their blood clot risk is generally comparable to that of a standard oral regimen.
+At the same blood estradiol level, injections carry a lower risk of blood clots than oral estradiol, as injected estradiol doesn't go through first pass liver metabolism. However, injection monotherapy regimens typically entail higher blood estradiol levels (mostly within 370~800pmol/L) to suppress testosterone, blood clot risk on higher estradiol levels can be generally comparable to that of a standard oral regimen.
 
 </article>
 
@@ -353,9 +356,9 @@ Spiro can be taken alongside a regular HRT regimen as an experimental erection-p
 
 For spironolactone, twice a day dosing in 12 hour intervals is recommended (e.g. 50mg twice a day for a total of 100mg per day, or 100mg twice a day for 200mg per day, etc).
 
-**Spironolactone is NOT recommended** as a first choice of antiandrogen due to its weak antiandrogenic effects and risk to your liver. 
+**Spironolactone is NOT recommended** as a first choice of antiandrogen due to its weak antiandrogenic effects.
 
-If you are currently taking spironolactone, and your total testosterone (T) levels are under ~30ng/dL, you can almost certainly stop taking spiro at that point. The estradiol is doing most of the work of suppressing your T.
+If you are currently taking spironolactone, and your total testosterone (T) levels are under 1.7nmol/L, you can almost certainly stop taking spiro at that point. The estradiol is doing most of the work of suppressing your T.
 
 ### Side effects and risks
 {: #side-effects-spironolactone .no_toc}
@@ -384,11 +387,10 @@ Keeping under a certain dosage is important, especially considering that cyprote
 
 The risks of cyproterone depend heavily on your dose, and are cumulative (they gradually get higher the longer you stay on it).
 
-- **Prolactinomas and meningiomas** (small benign brain tumors): these are the main risks of extremely high doses, mostly above 50mg/day and 100mg/day. At dosages relevant to transfeminine people (6.25-12.5mg/day), the same risks are still present but much lower.
-- **Blood clots:** cyproterone is known to slightly increase blood clot risk, although the increase is quite low at dosages used in trans people.
-- **B12 deficiency and depression:** cyproterone may increase the risk of B12 deficiency and slightly increase depression risk.
+- **Meningiomas** (small benign brain tumors): these are the main risks of extremely high doses, mostly above 50mg/day and 100mg/day. At dosages relevant to transfeminine people (6.25-12.5mg/day), the same risks are still present but much lower.
 
 Despite the relative safety at these doses, ideally you should still get your prolactin (PRL) and B12 tested to make sure they’re within a healthy range.
+Even with the relatively low initial risk, it's recommended not to stay on CPA for the long-term (e.g. >5 years) as it builds up over time. Additionally, it's advisable to not go on CPA if your family has a history of meningiomas.
 
 </article>
 
@@ -603,9 +605,7 @@ The recommended dosage is **4mg** (0.1mL for 40mg/mL) **every 7 days**.
 
 Because estradiol undecylate takes longer to accumulate in the body, it's recommended to take an initial loading dose (first dose only) double the standard dose to reach stable levels more quickly. For example, if your intended dose is 8mg every 14 days, your initial loading dose may be 16mg.
 
-It is highly recommended to inject estradiol undecylate intramuscularly, as subcutaneous injections may produce unpredictable levels.
-
-Your recommended dosage is **8mg** (0.2mL for 40mg/mL) **or 10mg** (0.25mL for 40mg/mL) **every 14 days**,  
+The recommended dosage is **8mg** (0.2mL for 40mg/mL) **or 10mg** (0.25mL for 40mg/mL) **every 14 days**,  
 **20mg** (0.5mL for 40mg/mL) **every month** (28-31 days).
 
 ---
@@ -622,7 +622,7 @@ These dosages should give the vast majority of people high enough estradiol leve
 
 Adjust accordingly if you have access to blood testing.
 
-Ideally you should be aiming for the lowest possible estradiol levels (that are still above 100pg/mL (~370pmol/L) at trough) that still adequately suppress testosterone < 50ng/dL (~1.7nmol/L) at trough, though people usually require trough estradiol levels of 200-250pg/mL (~750-930pmol/L) to adequately suppress testosterone. 
+Ideally you should be aiming for the lowest possible estradiol levels (that are still above 100pg/mL (~370pmol/L) at trough) that still adequately suppress testosterone < 50ng/dL (~1.7nmol/L) at trough. People usually require trough estradiol levels of 100-200pg/mL (~370-750pmol/L) to adequately suppress testosterone. 
 
 (‘Trough’ refers to your blood levels at the lowest point of your dosage regimen, which is right before you take your next dose; we'll explain more in the [blood testing](#blood-testing) section.)
 
@@ -640,8 +640,6 @@ You should ideally get a blood test (taken from the arm) 4 to 6 weeks after star
 If you do not have access to an endocrinologist (because of residency status or other reasons), it is recommended that you have a blood test to check your hormone and liver function levels once every four months.
 
 Pre-HRT blood tests (sometimes referred to as "baseline bloods") are not a useful indication of what dose you should start on, and are completely unnecessary for HRT. However, if you suspect you have an intersex condition it may be useful to test E2 and T before you begin HRT.
-
-If you still want a baseline, the tests to ask for are full blood count, testosterone, estradiol, prolactin, fasting glucose or haemoglobin A1C, and a thyroid panel. Don’t worry if you can’t afford it; hospital and clinic tests can always refer to a baseline rate for AMAB people.
 
 For blood tests, at the very least, getting tested for E2 (estradiol) and T (total testosterone) is absolutely necessary. Depending on your regimen, additional blood tests may be necessary to monitor risks from certain anti-androgens.
 
@@ -665,50 +663,35 @@ In JB, testing E2, full blood count, kidney/liver function, potassium and T (tot
 
 Here's a quick list of the necessary/optional blood tests for each HRT regimen:
 
-<div class="db-cards db-cards-topics db-cards-single db-cards-grid" data-filter="off">
-
-<article class="db-card" markdown="1">
-<h3 class="db-card-title no_toc" id="blood-tests-monotherapy">Estradiol monotherapy (including injections, pills, etc.)</h3>
-
-**Critical every time:** E2, T
-
-**Not necessary but useful in the case of strange results:** LH (luteinising hormone) / FSH (follicle stimulating hormone)
-
-**Optional:** Prolactin, FBC (full blood count), DHT (dihydrotestosterone)
-
+<div class="db-cards db-cards-topics" data-filter="off">
+<article class="db-card">
+<h3 class="db-card-title">Estradiol monotherapy</h3>
+<dl class="db-card-fields">
+<dt><b>Critical every time</b></dt><dd>Estradiol, testosterone</dd>
+<dt><b>Not necessary, but useful in the case of strange results</b></dt><dd>LH/FSH (luteinising hormone, follicle stimulating hormone)</dd>
+</dl>
 </article>
-
-<article class="db-card" markdown="1">
-<h3 class="db-card-title no_toc" id="blood-tests-cyproterone">Estradiol + cyproterone acetate</h3>
-
-**Critical every time:** E2, T, PRL (prolactin)
-
-**Not necessary but useful in the case of strange results:** LH (luteinising hormone) / FSH (follicle stimulating hormone)
-
-**Optional:** Vitamin B12, LFT (liver function tests), FBC (full blood count), DHT (dihydrotestosterone)
-
+<article class="db-card">
+<h3 class="db-card-title">Estradiol with spironolactone</h3>
+<dl class="db-card-fields">
+<dt><b>Critical every time</b></dt><dd>Estradiol, testosterone</dd>
+<dt><b>Not necessary but useful</b></dt><dd>Urea and electrolyte test, LH/FSH (if you have strange results)</dd>
+</dl>
 </article>
-
-<article class="db-card" markdown="1">
-<h3 class="db-card-title no_toc" id="blood-tests-spironolactone">Estradiol + spironolactone</h3>
-
-**Critical every time:** E2, T, (for those with preexisting kidney or electrolyte balance issues) potassium
-
-**Not necessary but useful:** U&E (urea and electrolytes), LH (luteinising hormone) / FSH (follicle stimulating hormone) (if you have strange results)
-
-**Optional:** Prolactin, FBC (full blood count), DHT (dihydrotestosterone)
-
+<article class="db-card">
+<h3 class="db-card-title">Estradiol with cyproterone acetate</h3>
+<dl class="db-card-fields">
+<dt><b>Critical every time</b></dt><dd>Estradiol, testosterone</dd>
+<dt><b>Not necessary but useful</b></dt><dd>Prolactin, LH/FSH (if you have strange results)</dd>
+</dl>
 </article>
-
-<article class="db-card db-card-wide" markdown="1">
-<h3 class="db-card-title no_toc" id="blood-tests-bicalutamide">Estradiol + bicalutamide</h3>
-
-**Critical every time:** E2, T, LFT (aka AST + ALT)
-
-It is vital to test LFTs one month and three months into this regimen, and additionally every 3 months until 1 year after starting the regimen, due to bicalutamide's risk of severe liver toxicity in some individuals. This is not a blood test you should delay.
-
-**Optional:** Prolactin, FBC (full blood count), DHT (dihydrotestosterone)
-
+<article class="db-card">
+<h3 class="db-card-title">Estradiol with bicalutamide</h3>
+<dl class="db-card-fields">
+<dt><b>Critical every time</b></dt><dd>Estradiol, testosterone, liver function panel (a.k.a. AST+ALT)
+</dd><dd><i>It is vital to test LFTs one month and three months into taking bicalutamide as it can cause severe liver damage in some people. This is not a blood test you should delay.</i></dd>
+<dt><b>Not necessary, but useful in the case of strange results</b></dt><dd>LH/FSH (luteinising hormone, follicle stimulating hormone)</dd>
+</dl>
 </article>
 
 <article class="db-card db-card-wide" markdown="1">
