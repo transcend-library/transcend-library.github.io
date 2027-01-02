@@ -389,7 +389,6 @@ The risks of cyproterone depend heavily on your dose, and are cumulative (they g
 
 - **Meningiomas** (small benign brain tumors): these are the main risks of extremely high doses, mostly above 50mg/day and 100mg/day. At dosages relevant to transfeminine people (6.25-12.5mg/day), the same risks are still present but much lower.
 
-Despite the relative safety at these doses, ideally you should still get your prolactin (PRL) and B12 tested to make sure they’re within a healthy range.
 Even with the relatively low initial risk, it's recommended not to stay on CPA for the long-term (e.g. >5 years) as it builds up over time. Additionally, it's advisable to not go on CPA if your family has a history of meningiomas.
 
 </article>
